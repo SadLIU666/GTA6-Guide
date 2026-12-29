@@ -11,7 +11,8 @@ const invoke = window.__TAURI__?.core?.invoke;
 const DEFAULT_UPDATE_URL = "https://github.com/SadLIU666/GTA6-Guide/releases/latest/download/update.json";
 
 let S = { done:{}, fav:{}, spoiler:false, savings:0, checking:0, counts:{}, endingCheck:{}, view:"overview",
-  collectDone:{}, collectCats:[], route:[], mapNight:false, updateUrl:DEFAULT_UPDATE_URL, importMode:"union" };
+  collectDone:{}, collectCats:[], route:[], mapNight:false, updateUrl:DEFAULT_UPDATE_URL, importMode:"union",
+  fontScale:1, mirrors:null, mirrorMode:"auto", trophyDone:{}, dataVersion:"内置" };
 let saveTimer = null;
 async function loadState(){
   try{
@@ -51,7 +52,7 @@ const progress = () => {
 };
 const nextMission = () => D.missions.find(m=>!S.done[m.id]);
 /* ---------- 收集品 ---------- */
-const COLLECT = D.collectibles || [];
+let COLLECT = D.collectibles || [];
 const collectById = {};
 COLLECT.forEach(c=>c.points.forEach(pt=>collectById[pt.id]={...pt,cat:c}));
 const collectedCount = cat => cat.points.filter(pt=>S.collectDone[pt.id]).length;
@@ -82,7 +83,7 @@ function textMatch(hay, q){
 /* ---------- 导航 ---------- */
 const NAV = [
   ["overview","🏠","总览"],["story","🎬","剧情"],["missions","🩷","主线任务"],["map","🗺️","地图标记"],
-  ["side","⭐","支线 · 陌生人"],["endings","🏁","结局"],["money","💰","赚钱储蓄"],["hundred","💯","100% 清单"],["settings","⚙️","设置 · 更新"],
+  ["side","⭐","支线 · 陌生人"],["catalog","🚗","图鉴 · 房产"],["trophies","🏆","奖杯成就"],["pcmods","🖥️","PC 游玩与 MOD"],["endings","🏁","结局"],["money","💰","赚钱储蓄"],["hundred","💯","100% 清单"],["settings","⚙️","设置 · 更新"],
 ];
 function renderNav(){
   const p = progress();
@@ -872,6 +873,12 @@ function palSearch(q){
   COLLECT.forEach(c=>c.points.forEach(pt=>pool.push({kind:c.name,title:`${c.icon} ${pt.name}`,
     sub:S.collectDone[pt.id]?"已收集":"收集品",collectId:pt.id,
     hay:`${c.name} ${pt.name} ${pt.note||""}`.toLowerCase()})));
+  (D.vehicles||[]).forEach(v=>pool.push({kind:"车辆",title:`🚗 ${v.nameEn} ${v.nameZh||""}`,sub:v.type||"",view:"catalog",hay:`${v.nameEn} ${v.nameZh||""} ${v.type||""} ${v.obtain||""}`.toLowerCase()}));
+  (D.weapons||[]).forEach(v=>pool.push({kind:"武器",title:`🔫 ${v.nameEn} ${v.nameZh||""}`,sub:v.type||"",view:"catalog",hay:`${v.nameEn} ${v.nameZh||""} ${v.type||""} ${v.obtain||""}`.toLowerCase()}));
+  (D.properties||[]).forEach(v=>pool.push({kind:"房产",title:`🏠 ${v.nameEn} ${v.nameZh||""}`,sub:v.type||"",view:"catalog",hay:`${v.nameEn} ${v.nameZh||""} ${v.loc||""}`.toLowerCase()}));
+  (D.trophies||[]).forEach(v=>pool.push({kind:"奖杯",title:`🏆 ${v.nameEn} ${v.nameZh||""}`,sub:v.missable?"⚠️ 易错过":"",view:"trophies",hay:`${v.nameEn} ${v.nameZh||""} ${v.condition||""}`.toLowerCase()}));
+  ((D.modsSection||{}).mods||[]).forEach(v=>pool.push({kind:"MOD",title:`🧩 ${v.name}`,sub:v.author||"",view:"pcmods",hay:`${v.name} ${v.author||""} ${v.desc||""}`.toLowerCase()}));
+  ((D.modsSection||{}).ports||[]).forEach(v=>pool.push({kind:"移植资讯",title:`⚠️ ${v.name}`,sub:"玩家移植 · 风险说明",view:"pcmods",hay:`${v.name} ${v.author||""} 启动器 移植`.toLowerCase()}));
   if(S.spoiler) D.endings.forEach(e=>pool.push({kind:"结局",title:`${e.name} ${e.zh}`,sub:e.tier,view:"endings",
     hay:`${e.name} ${e.zh}`.toLowerCase()}));
   palItems=(q?pool.filter(p=>textMatch(p.hay,q)):pool.slice(0,9)).slice(0,14); palSel=0;
@@ -922,7 +929,7 @@ function buildExport(){
   Object.keys(S.done||{}).forEach(id=>{ if(S.done[id]) progress[toSpaceId(id)]=true; });
   const counts={};
   Object.entries(S.counts||{}).forEach(([id,v])=>counts[toSpaceId(id)]=v);
-  return { format:"gta6-guide-progress", version:"1.2.0", exportedAt:new Date().toISOString(),
+  return { format:"gta6-guide-progress", version:"1.3.0", exportedAt:new Date().toISOString(),
     progress, done:S.done, fav:S.fav, counts, countsLocal:S.counts,
     collectDone:S.collectDone, savings:S.savings, checking:S.checking,
     endingCheck:S.endingCheck, spoiler:S.spoiler, route:S.route };
@@ -976,6 +983,255 @@ $("#importBtn").onclick=async()=>{
     if(v) applyImport(v); }catch(e){ toast("导入失败：" + e); }
 };
 
+/* ---------- v1.3 图鉴 / 奖杯 / PC游玩与MOD ---------- */
+let catalogTab="vehicles", catalogQ="";
+const CATALOG_TABS=[["vehicles","🚗 车辆"],["weapons","🔫 武器"],["properties","🏠 房产 · 生意"]];
+function catalogItems(){ return D[catalogTab]||[]; }
+function viewCatalog(){
+  const meta=D.catalogMeta||{};
+  const items=catalogItems().filter(v=>textMatch(`${v.nameEn} ${v.nameZh||""} ${v.type||""} ${v.obtain||""} ${v.loc||""}`,catalogQ));
+  const cards=items.map(v=>`<div class="card cat-card">
+    <div class="cat-head"><b>${esc(v.nameZh||v.nameEn)}</b><span class="chip">${esc(v.type||"")}</span>
+    ${v.precision==="exact"?'<span class="chip teal">精确位置</span>':v.precision==="place"?'<span class="chip">地点级</span>':""}</div>
+    <div class="cat-en">${esc(v.nameEn)}</div>
+    <p>${esc(v.obtain||v.income||"")}</p>
+    ${v.loc?`<p>📍 ${esc(v.loc)}</p>`:""}
+    ${v.price?`<p>💲 ${esc(v.price)}</p>`:""}
+    ${v.income&&v.obtain?`<p>收益：${esc(v.income)}</p>`:""}
+    ${v.gx!=null?`<button class="btn ghost sm" data-catmap="${esc(v.nameEn)}">📍 在地图看</button>`:""}
+    ${v.source?`<div class="cat-src"><a href="${esc(v.source)}" target="_blank" rel="noreferrer">来源</a></div>`:""}
+  </div>`).join("");
+  return head("图鉴 · 房产",`车辆 ${(D.vehicles||[]).length} · 武器 ${(D.weapons||[]).length} · 房产生意 ${(D.properties||[]).length}（收录口径见页脚与 README，未核实的不收）。有坐标的条目可在地图图层里看。`)
+  + `<div class="toolbar-row">${CATALOG_TABS.map(([k,l])=>`<button class="mchip dark ${catalogTab===k?"active":""}" data-cattab="${k}">${l} ${(D[k]||[]).length}</button>`).join("")}
+     <input class="search-input" id="catalogSearch" placeholder="搜索名称/类型/位置（支持拼音）" value="${esc(catalogQ)}"></div>
+     <div class="grid cols3">${cards||'<div class="card">没有匹配条目</div>'}</div>`
+  + (meta.countsNote?`<div class="card" style="margin-top:14px"><b>收录口径</b><p style="line-height:1.8">${esc(meta.countsNote)}</p></div>`:"")
+  + sourcesHtml();
+}
+function bindCatalog(){
+  $$("[data-cattab]").forEach(b=>b.onclick=()=>{catalogTab=b.dataset.cattab;render(false);});
+  const inp=$("#catalogSearch"); if(inp) inp.addEventListener("input",e=>{catalogQ=e.target.value;
+    const pos=inp.selectionStart; render(false); const n=$("#catalogSearch"); n.focus(); n.setSelectionRange(pos,pos);});
+  $$("[data-catmap]").forEach(b=>b.onclick=()=>{
+    const v=catalogItems().find(x=>x.nameEn===b.dataset.catmap); if(!v||v.gx==null)return;
+    const catKey=catalogTab; if(!S.collectCats.includes(catKey))S.collectCats.push(catKey);
+    saveState(); go("map"); mapState.base="game"; mapState.cx=v.gx; mapState.cy=v.gy;
+    mapState.scale=Math.max(mapState.scale,0.6); mapState.fitted=true; render(false);
+    toast(`📍 ${v.nameZh||v.nameEn} 已定位`);
+  });
+}
+let trophyQ="";
+function viewTrophies(){
+  const list=(D.trophies||[]).filter(t=>textMatch(`${t.nameEn} ${t.nameZh||""} ${t.condition||""}`,trophyQ));
+  const done=(D.trophies||[]).filter(t=>S.trophyDone[t.nameEn]).length;
+  const miss=D.missables||[];
+  return head("奖杯 · 成就",`共 ${(D.trophies||[]).length} 个，已达成 ${done}。⚠️ 为易错过/限时相关，与会错过任务联动提醒。`)
+  + `<div class="toolbar-row"><input class="search-input" id="trophySearch" placeholder="搜索奖杯（支持拼音）" value="${esc(trophyQ)}" style="flex:1"></div>
+  <div class="card" style="margin-bottom:14px"><b>⚠️ 会错过任务联动提醒</b>
+    <p style="line-height:1.9">${miss.map(m=>`第${m.ch}章 ${esc(m.zh)}（${esc(m.name)}）— ${esc(m.deadline)}`).join("<br>")}</p></div>
+  <div class="grid cols2">${list.map(t=>`<div class="card cat-card ${S.trophyDone[t.nameEn]?"done-card":""}">
+    <label class="cat-head" style="cursor:pointer"><input type="checkbox" data-trophy="${esc(t.nameEn)}" ${S.trophyDone[t.nameEn]?"checked":""}>
+    <b>${esc(t.nameZh||t.nameEn)}</b>${t.missable?'<span class="chip warn">⚠️ 易错过</span>':""}</label>
+    <div class="cat-en">${esc(t.nameEn)}</div><p>${esc(t.condition||"")}</p>
+    ${t.note?`<p>${esc(t.note)}</p>`:""}
+    ${t.source?`<div class="cat-src"><a href="${esc(t.source)}" target="_blank" rel="noreferrer">来源</a></div>`:""}
+  </div>`).join("")||'<div class="card">没有匹配奖杯</div>'}</div>` + sourcesHtml();
+}
+function bindTrophies(){
+  $$("[data-trophy]").forEach(c=>c.onchange=()=>{S.trophyDone[c.dataset.trophy]=c.checked;saveState();render(false);});
+  const inp=$("#trophySearch"); if(inp) inp.addEventListener("input",e=>{trophyQ=e.target.value;
+    const pos=inp.selectionStart; render(false); const n=$("#trophySearch"); n.focus(); n.setSelectionRange(pos,pos);});
+}
+function viewPcMods(){
+  const M=D.modsSection||{};
+  const link=(u,l)=>u?`<a href="${esc(u)}" target="_blank" rel="noreferrer">${l||"官方页"}</a>`:"";
+  return head("PC 游玩与 MOD","官方 PC 版尚未公布。这一页分清：正规串流方式、玩家移植启动器的资讯与风险、可核实的单机工具、假修改器避坑。")
+  + `<div class="card warn-card"><b>⚠️ 现状先说清</b><p style="line-height:1.9">${esc(M.statusNote||"官方 PC 版未公布，所谓 PC 修改器/解锁工具多为诈骗或病毒，谨防上当。")}</p></div>
+  <div class="section-title">✅ 正规方式：在 PC 上玩（串流自有主机）</div>
+  <div class="grid cols2">${(M.officialWays||[]).map(w=>`<div class="card cat-card">
+    <div class="cat-head"><b>${esc(w.name)}</b></div><p><b>需要：</b>${esc(w.need||"")}</p><p>${esc(w.desc||"")}</p>
+    <div class="cat-src">${link(w.url,"官方链接")}</div></div>`).join("")||'<div class="card">暂无</div>'}</div>
+  <div class="section-title">⚠️ 玩家移植启动器（仅资讯与风险，不提供下载/教程）</div>
+  <div class="grid cols2">${(M.ports||[]).map(w=>`<div class="card cat-card">
+    <div class="cat-head"><b>${esc(w.name)}</b><span class="chip warn">非官方移植</span></div>
+    ${w.author?`<p><b>作者/团队：</b>${esc(w.author)}</p>`:""}
+    ${w.versions?`<p><b>版本演进：</b>${esc(w.versions)}</p>`:""}
+    ${w.perf?`<p><b>帧数/画质：</b>${esc(w.perf)}</p>`:""}
+    <p><b>当前状态：</b>${esc(w.status||"")}</p>
+    ${w.identify?`<p><b>真假识别：</b>${esc(w.identify)}</p>`:""}
+    <p><b>风险：</b>${esc(w.risk||"")}</p>
+    <div class="cat-src">${link(w.url,"资讯页")}</div></div>`).join("")||'<div class="card">暂无</div>'}</div>
+  <div class="section-title">🧩 可核实的单机工具 / MOD</div>
+  <div class="grid cols2">${(M.mods||[]).map(w=>`<div class="card cat-card">
+    <div class="cat-head"><b>${esc(w.name)}</b><span class="chip">${esc(w.origin||"")}</span><span class="chip">${esc(w.type||"")}</span></div>
+    <p><b>作者：</b>${esc(w.author||"")} · <b>平台：</b>${esc(w.platform||"")}</p><p>${esc(w.desc||"")}</p>
+    <p><b>风险：</b>${esc(w.risk||"")}</p>
+    <div class="cat-src">${link(w.url,"官方发布页")}</div></div>`).join("")||'<div class="card">目前没有可核实的条目——PC 版未出，画面/载具类 mod 还不存在，宁缺毋滥。</div>'}</div>
+  ${(M.domesticTools||[]).length?`<div class="section-title">🇨🇳 国内工具（已核实）</div>
+  <div class="grid cols2">${M.domesticTools.map(w=>`<div class="card cat-card"><div class="cat-head"><b>${esc(w.name)}</b></div>
+    <p><b>作者：</b>${esc(w.author||"")}</p><p>${esc(w.desc||"")}</p><p><b>风险：</b>${esc(w.risk||"")}</p>
+    <div class="cat-src">${link(w.url,"发布页")}</div></div>`).join("")}</div>`:""}
+  <div class="section-title">🚫 假修改器避坑名单</div>
+  <div class="card"><p style="line-height:1.95">${(M.eliminated||[]).map(e=>`<b>${esc(e.name)}</b> — ${esc(e.reason)}`).join("<br>")||"暂无"}</p>
+  <p style="line-height:1.95;margin-top:8px"><b>通用识别：</b>收费解锁、要求关闭杀毒、索要账号密码/验证码、无数字签名、仿冒官网域名——见到就关掉。</p></div>
+  <div class="section-title">👀 关注清单（等 PC 版）</div>
+  <div class="grid cols2">${(M.watchlist||[]).map(w=>`<div class="card cat-card"><div class="cat-head"><b>${esc(w.name)}</b></div>
+    <p>${esc(w.why||"")}</p><div class="cat-src">${link(w.url,"站点")}</div></div>`).join("")}</div>
+  ${(M.rumors||[]).length?`<div class="section-title">🗞️ PC 版传闻（非官方）</div>
+  <div class="card"><p style="line-height:1.95">${M.rumors.map(r=>`${esc(r.text)}（来源：${esc(r.source||"")}；${esc(r.note||"传闻，未经官方证实")}）`).join("<br>")}</p></div>`:""}`
+  + sourcesHtml();
+}
+
+/* ---------- v1.3 镜像 / 字号 / 手柄 / 分享卡 / 数据热更新 ---------- */
+const DEFAULT_MIRRORS=[
+  {name:"GitHub 直连",prefix:"",enabled:true},
+  {name:"gh-proxy.com",prefix:"https://gh-proxy.com/",enabled:true},
+  {name:"ghproxy.net",prefix:"https://ghproxy.net/",enabled:true},
+  {name:"ghfast.top",prefix:"https://ghfast.top/",enabled:false},
+];
+const mirrors=()=> (Array.isArray(S.mirrors)&&S.mirrors.length?S.mirrors:DEFAULT_MIRRORS);
+const mirrorUrl=(prefix,url)=> prefix&&/^https:\/\/github\.com\//.test(url)? prefix+url : url;
+async function fetchViaMirrors(url){
+  const list=mirrors().filter(m=>m.enabled);
+  const errs=[];
+  if(S.mirrorMode==="auto"&&list.length>1&&invoke){
+    const timed=await Promise.all(list.map(async m=>{
+      const t0=performance.now();
+      try{ const text=await invoke("fetch_text",{url:mirrorUrl(m.prefix,url)});
+        return {m,text,ms:Math.round(performance.now()-t0)}; }
+      catch(e){ errs.push(`${m.name}: ${e}`); return null; }
+    }));
+    const ok=timed.filter(Boolean).sort((a,b)=>a.ms-b.ms);
+    if(ok.length) return ok[0];
+    throw new Error("全部镜像失败："+errs.join("；"));
+  }
+  for(const m of list.length?list:[{name:"直连",prefix:""}]){
+    const t0=performance.now();
+    try{ const text=await invoke("fetch_text",{url:mirrorUrl(m.prefix,url)});
+      return {m,text,ms:Math.round(performance.now()-t0)}; }
+    catch(e){ errs.push(`${m.name}: ${e}`); }
+  }
+  throw new Error("全部镜像失败："+errs.join("；"));
+}
+function applyFontScale(){
+  const z=Number(S.fontScale)||1;
+  document.getElementById("app").style.zoom=z;
+}
+let gpPrev=[], gpFocusIdx=-1, gpLastMove=0;
+function gpFocusables(){
+  return $$("#content .mission, #content .cat-card, #nav .nav-item, #content button, #topbar button")
+    .filter(el=>el.offsetParent!==null);
+}
+function gpMove(dir){
+  const items=gpFocusables(); if(!items.length)return;
+  gpFocusIdx=Math.max(0,Math.min(items.length-1,gpFocusIdx+dir));
+  items.forEach((el,i)=>el.classList.toggle("gp-focus",i===gpFocusIdx));
+  items[gpFocusIdx].scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+function gpLoop(){
+  const gps=navigator.getGamepads?navigator.getGamepads():[];
+  const gp=[...gps].find(Boolean);
+  if(gp){
+    const b=gp.buttons.map(x=>x.pressed);
+    const ax=gp.axes[1]||0, now=performance.now();
+    const down=b[13]||ax>0.6, up=b[12]||ax<-0.6;
+    if((down||up)&&now-gpLastMove>220){ gpLastMove=now; gpMove(down?1:-1); }
+    const pressed=i=>b[i]&&!gpPrev[i];
+    if(pressed(0)){ const items=gpFocusables(); const el=items[gpFocusIdx];
+      if(el){ const cb=el.querySelector('input[type=checkbox]'); if(cb){cb.checked=!cb.checked;cb.dispatchEvent(new Event("change"));} else el.click(); } }
+    if(pressed(1)){ closePalette(); $("#inspector").classList.add("hidden"); }
+    if(pressed(4)||pressed(5)){ const idx=NAV.findIndex(n=>n[0]===S.view);
+      const n=NAV[(idx+(pressed(5)?1:-1)+NAV.length)%NAV.length]; gpFocusIdx=-1; go(n[0]); }
+    gpPrev=b;
+  }
+  requestAnimationFrame(gpLoop);
+}
+function drawShareCard(){
+  const p=progress();
+  const cv=document.createElement("canvas"); cv.width=1200; cv.height=675;
+  const x=cv.getContext("2d");
+  const g=x.createLinearGradient(0,0,0,675);
+  g.addColorStop(0,"#ffb37c"); g.addColorStop(.55,"#ffe9c4"); g.addColorStop(1,"#3d9aa4");
+  x.fillStyle=g; x.fillRect(0,0,1200,675);
+  x.beginPath(); x.arc(1020,120,90,0,7); x.fillStyle="rgba(255,246,220,.9)"; x.fill();
+  const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r);};
+  rr(60,60,1080,555,36); x.fillStyle="rgba(62,36,22,.78)"; x.fill();
+  x.strokeStyle="rgba(255,214,175,.6)"; x.lineWidth=2; x.stroke();
+  x.fillStyle="#fff7ec"; x.font="800 54px 'Microsoft YaHei UI',sans-serif";
+  x.fillText("GTA6 攻略 · Leonida 指南",110,150);
+  x.font="400 28px 'Microsoft YaHei UI',sans-serif"; x.fillStyle="#ffd9ae";
+  x.fillText("我的 Leonida 完成度",110,198);
+  const pct=Math.round(p.main/p.mainTotal*100);
+  x.font="800 120px 'Microsoft YaHei UI',sans-serif"; x.fillStyle="#fff7ec";
+  x.fillText(pct+"%",110,340);
+  x.font="400 30px 'Microsoft YaHei UI',sans-serif";
+  x.fillText(`主线 ${p.main}/${p.mainTotal}`,470,270);
+  x.fillText(`支线+陌生人 ${p.side+p.strg}/${p.sideTotal+p.strgTotal}`,470,322);
+  x.fillText(`100% 清单 ${p.hund}/${p.hundTotal}`,470,374);
+  const coll=COLLECT.reduce((a,c)=>a+collectedCount(c),0);
+  const collTotal=COLLECT.reduce((a,c)=>a+c.points.length,0);
+  x.fillText(`收集点位 ${coll}/${collTotal}`,470,426);
+  D.chapters.forEach((c,i)=>{
+    const ms=D.missions.filter(m=>m.ch===c.n), dn=ms.filter(m=>S.done[m.id]).length;
+    const y=478+i*26;
+    x.font="400 21px 'Microsoft YaHei UI',sans-serif"; x.fillStyle="#ffeedd";
+    x.fillText(`第${c.n}章 ${dn}/${ms.length}`,110,y+6);
+    rr(300,y-12,620,14,7); x.fillStyle="rgba(255,236,214,.25)"; x.fill();
+    rr(300,y-12,620*(ms.length?dn/ms.length:0),14,7); x.fillStyle="#ec407a"; x.fill();
+  });
+  x.font="400 22px 'Microsoft YaHei UI',sans-serif"; x.fillStyle="rgba(255,247,236,.75)";
+  x.fillText("非官方攻略工具 · SadLIU666/GTA6-Guide",110,645);
+  return cv;
+}
+async function saveShareCard(){
+  const cv=drawShareCard();
+  const dataUrl=cv.toDataURL("image/png");
+  if(invoke){
+    try{ const path=await invoke("save_png",{base64:dataUrl.split(",")[1],filename:"gta6-progress-card.png"});
+      if(path) toast("✅ 分享卡已保存："+path); return; }
+    catch(e){ toast("保存失败："+e); return; }
+  }
+  const a=document.createElement("a"); a.href=dataUrl; a.download="gta6-progress-card.png"; a.click();
+}
+const DATA_PACK_URL="https://github.com/SadLIU666/GTA6-Guide/releases/latest/download/data.json";
+function applyDataPack(pack){
+  if(!pack||typeof pack!=="object") return false;
+  const payload=pack.payload||pack;
+  ["vehicles","weapons","trophies","properties","modsSection","catalogMeta"].forEach(k=>{
+    if(payload[k]!=null) D[k]=payload[k];
+  });
+  if(Array.isArray(payload.collectibles)&&payload.collectibles.length){
+    const byKey=Object.fromEntries(COLLECT.map(c=>[c.key,c]));
+    payload.collectibles.forEach(c=>{ byKey[c.key]=c; });
+    COLLECT=Object.values(byKey);
+    Object.keys(collectById).forEach(k=>delete collectById[k]);
+    COLLECT.forEach(c=>c.points.forEach(pt=>collectById[pt.id]={...pt,cat:c}));
+  }
+  if(pack.dataVersion) S.dataVersion=pack.dataVersion;
+  return true;
+}
+async function loadDataPack(){
+  if(!invoke) return;
+  try{ const text=await invoke("load_data_pack");
+    if(text){ const pack=JSON.parse(text); if(applyDataPack(pack)) saveState(); } }
+  catch(e){ /* 数据包损坏则用内置数据，不阻塞启动 */ }
+}
+async function checkDataUpdate(box){
+  if(!invoke){ box.innerHTML="浏览器预览模式不支持数据热更新。"; return; }
+  box.innerHTML="正在通过镜像拉取数据包清单…";
+  try{
+    const {m,text,ms}=await fetchViaMirrors(DATA_PACK_URL);
+    const pack=JSON.parse(text);
+    if(!pack.dataVersion||!pack.payload) throw new Error("数据包格式不正确");
+    if(String(pack.dataVersion)===String(S.dataVersion)){
+      box.innerHTML=`数据已是最新（${esc(pack.dataVersion)}，经 ${esc(m.name)} ${ms}ms）。`; return;
+    }
+    await invoke("save_data_pack",{content:text});
+    applyDataPack(pack); saveState(); render(false);
+    box.innerHTML=`✅ 数据包已更新到 ${esc(pack.dataVersion)}（经 ${esc(m.name)} ${ms}ms），旧包已备份可回滚。`;
+  }catch(e){ box.innerHTML="❌ 数据更新失败："+esc(e.message||e); }
+}
+
 /* ---------- 设置 / 自动更新 ---------- */
 let updateInfo=null, updatePath=null, appInfoCache=null;
 function viewSettings(){
@@ -995,9 +1251,38 @@ function viewSettings(){
         <button class="btn ghost" id="setExportBtn">导出进度</button>
         <button class="btn ghost" id="setImportBtn">导入进度</button>
       </div></div>
+    <div class="card"><b style="font-size:17px">🔤 字号缩放</b>
+      <p style="margin:10px 0;line-height:1.8;color:#5d3d24">副屏离得远时放大全界面。手柄：方向键/左摇杆移动焦点，A 确认/勾选，B 返回，LB/RB 切换分区。</p>
+      <div style="display:flex;gap:9px">${[[1,"标准"],[1.15,"大"],[1.3,"特大"]].map(([z,l])=>`<button class="btn ${Number(S.fontScale)===z?"":"ghost"}" data-font="${z}">${l}</button>`).join("")}</div></div>
+    <div class="card"><b style="font-size:17px">🖼️ 进度分享卡</b>
+      <p style="margin:10px 0;line-height:1.8;color:#5d3d24">生成完成度图片（总进度/各章/收集数），不带个人隐私，可发抖音/朋友圈。</p>
+      <button class="btn" id="shareCardBtn">生成分享卡 PNG</button>
+      <div id="sharePreview" style="margin-top:12px"></div></div>
+    <div class="card" style="grid-column:1/-1"><b style="font-size:17px">🪞 国内镜像源</b>
+      <p style="margin:10px 0;line-height:1.8;color:#5d3d24">检查更新/下载/数据包都走镜像：自动模式并发测速选最快，失败自动切换；下载后 SHA256 校验不变。镜像是第三方转发，只提供速度不提供信任。</p>
+      <div style="display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:10px">
+        <label style="font-size:14px">模式 <select id="mirrorModeSel" style="padding:9px 12px;border-radius:12px;border:1px solid #e6cda9;background:#fffdf8">
+          <option value="auto" ${S.mirrorMode!=="manual"?"selected":""}>自动测速选最快</option>
+          <option value="manual" ${S.mirrorMode==="manual"?"selected":""}>按列表顺序（手动）</option></select></label>
+        <button class="btn ghost" id="mirrorTestBtn">测速全部镜像</button>
+        <span id="mirrorTestResult" style="font-size:14px"></span></div>
+      <div id="mirrorList">${mirrors().map((m,i)=>`<div style="display:flex;gap:9px;align-items:center;padding:7px 0;border-top:1px dashed #ecd9ba">
+        <label style="display:flex;gap:7px;align-items:center;min-width:170px"><input type="checkbox" data-mirror-on="${i}" ${m.enabled?"checked":""}><b>${esc(m.name)}</b></label>
+        <code style="flex:1;word-break:break-all">${esc(m.prefix||"（直连）")}</code>
+        <button class="btn ghost sm" data-mirror-up="${i}">↑</button>
+        <button class="btn ghost sm" data-mirror-del="${i}">删除</button></div>`).join("")}</div>
+      <div style="display:flex;gap:9px;flex-wrap:wrap;margin-top:11px">
+        <input class="search-input" id="mirrorNameInput" placeholder="镜像名称" style="width:160px">
+        <input class="search-input" id="mirrorPrefixInput" placeholder="前缀，如 https://gh-proxy.com/" style="flex:1;min-width:240px">
+        <button class="btn ghost" id="mirrorAddBtn">添加镜像</button></div></div>
+    <div class="card" style="grid-column:1/-1"><b style="font-size:17px">📦 攻略数据热更新</b>
+      <p style="margin:10px 0;line-height:1.8;color:#5d3d24">图鉴/奖杯/收集点位等数据与软件分离：从仓库 Release 的 data.json 拉取新数据包（当前数据版本：<b>${esc(S.dataVersion||"内置")}</b>），版本比对后应用，旧包自动备份可回滚；数据包损坏时自动用内置数据。</p>
+      <div style="display:flex;gap:9px;flex-wrap:wrap"><button class="btn" id="dataUpdateBtn">检查数据更新</button>
+      <button class="btn ghost" id="dataRollbackBtn">回滚上一版数据</button></div>
+      <div id="dataResult" style="margin-top:11px;line-height:1.85;color:#5d3d24"></div></div>
     <div class="card" style="grid-column:1/-1"><b style="font-size:17px">⬆️ 检查更新</b>
       <p style="margin:10px 0;line-height:1.8;color:#5d3d24">默认更新源为 GitHub 仓库 SadLIU666/GTA6-Guide 的最新 Release 清单，可改成自建清单地址（格式：<code>{"version":"1.3.0","url":"https://…/setup.exe","sha256":"…","notes":"…"}</code>）。
-      下载后先校验 SHA256 再提示安装，不会自动运行。当前版本 v1.2.0。</p>
+      下载后先校验 SHA256 再提示安装，不会自动运行。当前版本 v1.3.0。</p>
       <div style="display:flex;gap:9px;flex-wrap:wrap">
         <input class="search-input" id="updateUrlInput" style="flex:1;min-width:280px"
           placeholder="更新清单地址（默认 GitHub 官方源）" value="${esc(S.updateUrl||"")}">
@@ -1007,7 +1292,7 @@ function viewSettings(){
         ${S.updateUrl?"已配置更新源，点「检查更新」拉取清单。":"⚠️ 更新源为空，将使用默认 GitHub 更新源。"}
       </div></div>
     <div class="card" style="grid-column:1/-1"><b style="font-size:17px">ℹ️ 关于</b>
-      <p style="margin:10px 0;line-height:1.9;color:#5d3d24" id="aboutText">GTA6 攻略 · Leonida 指南 v1.2.0（Tauri 2 + Rust）<br>
+      <p style="margin:10px 0;line-height:1.9;color:#5d3d24" id="aboutText">GTA6 攻略 · Leonida 指南 v1.3.0（Tauri 2 + Rust）<br>
       进度保存在本机应用数据目录 state.json，兼容 v1.1 旧进度。地图瓦片 WebP 本地打包，离线可用；夜色为滤镜效果，非游戏夜图瓦片。</p></div>
   </div>` + sourcesHtml();
 }
@@ -1019,6 +1304,35 @@ function bindSettings(){
     toast("导入策略："+(S.importMode==="overwrite"?"覆盖":"合并取并集"));};
   $("#updateUrlInput").addEventListener("change",e=>{S.updateUrl=e.target.value.trim();saveState();render(false);});
   $("#checkUpdateBtn").onclick=checkUpdate;
+  $$("[data-font]").forEach(b=>b.onclick=()=>{S.fontScale=Number(b.dataset.font);saveState();applyFontScale();render(false);});
+  $("#shareCardBtn").onclick=async()=>{ const cv=drawShareCard();
+    $("#sharePreview").innerHTML=`<img src="${cv.toDataURL("image/png")}" style="width:100%;border-radius:16px">`;
+    await saveShareCard(); };
+  $("#mirrorModeSel").onchange=e=>{S.mirrorMode=e.target.value;saveState();toast("镜像模式："+(S.mirrorMode==="manual"?"手动顺序":"自动测速"));};
+  const saveMirrors=list=>{S.mirrors=list;saveState();render(false);};
+  $$("[data-mirror-on]").forEach(c=>c.onchange=()=>{const l=mirrors().map(m=>({...m}));l[+c.dataset.mirrorOn].enabled=c.checked;saveMirrors(l);});
+  $$("[data-mirror-del]").forEach(b=>b.onclick=()=>{const l=mirrors().map(m=>({...m}));l.splice(+b.dataset.mirrorDel,1);saveMirrors(l);});
+  $$("[data-mirror-up]").forEach(b=>b.onclick=()=>{const l=mirrors().map(m=>({...m}));const i=+b.dataset.mirrorUp;
+    if(i>0){[l[i-1],l[i]]=[l[i],l[i-1]];saveMirrors(l);}});
+  $("#mirrorAddBtn").onclick=()=>{const name=$("#mirrorNameInput").value.trim(),prefix=$("#mirrorPrefixInput").value.trim();
+    if(!name||!/^https:\/\//.test(prefix)){toast("请填写镜像名称与 https 前缀");return;}
+    saveMirrors([...mirrors().map(m=>({...m})),{name,prefix:prefix.endsWith("/")?prefix:prefix+"/",enabled:true}]);};
+  $("#mirrorTestBtn").onclick=async()=>{ const out=$("#mirrorTestResult");
+    if(!invoke){out.textContent="浏览器预览不支持测速";return;}
+    out.textContent="测速中…";
+    const res=await Promise.all(mirrors().map(async m=>{const t0=performance.now();
+      try{await invoke("fetch_text",{url:mirrorUrl(m.prefix,DEFAULT_UPDATE_URL)});
+        return `${m.name} ${Math.round(performance.now()-t0)}ms ✅`;}
+      catch(e){return `${m.name} ❌`;}}));
+    out.textContent=res.join(" · "); };
+  $("#dataUpdateBtn").onclick=()=>checkDataUpdate($("#dataResult"));
+  $("#dataRollbackBtn").onclick=async()=>{ const box=$("#dataResult");
+    if(!invoke){box.innerHTML="浏览器预览不支持。";return;}
+    try{ const text=await invoke("rollback_data_pack");
+      if(text){const pack=JSON.parse(text);applyDataPack(pack);saveState();render(false);
+        box.innerHTML="✅ 已回滚到上一版数据包。";}
+      else box.innerHTML="没有可回滚的备份数据包。";
+    }catch(e){box.innerHTML="❌ 回滚失败："+esc(e.message||e);} };
   if(invoke&&!appInfoCache) invoke("app_info").then(info=>{ appInfoCache=info;
     const el=$("#aboutText"); if(el&&info.dataDir) el.innerHTML+=`<br>数据目录：${esc(info.dataDir)}`;
   }).catch(()=>{});
@@ -1027,14 +1341,14 @@ async function checkUpdate(){
   const box=$("#updateResult"); const url=($("#updateUrlInput").value||"").trim();
   const finalUrl=url||DEFAULT_UPDATE_URL; S.updateUrl=finalUrl; saveState();
   if(!invoke){ box.innerHTML="浏览器预览模式不支持检查更新，请在 Windows 软件中使用。"; return; }
-  box.innerHTML="正在拉取更新清单…";
+  box.innerHTML="正在通过镜像拉取更新清单…";
   try{
-    const text=await invoke("fetch_text",{url:finalUrl});
+    const {m:usedMirror,text,ms:mirrorMs}=await fetchViaMirrors(finalUrl);
     const info=JSON.parse(text);
     if(!info.version||!info.url||!info.sha256) throw new Error("清单缺少 version/url/sha256 字段");
     updateInfo=info;
-    const newer=String(info.version)!="1.2.0";
-    box.innerHTML=`清单版本 <b>v${esc(info.version)}</b>${newer?"（与当前 v1.2.0 不同）":"（已是最新）"}
+    const newer=String(info.version)!="1.3.0";
+    box.innerHTML=`经 ${esc(usedMirror.name)}（${mirrorMs}ms）拉取。清单版本 <b>v${esc(info.version)}</b>${newer?"（与当前 v1.3.0 不同）":"（已是最新）"}
       ${info.notes?`<br>${esc(info.notes)}`:""}
       ${newer?`<br><button class="btn teal" id="dlUpdateBtn" style="margin-top:9px">下载并校验 SHA256</button>`:""}`;
     const dl=$("#dlUpdateBtn");
@@ -1046,7 +1360,13 @@ async function downloadUpdate(){
   box.innerHTML="正在下载更新包并校验 SHA256…（大文件可能需要一会儿）";
   try{
     const name=decodeURIComponent(String(updateInfo.url).split("/").pop()||"GTA6-guide-setup.exe");
-    updatePath=await invoke("download_update",{url:updateInfo.url,sha256:updateInfo.sha256,filename:name});
+    let lastErr=null; updatePath=null;
+    for(const m of mirrors().filter(x=>x.enabled)){
+      try{ box.innerHTML=`正在经 ${esc(m.name)} 下载更新包并校验 SHA256…`;
+        updatePath=await invoke("download_update",{url:mirrorUrl(m.prefix,updateInfo.url),sha256:updateInfo.sha256,filename:name});
+        break; }catch(e){ lastErr=e; }
+    }
+    if(!updatePath) throw lastErr||new Error("全部镜像下载失败");
     box.innerHTML=`✅ 下载完成且 SHA256 校验通过：<br><code>${esc(updatePath)}</code><br>
       <button class="btn" id="installUpdateBtn" style="margin-top:9px">运行安装程序</button>
       <span style="opacity:.8">安装前建议先导出进度备份。</span>`;
@@ -1058,7 +1378,8 @@ async function downloadUpdate(){
 
 /* ---------- 渲染分发 ---------- */
 const VIEWS={overview:[viewOverview,bindOverview],story:[viewStory,null],missions:[viewMissions,bindMissions],
-  map:[viewMap,bindMap],side:[viewSide,bindSide],endings:[viewEndings,bindEndings],
+  map:[viewMap,bindMap],side:[viewSide,bindSide],catalog:[viewCatalog,bindCatalog],
+  trophies:[viewTrophies,bindTrophies],pcmods:[viewPcMods,null],endings:[viewEndings,bindEndings],
   money:[viewMoney,bindMoney],hundred:[viewHundred,bindHundred],settings:[viewSettings,bindSettings]};
 function render(scrollTop=true){
   renderNav();
@@ -1067,7 +1388,7 @@ function render(scrollTop=true){
   bind&&bind();
   if(scrollTop) $("#content").scrollTop=0;
 }
-(async()=>{ await loadState();
+(async()=>{ await loadState(); await loadDataPack(); applyFontScale(); gpLoop();
   const h=location.hash.replace("#","").split("&");
   if(VIEWS[h[0]]) S.view=h[0];
   const hp=Object.fromEntries(h.slice(1).map(x=>x.split("=")));
@@ -1084,6 +1405,9 @@ function render(scrollTop=true){
   if(hp.cx&&hp.cy&&hp.scale){ mapState.cx=+hp.cx; mapState.cy=+hp.cy;
     mapState.scale=+hp.scale; mapState.fitted=true; }
   render();
+  if(hp.share==="1"&&S.view==="settings"){ const cv=drawShareCard();
+    const pv=$("#sharePreview"); if(pv){pv.innerHTML=`<img src="${cv.toDataURL("image/png")}" style="width:100%;border-radius:16px">`;
+    pv.scrollIntoView();} }
   const sel=h.find(x=>x.startsWith("sel="));
   if(sel) openInspector(sel.slice(4));
 })();

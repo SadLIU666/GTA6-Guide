@@ -318,3 +318,22 @@ footer.sources a{color:#b3540e}
 ol.steps,ul.steps{padding-left:20px}
 ol.steps li,ul.steps li{margin-bottom:7px}
 code{background:rgba(122,72,38,.14);padding:2px 7px;border-radius:7px;font-size:12.8px;word-break:break-all}
+
+/* ---------- v1.3 ---------- */
+#nav{overflow-y:auto;scrollbar-width:none}
+#nav::-webkit-scrollbar{display:none}
+.toolbar-row{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.mchip.dark{background:rgba(122,72,38,.14);color:var(--ink);border:1px solid #e6cda9}
+.mchip.dark.active{background:linear-gradient(120deg,#ff8a5c,#ec407a);color:#fff;border-color:transparent}
+.cat-card p{line-height:1.8;margin-top:6px}
+.cat-head{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.cat-en{color:var(--ink2);font-size:13px;margin-top:3px}
+.cat-src{margin-top:9px;font-size:13px}
+.cat-src a{color:var(--teal)}
+.chip.teal{background:rgba(20,145,155,.16);color:#0d6b73}
+.chip.warn{background:rgba(214,69,51,.16);color:#a9321f}
+.warn-card{border:1.5px solid rgba(214,69,51,.5);margin-bottom:14px}
+.warn-card p{line-height:1.9;margin-top:6px}
+.done-card{opacity:.72}
+.btn.sm{padding:6px 12px;font-size:13px;margin-top:9px}
+.gp-focus{outline:3px solid var(--pink);outline-offset:2px}

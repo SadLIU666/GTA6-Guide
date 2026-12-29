@@ -89,3 +89,15 @@ npx tauri build --target x86_64-pc-windows-gnu --bundles nsis
 Grand Theft Auto 及相关商标、地图画作 © Rockstar Games。
 中文地名标注为自绘矢量覆盖层，中文任务名为译名；
 任务/结局计数存在攻略站口径分歧，软件内已标注。
+
+## v1.3.0 新增
+
+- **国内镜像源**：检查更新/下载/数据包支持多镜像（GitHub 直连、gh-proxy.com、ghproxy.net 等），自动测速选最快、失败切换、设置里可增删排序；下载后仍做 SHA256 校验。镜像只提供速度不提供信任。
+- **图鉴 · 房产**：车辆 389、武器 66、房产/生意 29（车库为主；核实结论为无可购房产/生意被动收入，价格分歧已标注）。有坐标条目进地图图层。
+- **特技跳跃 + 竞速图层**：特技 397 点（130 跳跃+202 桥下+40 刀锋飞行+25 定点跳伞，100% 任意 300）、竞速 40 点，可勾选联动 100% 计数。
+- **奖杯成就**：55 个奖杯达成条件、易错过标注，与会错过任务联动提醒。
+- **PC 游玩与 MOD 专区**：官方 PC 版未公布。正规串流方式（PS/Xbox Remote Play 等）、玩家移植启动器（VODKA/Leonida/VIctory/PengVIn 等）仅资讯与风险说明（不提供下载/教程）、可核实单机工具、假修改器避坑名单、PC 版传闻标注。
+- **进度分享卡**：一键生成完成度 PNG。
+- **字号缩放 + 手柄导航**：三档字号；手柄方向键/摇杆移动、A 确认、B 返回、LB/RB 切分区。
+- **数据热更新**：图鉴/奖杯/收集点位等数据与软件分离。软件内「设置 · 数据热更新」从本仓库 Release 的 `data.json` 拉取数据包，格式 `{"dataVersion":"1.3.0-1","payload":{...}}`；版本不同才应用，旧包备份为 `data-pack.prev.json` 可一键回滚，数据包损坏自动回退内置数据。
+- **自动构建发布**：`.github/workflows/release.yml`——打 `v*` tag 或手动 dispatch 填版本号，windows runner 构建 NSIS+portable、生成 update.json、带上 data.json 发 Release。地图瓦片不在仓库里，workflow 从上一 Release 的 `GTA6-Guide-source.zip` 资产解压取 `src/tiles/` 与海报 webp 后再构建。

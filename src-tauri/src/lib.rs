@@ -252,6 +252,90 @@ fn open_path(path: String) -> Result<(), String> {
     Ok(())
 }
 
+/* ---------- v1.3 分享卡 / 数据热更新 ---------- */
+fn b64_decode(s: &str) -> Result<Vec<u8>, String> {
+    let table: Vec<Option<u8>> = (0..256)
+        .map(|i| match i as u8 {
+            b'A'..=b'Z' => Some(i as u8 - b'A'),
+            b'a'..=b'z' => Some(i as u8 - b'a' + 26),
+            b'0'..=b'9' => Some(i as u8 - b'0' + 52),
+            b'+' => Some(62),
+            b'/' => Some(63),
+            _ => None,
+        })
+        .collect();
+    let clean: Vec<u8> = s.bytes().filter(|b| !b.is_ascii_whitespace()).collect();
+    let mut out = Vec::new();
+    for chunk in clean.chunks(4) {
+        let mut vals = [0u8; 4];
+        let mut pad = 0;
+        for (i, &c) in chunk.iter().enumerate() {
+            if c == b'=' { pad += 1; }
+            else { vals[i] = table[c as usize].ok_or("base64 含非法字符")?; }
+        }
+        let n = ((vals[0] as u32) << 18) | ((vals[1] as u32) << 12) | ((vals[2] as u32) << 6) | vals[3] as u32;
+        out.push((n >> 16) as u8);
+        if pad < 2 { out.push((n >> 8) as u8); }
+        if pad < 1 { out.push(n as u8); }
+    }
+    Ok(out)
+}
+
+#[tauri::command]
+async fn save_png(app: AppHandle, base64: String, filename: String) -> Result<Option<String>, String> {
+    let bytes = b64_decode(&base64)?;
+    if bytes.len() < 8 || &bytes[1..4] != b"PNG" {
+        return Err("分享卡数据不是有效 PNG".into());
+    }
+    let picked = app.dialog().file()
+        .set_file_name(&filename)
+        .add_filter("PNG 图片", &["png"])
+        .blocking_save_file();
+    let Some(path) = picked else { return Ok(None) };
+    let path = path.into_path().map_err(|e| format!("路径无效: {e}"))?;
+    fs::write(&path, &bytes).map_err(|e| format!("保存分享卡失败: {e}"))?;
+    Ok(Some(path.display().to_string()))
+}
+
+fn data_pack_path(app: &AppHandle, prev: bool) -> Result<PathBuf, String> {
+    let dir = app.path().app_data_dir().map_err(|e| format!("无法定位应用数据目录: {e}"))?;
+    fs::create_dir_all(&dir).map_err(|e| format!("无法创建应用数据目录: {e}"))?;
+    Ok(dir.join(if prev { "data-pack.prev.json" } else { "data-pack.json" }))
+}
+
+#[tauri::command]
+fn load_data_pack(app: AppHandle) -> Result<Option<String>, String> {
+    let path = data_pack_path(&app, false)?;
+    if !path.exists() { return Ok(None); }
+    fs::read_to_string(&path).map(Some).map_err(|e| format!("读取数据包失败: {e}"))
+}
+
+/// 保存新数据包：先校验 JSON 结构，旧包备份为 data-pack.prev.json 供回滚。
+#[tauri::command]
+fn save_data_pack(app: AppHandle, content: String) -> Result<(), String> {
+    let v: Value = serde_json::from_str(&content).map_err(|_| "数据包不是有效 JSON".to_string())?;
+    if v.get("dataVersion").is_none() || v.get("payload").is_none() {
+        return Err("数据包缺少 dataVersion/payload 字段".into());
+    }
+    let path = data_pack_path(&app, false)?;
+    if path.exists() {
+        let prev = data_pack_path(&app, true)?;
+        let _ = fs::copy(&path, &prev);
+    }
+    atomic_write(&path, &content)
+}
+
+/// 回滚：用备份包覆盖当前包，并返回其内容；无备份返回 None。
+#[tauri::command]
+fn rollback_data_pack(app: AppHandle) -> Result<Option<String>, String> {
+    let prev = data_pack_path(&app, true)?;
+    if !prev.exists() { return Ok(None); }
+    let content = fs::read_to_string(&prev).map_err(|e| format!("读取备份数据包失败: {e}"))?;
+    let path = data_pack_path(&app, false)?;
+    atomic_write(&path, &content)?;
+    Ok(Some(content))
+}
+
 pub fn run() {
     // 全局快捷键 Ctrl+Alt+G 呼出/隐藏陪玩小窗
     let shortcut = Shortcut::new(Some(Modifiers::CONTROL | Modifiers::ALT), Code::KeyG);
@@ -281,7 +365,11 @@ pub fn run() {
             show_main,
             fetch_text,
             download_update,
-            open_path
+            open_path,
+            save_png,
+            load_data_pack,
+            save_data_pack,
+            rollback_data_pack
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

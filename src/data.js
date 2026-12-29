@@ -10509,6 +10509,9765 @@ window.GTA_DATA = {
      "note": "near Key Lento;   99 spawn points for 34 counting units; duplicate copies of a title do not add progress"
     }
    ]
+  },
+  {
+   "key": "stunts",
+   "name": "特技跳跃",
+   "icon": "🛹",
+   "total": 397,
+   "target": 300,
+   "checklistId": "c17",
+   "spawnOnly": false,
+   "source": "GTA6Help 开放地图数据 https://gta6help.com/map/data/ （数据集 updated 2026-12-14；stunt-jumps/under-the-bridge/knife-flights/base-jumps/races/race-challenges/drone-races 各分类 JSON，均为 source=gtavimap、verification=game_files、lastChecked 2026-11-30；GTA6Help 自有字段 CC BY 4.0，gtavimap 行条款为可复用、受游戏权利方权利约束，署名 GTAVIMap by jeanropke https://jeanropke.github.io/GTAVIMap/）",
+   "points": [
+    {
+     "id": "stunt-1",
+     "name": "Stunt Jump #1",
+     "gx": -2607,
+     "gy": 4741,
+     "note": "特技跳跃 1/130；附近：Ambrosia；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-7933ea8a；map=https://gta6help.com/map/?place=game%3Astunt-jumps-7933ea8a"
+    },
+    {
+     "id": "stunt-2",
+     "name": "Stunt Jump #2",
+     "gx": -2402,
+     "gy": 4076,
+     "note": "特技跳跃 2/130；附近：Ambrosia；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-cd8c19aa；map=https://gta6help.com/map/?place=game%3Astunt-jumps-cd8c19aa"
+    },
+    {
+     "id": "stunt-3",
+     "name": "Stunt Jump #3",
+     "gx": -2155,
+     "gy": 3981,
+     "note": "特技跳跃 3/130；附近：Ambrosia；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-77dbea49；map=https://gta6help.com/map/?place=game%3Astunt-jumps-77dbea49"
+    },
+    {
+     "id": "stunt-4",
+     "name": "Stunt Jump #4",
+     "gx": -3386,
+     "gy": 3866,
+     "note": "特技跳跃 4/130；附近：Ambrosia；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-e3da2044；map=https://gta6help.com/map/?place=game%3Astunt-jumps-e3da2044"
+    },
+    {
+     "id": "stunt-5",
+     "name": "Stunt Jump #5",
+     "gx": -2323,
+     "gy": 2404,
+     "note": "特技跳跃 5/130；附近：Ambrosia；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-3f015b9b；map=https://gta6help.com/map/?place=game%3Astunt-jumps-3f015b9b"
+    },
+    {
+     "id": "stunt-6",
+     "name": "Stunt Jump #6",
+     "gx": -1948,
+     "gy": 818,
+     "note": "特技跳跃 6/130；附近：Balsero, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-9c59d7b8；map=https://gta6help.com/map/?place=game%3Astunt-jumps-9c59d7b8"
+    },
+    {
+     "id": "stunt-7",
+     "name": "Stunt Jump #7",
+     "gx": -4018,
+     "gy": 479,
+     "note": "特技跳跃 7/130；附近：Buckskin；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-09d79765；map=https://gta6help.com/map/?place=game%3Astunt-jumps-09d79765"
+    },
+    {
+     "id": "stunt-8",
+     "name": "Stunt Jump #8",
+     "gx": -476,
+     "gy": 1295,
+     "note": "特技跳跃 8/130；附近：Crosstown, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-5e3b1098；map=https://gta6help.com/map/?place=game%3Astunt-jumps-5e3b1098"
+    },
+    {
+     "id": "stunt-9",
+     "name": "Stunt Jump #9",
+     "gx": -832,
+     "gy": 768,
+     "note": "特技跳跃 9/130；附近：Crosstown, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-5c9eb74f；map=https://gta6help.com/map/?place=game%3Astunt-jumps-5c9eb74f"
+    },
+    {
+     "id": "stunt-10",
+     "name": "Stunt Jump #10",
+     "gx": 1844,
+     "gy": -1271,
+     "note": "特技跳跃 10/130；附近：Dalton Island；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-eada44d9；map=https://gta6help.com/map/?place=game%3Astunt-jumps-eada44d9"
+    },
+    {
+     "id": "stunt-11",
+     "name": "Stunt Jump #11",
+     "gx": -989,
+     "gy": -507,
+     "note": "特技跳跃 11/130；附近：Downtown, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-9ac2ab3c；map=https://gta6help.com/map/?place=game%3Astunt-jumps-9ac2ab3c"
+    },
+    {
+     "id": "stunt-12",
+     "name": "Stunt Jump #12",
+     "gx": -447,
+     "gy": -531,
+     "note": "特技跳跃 12/130；附近：Downtown, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-60d9962b；map=https://gta6help.com/map/?place=game%3Astunt-jumps-60d9962b"
+    },
+    {
+     "id": "stunt-13",
+     "name": "Stunt Jump #13",
+     "gx": -6306,
+     "gy": 1256,
+     "note": "特技跳跃 13/130；附近：Gellhorn International Raceway；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-211ed4c2；map=https://gta6help.com/map/?place=game%3Astunt-jumps-211ed4c2"
+    },
+    {
+     "id": "stunt-14",
+     "name": "Stunt Jump #14",
+     "gx": -6158,
+     "gy": 1210,
+     "note": "特技跳跃 14/130；附近：Gellhorn International Raceway；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-21fdd66f；map=https://gta6help.com/map/?place=game%3Astunt-jumps-21fdd66f"
+    },
+    {
+     "id": "stunt-15",
+     "name": "Stunt Jump #15",
+     "gx": -3230,
+     "gy": -4933,
+     "note": "特技跳跃 15/130；附近：Grassrivers；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-4350a044；map=https://gta6help.com/map/?place=game%3Astunt-jumps-4350a044"
+    },
+    {
+     "id": "stunt-16",
+     "name": "Stunt Jump #16",
+     "gx": -2226,
+     "gy": -2959,
+     "note": "特技跳跃 16/130；附近：Hamlet；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-395469bd；map=https://gta6help.com/map/?place=game%3Astunt-jumps-395469bd"
+    },
+    {
+     "id": "stunt-17",
+     "name": "Stunt Jump #17",
+     "gx": -2936,
+     "gy": -3141,
+     "note": "特技跳跃 17/130；附近：Hamlet；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-c35c9b84；map=https://gta6help.com/map/?place=game%3Astunt-jumps-c35c9b84"
+    },
+    {
+     "id": "stunt-18",
+     "name": "Stunt Jump #18",
+     "gx": -5304,
+     "gy": 5187,
+     "note": "特技跳跃 18/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-e8887cff；map=https://gta6help.com/map/?place=game%3Astunt-jumps-e8887cff"
+    },
+    {
+     "id": "stunt-19",
+     "name": "Stunt Jump #19",
+     "gx": -4283,
+     "gy": 4918,
+     "note": "特技跳跃 19/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-a3ac7a3d；map=https://gta6help.com/map/?place=game%3Astunt-jumps-a3ac7a3d"
+    },
+    {
+     "id": "stunt-20",
+     "name": "Stunt Jump #20",
+     "gx": -5208,
+     "gy": 4847,
+     "note": "特技跳跃 20/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-00b091e0；map=https://gta6help.com/map/?place=game%3Astunt-jumps-00b091e0"
+    },
+    {
+     "id": "stunt-21",
+     "name": "Stunt Jump #21",
+     "gx": -4617,
+     "gy": 4791,
+     "note": "特技跳跃 21/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-cb858cd9；map=https://gta6help.com/map/?place=game%3Astunt-jumps-cb858cd9"
+    },
+    {
+     "id": "stunt-22",
+     "name": "Stunt Jump #22",
+     "gx": -5374,
+     "gy": 4787,
+     "note": "特技跳跃 22/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-e0714633；map=https://gta6help.com/map/?place=game%3Astunt-jumps-e0714633"
+    },
+    {
+     "id": "stunt-23",
+     "name": "Stunt Jump #23",
+     "gx": -3903,
+     "gy": 4688,
+     "note": "特技跳跃 23/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-4b3554e1；map=https://gta6help.com/map/?place=game%3Astunt-jumps-4b3554e1"
+    },
+    {
+     "id": "stunt-24",
+     "name": "Stunt Jump #24",
+     "gx": -4934,
+     "gy": 4409,
+     "note": "特技跳跃 24/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-5f91510f；map=https://gta6help.com/map/?place=game%3Astunt-jumps-5f91510f"
+    },
+    {
+     "id": "stunt-25",
+     "name": "Stunt Jump #25",
+     "gx": -5445,
+     "gy": 3673,
+     "note": "特技跳跃 25/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-1d97e1cf；map=https://gta6help.com/map/?place=game%3Astunt-jumps-1d97e1cf"
+    },
+    {
+     "id": "stunt-26",
+     "name": "Stunt Jump #26",
+     "gx": -5317,
+     "gy": 3522,
+     "note": "特技跳跃 26/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-496163bf；map=https://gta6help.com/map/?place=game%3Astunt-jumps-496163bf"
+    },
+    {
+     "id": "stunt-27",
+     "name": "Stunt Jump #27",
+     "gx": -5010,
+     "gy": 3338,
+     "note": "特技跳跃 27/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-9e3ca03d；map=https://gta6help.com/map/?place=game%3Astunt-jumps-9e3ca03d"
+    },
+    {
+     "id": "stunt-28",
+     "name": "Stunt Jump #28",
+     "gx": -3598,
+     "gy": 3167,
+     "note": "特技跳跃 28/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-56f2cd87；map=https://gta6help.com/map/?place=game%3Astunt-jumps-56f2cd87"
+    },
+    {
+     "id": "stunt-29",
+     "name": "Stunt Jump #29",
+     "gx": -3523,
+     "gy": 3166,
+     "note": "特技跳跃 29/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-18884cd4；map=https://gta6help.com/map/?place=game%3Astunt-jumps-18884cd4"
+    },
+    {
+     "id": "stunt-30",
+     "name": "Stunt Jump #30",
+     "gx": -5590,
+     "gy": 2985,
+     "note": "特技跳跃 30/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-22513c30；map=https://gta6help.com/map/?place=game%3Astunt-jumps-22513c30"
+    },
+    {
+     "id": "stunt-31",
+     "name": "Stunt Jump #31",
+     "gx": -3145,
+     "gy": 2954,
+     "note": "特技跳跃 31/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-abf9f9d0；map=https://gta6help.com/map/?place=game%3Astunt-jumps-abf9f9d0"
+    },
+    {
+     "id": "stunt-32",
+     "name": "The Hog House",
+     "gx": -5447,
+     "gy": 1129,
+     "note": "源数据具名点位（Stunt Jump #32）；特技跳跃 32/130；附近：Kelly County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-6a05dd28；map=https://gta6help.com/map/?place=game%3Astunt-jumps-6a05dd28"
+    },
+    {
+     "id": "stunt-33",
+     "name": "Stunt Jump #33",
+     "gx": -2726,
+     "gy": -6191,
+     "note": "特技跳跃 33/130；附近：Key Lento；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-3f051668；map=https://gta6help.com/map/?place=game%3Astunt-jumps-3f051668"
+    },
+    {
+     "id": "stunt-34",
+     "name": "Stunt Jump #34",
+     "gx": -2557,
+     "gy": 6088,
+     "note": "特技跳跃 34/130；附近：Leonard County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-07cb53bb；map=https://gta6help.com/map/?place=game%3Astunt-jumps-07cb53bb"
+    },
+    {
+     "id": "stunt-35",
+     "name": "Stunt Jump #35",
+     "gx": -2451,
+     "gy": 6008,
+     "note": "特技跳跃 35/130；附近：Leonard County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-048de3c0；map=https://gta6help.com/map/?place=game%3Astunt-jumps-048de3c0"
+    },
+    {
+     "id": "stunt-36",
+     "name": "Stunt Jump #36",
+     "gx": -1384,
+     "gy": 4636,
+     "note": "特技跳跃 36/130；附近：Leonard County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-fd4e6f0e；map=https://gta6help.com/map/?place=game%3Astunt-jumps-fd4e6f0e"
+    },
+    {
+     "id": "stunt-37",
+     "name": "Stunt Jump #37",
+     "gx": -1985,
+     "gy": 2455,
+     "note": "特技跳跃 37/130；附近：Leonard County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-8a9ac0d3；map=https://gta6help.com/map/?place=game%3Astunt-jumps-8a9ac0d3"
+    },
+    {
+     "id": "stunt-38",
+     "name": "Stunt Jump #38",
+     "gx": -2312,
+     "gy": 2169,
+     "note": "特技跳跃 38/130；附近：Leonard County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-21251ff6；map=https://gta6help.com/map/?place=game%3Astunt-jumps-21251ff6"
+    },
+    {
+     "id": "stunt-39",
+     "name": "Stunt Jump #39",
+     "gx": -2068,
+     "gy": 1035,
+     "note": "特技跳跃 39/130；附近：Leonard County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-997af5ff；map=https://gta6help.com/map/?place=game%3Astunt-jumps-997af5ff"
+    },
+    {
+     "id": "stunt-40",
+     "name": "Stunt Jump #40",
+     "gx": -2533,
+     "gy": 5250,
+     "note": "特技跳跃 40/130；附近：Leonida；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-30b47d7f；map=https://gta6help.com/map/?place=game%3Astunt-jumps-30b47d7f"
+    },
+    {
+     "id": "stunt-41",
+     "name": "Stunt Jump #41",
+     "gx": -1140,
+     "gy": 1560,
+     "note": "特技跳跃 41/130；附近：Leonida；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-6a95393a；map=https://gta6help.com/map/?place=game%3Astunt-jumps-6a95393a"
+    },
+    {
+     "id": "stunt-42",
+     "name": "Stunt Jump #42",
+     "gx": -5011,
+     "gy": 139,
+     "note": "特技跳跃 42/130；附近：Leonida；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-7c2ae5ef；map=https://gta6help.com/map/?place=game%3Astunt-jumps-7c2ae5ef"
+    },
+    {
+     "id": "stunt-43",
+     "name": "Stunt Jump #43",
+     "gx": -4203,
+     "gy": -673,
+     "note": "特技跳跃 43/130；附近：Leonida；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-e5da1c7b；map=https://gta6help.com/map/?place=game%3Astunt-jumps-e5da1c7b"
+    },
+    {
+     "id": "stunt-44",
+     "name": "Stunt Jump #44",
+     "gx": -1110,
+     "gy": -279,
+     "note": "特技跳跃 44/130；附近：Little Cuba, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-92737483；map=https://gta6help.com/map/?place=game%3Astunt-jumps-92737483"
+    },
+    {
+     "id": "stunt-45",
+     "name": "Stunt Jump #45",
+     "gx": -1076,
+     "gy": -280,
+     "note": "特技跳跃 45/130；附近：Little Cuba, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-3a61c4f5；map=https://gta6help.com/map/?place=game%3Astunt-jumps-3a61c4f5"
+    },
+    {
+     "id": "stunt-46",
+     "name": "Stunt Jump #46",
+     "gx": -3972,
+     "gy": 8476,
+     "note": "特技跳跃 46/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-60aa79be；map=https://gta6help.com/map/?place=game%3Astunt-jumps-60aa79be"
+    },
+    {
+     "id": "stunt-47",
+     "name": "Stunt Jump #47",
+     "gx": -3424,
+     "gy": 8353,
+     "note": "特技跳跃 47/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-946cfb26；map=https://gta6help.com/map/?place=game%3Astunt-jumps-946cfb26"
+    },
+    {
+     "id": "stunt-48",
+     "name": "Stunt Jump #48",
+     "gx": -3072,
+     "gy": 7741,
+     "note": "特技跳跃 48/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-53f73f1f；map=https://gta6help.com/map/?place=game%3Astunt-jumps-53f73f1f"
+    },
+    {
+     "id": "stunt-49",
+     "name": "Stunt Jump #49",
+     "gx": -3170,
+     "gy": 7701,
+     "note": "特技跳跃 49/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-d7d4a517；map=https://gta6help.com/map/?place=game%3Astunt-jumps-d7d4a517"
+    },
+    {
+     "id": "stunt-50",
+     "name": "Stunt Jump #50",
+     "gx": -3004,
+     "gy": 7679,
+     "note": "特技跳跃 50/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-01b4dfb6；map=https://gta6help.com/map/?place=game%3Astunt-jumps-01b4dfb6"
+    },
+    {
+     "id": "stunt-51",
+     "name": "Stunt Jump #51",
+     "gx": -3334,
+     "gy": 7439,
+     "note": "特技跳跃 51/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-84b72c20；map=https://gta6help.com/map/?place=game%3Astunt-jumps-84b72c20"
+    },
+    {
+     "id": "stunt-52",
+     "name": "Stunt Jump #52",
+     "gx": -5027,
+     "gy": 7038,
+     "note": "特技跳跃 52/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-751e106b；map=https://gta6help.com/map/?place=game%3Astunt-jumps-751e106b"
+    },
+    {
+     "id": "stunt-53",
+     "name": "Stunt Jump #53",
+     "gx": -3606,
+     "gy": 6943,
+     "note": "特技跳跃 53/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-6c462fdf；map=https://gta6help.com/map/?place=game%3Astunt-jumps-6c462fdf"
+    },
+    {
+     "id": "stunt-54",
+     "name": "Stunt Jump #54",
+     "gx": -3592,
+     "gy": 6836,
+     "note": "特技跳跃 54/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-aa5225fd；map=https://gta6help.com/map/?place=game%3Astunt-jumps-aa5225fd"
+    },
+    {
+     "id": "stunt-55",
+     "name": "Stunt Jump #55",
+     "gx": -3258,
+     "gy": 6835,
+     "note": "特技跳跃 55/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-b87c358b；map=https://gta6help.com/map/?place=game%3Astunt-jumps-b87c358b"
+    },
+    {
+     "id": "stunt-56",
+     "name": "Stunt Jump #56",
+     "gx": -4083,
+     "gy": 6735,
+     "note": "特技跳跃 56/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-8a479ed2；map=https://gta6help.com/map/?place=game%3Astunt-jumps-8a479ed2"
+    },
+    {
+     "id": "stunt-57",
+     "name": "Stunt Jump #57",
+     "gx": -4672,
+     "gy": 6286,
+     "note": "特技跳跃 57/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-53144153；map=https://gta6help.com/map/?place=game%3Astunt-jumps-53144153"
+    },
+    {
+     "id": "stunt-58",
+     "name": "Stunt Jump #58",
+     "gx": -1960,
+     "gy": 6283,
+     "note": "特技跳跃 58/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-bcf29338；map=https://gta6help.com/map/?place=game%3Astunt-jumps-bcf29338"
+    },
+    {
+     "id": "stunt-59",
+     "name": "Stunt Jump #59",
+     "gx": -2729,
+     "gy": 5831,
+     "note": "特技跳跃 59/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-27831b09；map=https://gta6help.com/map/?place=game%3Astunt-jumps-27831b09"
+    },
+    {
+     "id": "stunt-60",
+     "name": "Stunt Jump #60",
+     "gx": -454,
+     "gy": 5756,
+     "note": "特技跳跃 60/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-448d41c2；map=https://gta6help.com/map/?place=game%3Astunt-jumps-448d41c2"
+    },
+    {
+     "id": "stunt-61",
+     "name": "Stunt Jump #61",
+     "gx": -399,
+     "gy": 5566,
+     "note": "特技跳跃 61/130；附近：Lummox County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-d4aed5f2；map=https://gta6help.com/map/?place=game%3Astunt-jumps-d4aed5f2"
+    },
+    {
+     "id": "stunt-62",
+     "name": "Stunt Jump #62",
+     "gx": -5011,
+     "gy": -289,
+     "note": "特技跳跃 62/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-cb6c3352；map=https://gta6help.com/map/?place=game%3Astunt-jumps-cb6c3352"
+    },
+    {
+     "id": "stunt-63",
+     "name": "Stunt Jump #63",
+     "gx": -4019,
+     "gy": -1111,
+     "note": "特技跳跃 63/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-1dadf9e5；map=https://gta6help.com/map/?place=game%3Astunt-jumps-1dadf9e5"
+    },
+    {
+     "id": "stunt-64",
+     "name": "Stunt Jump #64",
+     "gx": -4280,
+     "gy": -1200,
+     "note": "特技跳跃 64/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-d3262d7e；map=https://gta6help.com/map/?place=game%3Astunt-jumps-d3262d7e"
+    },
+    {
+     "id": "stunt-65",
+     "name": "Stunt Jump #65",
+     "gx": -4072,
+     "gy": -1685,
+     "note": "特技跳跃 65/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-1f06bf5c；map=https://gta6help.com/map/?place=game%3Astunt-jumps-1f06bf5c"
+    },
+    {
+     "id": "stunt-66",
+     "name": "Stunt Jump #66",
+     "gx": -4392,
+     "gy": -2006,
+     "note": "特技跳跃 66/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-51a8e89e；map=https://gta6help.com/map/?place=game%3Astunt-jumps-51a8e89e"
+    },
+    {
+     "id": "stunt-67",
+     "name": "Stunt Jump #67",
+     "gx": -1402,
+     "gy": -4684,
+     "note": "特技跳跃 67/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-c5c724f9；map=https://gta6help.com/map/?place=game%3Astunt-jumps-c5c724f9"
+    },
+    {
+     "id": "stunt-68",
+     "name": "Stunt Jump #68",
+     "gx": -2782,
+     "gy": -4693,
+     "note": "特技跳跃 68/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-f39a5af3；map=https://gta6help.com/map/?place=game%3Astunt-jumps-f39a5af3"
+    },
+    {
+     "id": "stunt-69",
+     "name": "Stunt Jump #69",
+     "gx": -3646,
+     "gy": -6960,
+     "note": "特技跳跃 69/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-fe9946ea；map=https://gta6help.com/map/?place=game%3Astunt-jumps-fe9946ea"
+    },
+    {
+     "id": "stunt-70",
+     "name": "Stunt Jump #70",
+     "gx": -6669,
+     "gy": -6981,
+     "note": "特技跳跃 70/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-8062f6df；map=https://gta6help.com/map/?place=game%3Astunt-jumps-8062f6df"
+    },
+    {
+     "id": "stunt-71",
+     "name": "Stunt Jump #71",
+     "gx": -6063,
+     "gy": -6989,
+     "note": "特技跳跃 71/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-228d23e9；map=https://gta6help.com/map/?place=game%3Astunt-jumps-228d23e9"
+    },
+    {
+     "id": "stunt-72",
+     "name": "Stunt Jump #72",
+     "gx": -3791,
+     "gy": -7044,
+     "note": "特技跳跃 72/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-994b98ef；map=https://gta6help.com/map/?place=game%3Astunt-jumps-994b98ef"
+    },
+    {
+     "id": "stunt-73",
+     "name": "Stunt Jump #73",
+     "gx": -5525,
+     "gy": -7238,
+     "note": "特技跳跃 73/130；附近：Mariana County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-02a4765c；map=https://gta6help.com/map/?place=game%3Astunt-jumps-02a4765c"
+    },
+    {
+     "id": "stunt-74",
+     "name": "Stunt Jump #74",
+     "gx": -868,
+     "gy": 6812,
+     "note": "特技跳跃 74/130；附近：Millport；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-834b91e4；map=https://gta6help.com/map/?place=game%3Astunt-jumps-834b91e4"
+    },
+    {
+     "id": "stunt-75",
+     "name": "Stunt Jump #75",
+     "gx": -3858,
+     "gy": 7949,
+     "note": "特技跳跃 75/130；附近：Moreau；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-04124ebd；map=https://gta6help.com/map/?place=game%3Astunt-jumps-04124ebd"
+    },
+    {
+     "id": "stunt-76",
+     "name": "Stunt Jump #76",
+     "gx": 1548,
+     "gy": 1492,
+     "note": "特技跳跃 76/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-e0d178f8；map=https://gta6help.com/map/?place=game%3Astunt-jumps-e0d178f8"
+    },
+    {
+     "id": "stunt-77",
+     "name": "Stunt Jump #77",
+     "gx": 1422,
+     "gy": 1310,
+     "note": "特技跳跃 77/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-4a9adba9；map=https://gta6help.com/map/?place=game%3Astunt-jumps-4a9adba9"
+    },
+    {
+     "id": "stunt-78",
+     "name": "Stunt Jump #78",
+     "gx": 1474,
+     "gy": 1215,
+     "note": "特技跳跃 78/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-c1f84a77；map=https://gta6help.com/map/?place=game%3Astunt-jumps-c1f84a77"
+    },
+    {
+     "id": "stunt-79",
+     "name": "Stunt Jump #79",
+     "gx": 1769,
+     "gy": 1144,
+     "note": "特技跳跃 79/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-a0a21d42；map=https://gta6help.com/map/?place=game%3Astunt-jumps-a0a21d42"
+    },
+    {
+     "id": "stunt-80",
+     "name": "Stunt Jump #80",
+     "gx": 1805,
+     "gy": 683,
+     "note": "特技跳跃 80/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-96a60706；map=https://gta6help.com/map/?place=game%3Astunt-jumps-96a60706"
+    },
+    {
+     "id": "stunt-81",
+     "name": "Stunt Jump #81",
+     "gx": 1480,
+     "gy": 485,
+     "note": "特技跳跃 81/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-3b59eb2b；map=https://gta6help.com/map/?place=game%3Astunt-jumps-3b59eb2b"
+    },
+    {
+     "id": "stunt-82",
+     "name": "Stunt Jump #82",
+     "gx": 1849,
+     "gy": 397,
+     "note": "特技跳跃 82/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-b7e8b03a；map=https://gta6help.com/map/?place=game%3Astunt-jumps-b7e8b03a"
+    },
+    {
+     "id": "stunt-83",
+     "name": "Stunt Jump #83",
+     "gx": 1610,
+     "gy": 364,
+     "note": "特技跳跃 83/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-2b590f9e；map=https://gta6help.com/map/?place=game%3Astunt-jumps-2b590f9e"
+    },
+    {
+     "id": "stunt-84",
+     "name": "Stunt Jump #84",
+     "gx": 1448,
+     "gy": 357,
+     "note": "特技跳跃 84/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-457106bf；map=https://gta6help.com/map/?place=game%3Astunt-jumps-457106bf"
+    },
+    {
+     "id": "stunt-85",
+     "name": "Stunt Jump #85",
+     "gx": 1414,
+     "gy": 317,
+     "note": "特技跳跃 85/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-fd765474；map=https://gta6help.com/map/?place=game%3Astunt-jumps-fd765474"
+    },
+    {
+     "id": "stunt-86",
+     "name": "Stunt Jump #86",
+     "gx": 1681,
+     "gy": 317,
+     "note": "特技跳跃 86/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-ff962d3a；map=https://gta6help.com/map/?place=game%3Astunt-jumps-ff962d3a"
+    },
+    {
+     "id": "stunt-87",
+     "name": "Ocean Beach Marina",
+     "gx": 1523,
+     "gy": -295,
+     "note": "源数据具名点位（Stunt Jump #87）；特技跳跃 87/130；附近：Ocean Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-b57562e6；map=https://gta6help.com/map/?place=game%3Astunt-jumps-b57562e6"
+    },
+    {
+     "id": "stunt-88",
+     "name": "Stunt Jump #88",
+     "gx": -1938,
+     "gy": -2718,
+     "note": "特技跳跃 88/130；附近：Peregrine Bay；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-2cfe548b；map=https://gta6help.com/map/?place=game%3Astunt-jumps-2cfe548b"
+    },
+    {
+     "id": "stunt-89",
+     "name": "Stunt Jump #89",
+     "gx": -1861,
+     "gy": -4031,
+     "note": "特技跳跃 89/130；附近：Peregrine Bay；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-02319087；map=https://gta6help.com/map/?place=game%3Astunt-jumps-02319087"
+    },
+    {
+     "id": "stunt-90",
+     "name": "Stunt Jump #90",
+     "gx": -7730,
+     "gy": 5113,
+     "note": "特技跳跃 90/130；附近：Port Gellhorn；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-f74f7815；map=https://gta6help.com/map/?place=game%3Astunt-jumps-f74f7815"
+    },
+    {
+     "id": "stunt-91",
+     "name": "Stunt Jump #91",
+     "gx": -7340,
+     "gy": 5074,
+     "note": "特技跳跃 91/130；附近：Port Gellhorn；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-8103a53d；map=https://gta6help.com/map/?place=game%3Astunt-jumps-8103a53d"
+    },
+    {
+     "id": "stunt-92",
+     "name": "Stunt Jump #92",
+     "gx": -6507,
+     "gy": 4021,
+     "note": "特技跳跃 92/130；附近：Port Gellhorn；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-a8c3dac3；map=https://gta6help.com/map/?place=game%3Astunt-jumps-a8c3dac3"
+    },
+    {
+     "id": "stunt-93",
+     "name": "Stunt Jump #93",
+     "gx": -6231,
+     "gy": 4013,
+     "note": "特技跳跃 93/130；附近：Port Gellhorn；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-7880bd04；map=https://gta6help.com/map/?place=game%3Astunt-jumps-7880bd04"
+    },
+    {
+     "id": "stunt-94",
+     "name": "Stunt Jump #94",
+     "gx": -6042,
+     "gy": 3928,
+     "note": "特技跳跃 94/130；附近：Port Gellhorn；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-1fddf928；map=https://gta6help.com/map/?place=game%3Astunt-jumps-1fddf928"
+    },
+    {
+     "id": "stunt-95",
+     "name": "Stunt Jump #95",
+     "gx": -6519,
+     "gy": 3773,
+     "note": "特技跳跃 95/130；附近：Port Gellhorn；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-0e44f1d8；map=https://gta6help.com/map/?place=game%3Astunt-jumps-0e44f1d8"
+    },
+    {
+     "id": "stunt-96",
+     "name": "Stunt Jump #96",
+     "gx": -7453,
+     "gy": 3243,
+     "note": "特技跳跃 96/130；附近：Port Gellhorn；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-98454c00；map=https://gta6help.com/map/?place=game%3Astunt-jumps-98454c00"
+    },
+    {
+     "id": "stunt-97",
+     "name": "Stunt Jump #97",
+     "gx": -6009,
+     "gy": 3020,
+     "note": "特技跳跃 97/130；附近：Port Gellhorn；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-ca66d598；map=https://gta6help.com/map/?place=game%3Astunt-jumps-ca66d598"
+    },
+    {
+     "id": "stunt-98",
+     "name": "Stunt Jump #98",
+     "gx": 228,
+     "gy": -488,
+     "note": "特技跳跃 98/130；附近：Port Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-da6ce40e；map=https://gta6help.com/map/?place=game%3Astunt-jumps-da6ce40e"
+    },
+    {
+     "id": "stunt-99",
+     "name": "Stunt Jump #99",
+     "gx": -1662,
+     "gy": -719,
+     "note": "特技跳跃 99/130；附近：Salton, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-14cebd60；map=https://gta6help.com/map/?place=game%3Astunt-jumps-14cebd60"
+    },
+    {
+     "id": "stunt-100",
+     "name": "Stunt Jump #100",
+     "gx": -1426,
+     "gy": -1071,
+     "note": "特技跳跃 100/130；附近：Salton, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-7f9e00db；map=https://gta6help.com/map/?place=game%3Astunt-jumps-7f9e00db"
+    },
+    {
+     "id": "stunt-101",
+     "name": "Stunt Jump #101",
+     "gx": -1896,
+     "gy": -2426,
+     "note": "特技跳跃 101/130；附近：Southside, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-2a1fca47；map=https://gta6help.com/map/?place=game%3Astunt-jumps-2a1fca47"
+    },
+    {
+     "id": "stunt-102",
+     "name": "Stunt Jump #102",
+     "gx": -496,
+     "gy": 1731,
+     "note": "特技跳跃 102/130；附近：Stockyard, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-c1128986；map=https://gta6help.com/map/?place=game%3Astunt-jumps-c1128986"
+    },
+    {
+     "id": "stunt-103",
+     "name": "Stunt Jump #103",
+     "gx": -249,
+     "gy": -996,
+     "note": "特技跳跃 103/130；附近：Tequesta Retreat, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-fa7059e1；map=https://gta6help.com/map/?place=game%3Astunt-jumps-fa7059e1"
+    },
+    {
+     "id": "stunt-104",
+     "name": "Stunt Jump #104",
+     "gx": -986,
+     "gy": -739,
+     "note": "特技跳跃 104/130；附近：Tequesta, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-24d08a28；map=https://gta6help.com/map/?place=game%3Astunt-jumps-24d08a28"
+    },
+    {
+     "id": "stunt-105",
+     "name": "Stunt Jump #105",
+     "gx": -784,
+     "gy": -1193,
+     "note": "特技跳跃 105/130；附近：Tequesta, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-d6079222；map=https://gta6help.com/map/?place=game%3Astunt-jumps-d6079222"
+    },
+    {
+     "id": "stunt-106",
+     "name": "Stunt Jump #106",
+     "gx": -1044,
+     "gy": -1537,
+     "note": "特技跳跃 106/130；附近：Tequesta, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-717f8b6b；map=https://gta6help.com/map/?place=game%3Astunt-jumps-717f8b6b"
+    },
+    {
+     "id": "stunt-107",
+     "name": "Stunt Jump #107",
+     "gx": 1183,
+     "gy": 1976,
+     "note": "特技跳跃 107/130；附近：Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-6b3cc451；map=https://gta6help.com/map/?place=game%3Astunt-jumps-6b3cc451"
+    },
+    {
+     "id": "stunt-108",
+     "name": "Stunt Jump #108",
+     "gx": -153,
+     "gy": -197,
+     "note": "特技跳跃 108/130；附近：Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-f11bc406；map=https://gta6help.com/map/?place=game%3Astunt-jumps-f11bc406"
+    },
+    {
+     "id": "stunt-109",
+     "name": "Stunt Jump #109",
+     "gx": -12,
+     "gy": -516,
+     "note": "特技跳跃 109/130；附近：Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-21fa5cb3；map=https://gta6help.com/map/?place=game%3Astunt-jumps-21fa5cb3"
+    },
+    {
+     "id": "stunt-110",
+     "name": "Stunt Jump #110",
+     "gx": -1619,
+     "gy": -1267,
+     "note": "特技跳跃 110/130；附近：Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-4f59ba7f；map=https://gta6help.com/map/?place=game%3Astunt-jumps-4f59ba7f"
+    },
+    {
+     "id": "stunt-111",
+     "name": "Stunt Jump #111",
+     "gx": -1744,
+     "gy": -1595,
+     "note": "特技跳跃 111/130；附近：Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-d5fcf021；map=https://gta6help.com/map/?place=game%3Astunt-jumps-d5fcf021"
+    },
+    {
+     "id": "stunt-112",
+     "name": "Stunt Jump #112",
+     "gx": -1322,
+     "gy": -2613,
+     "note": "特技跳跃 112/130；附近：Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-6fc0ea45；map=https://gta6help.com/map/?place=game%3Astunt-jumps-6fc0ea45"
+    },
+    {
+     "id": "stunt-113",
+     "name": "Stunt Jump #113",
+     "gx": -3531,
+     "gy": 263,
+     "note": "特技跳跃 113/130；附近：Vice City International Airport；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-406efaaa；map=https://gta6help.com/map/?place=game%3Astunt-jumps-406efaaa"
+    },
+    {
+     "id": "stunt-114",
+     "name": "Stunt Jump #114",
+     "gx": -3718,
+     "gy": 11,
+     "note": "特技跳跃 114/130；附近：Vice City International Airport；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-59d9c517；map=https://gta6help.com/map/?place=game%3Astunt-jumps-59d9c517"
+    },
+    {
+     "id": "stunt-115",
+     "name": "VCIA North Central Gate",
+     "gx": -2814,
+     "gy": -36,
+     "note": "源数据具名点位（Stunt Jump #115）；特技跳跃 115/130；附近：Vice City International Airport；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-048319cc；map=https://gta6help.com/map/?place=game%3Astunt-jumps-048319cc"
+    },
+    {
+     "id": "stunt-116",
+     "name": "Stunt Jump #116",
+     "gx": -2167,
+     "gy": -766,
+     "note": "特技跳跃 116/130；附近：Vice City International Airport；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-467f3976；map=https://gta6help.com/map/?place=game%3Astunt-jumps-467f3976"
+    },
+    {
+     "id": "stunt-117",
+     "name": "Stunt Jump #117",
+     "gx": -1915,
+     "gy": -917,
+     "note": "特技跳跃 117/130；附近：Vice City International Airport；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-fcf000ed；map=https://gta6help.com/map/?place=game%3Astunt-jumps-fcf000ed"
+    },
+    {
+     "id": "stunt-118",
+     "name": "Stunt Jump #118",
+     "gx": -3220,
+     "gy": -1044,
+     "note": "特技跳跃 118/130；附近：Vice City International Airport；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-2254ffaf；map=https://gta6help.com/map/?place=game%3Astunt-jumps-2254ffaf"
+    },
+    {
+     "id": "stunt-119",
+     "name": "Stunt Jump #119",
+     "gx": -1826,
+     "gy": -1241,
+     "note": "特技跳跃 119/130；附近：Vice City International Airport；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-504eb0b1；map=https://gta6help.com/map/?place=game%3Astunt-jumps-504eb0b1"
+    },
+    {
+     "id": "stunt-120",
+     "name": "Stunt Jump #120",
+     "gx": 64,
+     "gy": 2279,
+     "note": "特技跳跃 120/130；附近：Vice Decor District, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-def46527；map=https://gta6help.com/map/?place=game%3Astunt-jumps-def46527"
+    },
+    {
+     "id": "stunt-121",
+     "name": "Stunt Jump #121",
+     "gx": -578,
+     "gy": 2133,
+     "note": "特技跳跃 121/130；附近：Vice Decor District, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-4825b7c1；map=https://gta6help.com/map/?place=game%3Astunt-jumps-4825b7c1"
+    },
+    {
+     "id": "stunt-122",
+     "name": "Stunt Jump #122",
+     "gx": -546,
+     "gy": 2078,
+     "note": "特技跳跃 122/130；附近：Vice Decor District, Vice City；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-e96c9c1d；map=https://gta6help.com/map/?place=game%3Astunt-jumps-e96c9c1d"
+    },
+    {
+     "id": "stunt-123",
+     "name": "Stunt Jump #123",
+     "gx": -2278,
+     "gy": 1765,
+     "note": "特技跳跃 123/130；附近：Vice-Dale County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-56f80f01；map=https://gta6help.com/map/?place=game%3Astunt-jumps-56f80f01"
+    },
+    {
+     "id": "stunt-124",
+     "name": "Stunt Jump #124",
+     "gx": -2165,
+     "gy": -1932,
+     "note": "特技跳跃 124/130；附近：Vice-Dale County；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-be88fcc1；map=https://gta6help.com/map/?place=game%3Astunt-jumps-be88fcc1"
+    },
+    {
+     "id": "stunt-125",
+     "name": "Stunt Jump #125",
+     "gx": -166,
+     "gy": 4260,
+     "note": "特技跳跃 125/130；附近：Waning Sands；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-6ab60f6c；map=https://gta6help.com/map/?place=game%3Astunt-jumps-6ab60f6c"
+    },
+    {
+     "id": "stunt-126",
+     "name": "Stunt Jump #126",
+     "gx": -150,
+     "gy": 3405,
+     "note": "特技跳跃 126/130；附近：Waning Sands；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-c36bbd79；map=https://gta6help.com/map/?place=game%3Astunt-jumps-c36bbd79"
+    },
+    {
+     "id": "stunt-127",
+     "name": "Stunt Jump #127",
+     "gx": 135,
+     "gy": 3199,
+     "note": "特技跳跃 127/130；附近：Waning Sands；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-37b7fae1；map=https://gta6help.com/map/?place=game%3Astunt-jumps-37b7fae1"
+    },
+    {
+     "id": "stunt-128",
+     "name": "Stunt Jump #128",
+     "gx": 2052,
+     "gy": 1757,
+     "note": "特技跳跃 128/130；附近：Washington Beach, Vice Beach；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-1d7c8e0e；map=https://gta6help.com/map/?place=game%3Astunt-jumps-1d7c8e0e"
+    },
+    {
+     "id": "stunt-129",
+     "name": "Stunt Jump #129",
+     "gx": -4731,
+     "gy": -1026,
+     "note": "特技跳跃 129/130；附近：附近区域未标注；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-405f3f0c；map=https://gta6help.com/map/?place=game%3Astunt-jumps-405f3f0c"
+    },
+    {
+     "id": "stunt-130",
+     "name": "Stunt Jump #130",
+     "gx": -7230,
+     "gy": -7153,
+     "note": "特技跳跃 130/130；附近：附近区域未标注；驾驶车辆冲坡飞跃并落地；地图图标上的额外挑战不做也计数（PowerPyx口径）。源key=game:stunt-jumps-40919f90；map=https://gta6help.com/map/?place=game%3Astunt-jumps-40919f90"
+    },
+    {
+     "id": "stunt-131",
+     "name": "Under the Bridge #1",
+     "gx": -2800,
+     "gy": 4856,
+     "note": "桥下穿越 1/202；附近：Ambrosia；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c0366eee；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c0366eee"
+    },
+    {
+     "id": "stunt-132",
+     "name": "Under the Bridge #2",
+     "gx": -2460,
+     "gy": 3884,
+     "note": "桥下穿越 2/202；附近：Ambrosia；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-5102ebbb；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-5102ebbb"
+    },
+    {
+     "id": "stunt-133",
+     "name": "Under the Bridge #3",
+     "gx": -2173,
+     "gy": 3808,
+     "note": "桥下穿越 3/202；附近：Ambrosia；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-43d99ee2；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-43d99ee2"
+    },
+    {
+     "id": "stunt-134",
+     "name": "Under the Bridge #4",
+     "gx": -2166,
+     "gy": 3718,
+     "note": "桥下穿越 4/202；附近：Ambrosia；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-878f7b0d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-878f7b0d"
+    },
+    {
+     "id": "stunt-135",
+     "name": "Under the Bridge #5",
+     "gx": -2438,
+     "gy": 3717,
+     "note": "桥下穿越 5/202；附近：Ambrosia；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0300d45c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0300d45c"
+    },
+    {
+     "id": "stunt-136",
+     "name": "Under the Bridge #6",
+     "gx": -1872,
+     "gy": 981,
+     "note": "桥下穿越 6/202；附近：Balsero, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-eeb6b861；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-eeb6b861"
+    },
+    {
+     "id": "stunt-137",
+     "name": "Under the Bridge #7",
+     "gx": -2589,
+     "gy": 762,
+     "note": "桥下穿越 7/202；附近：Balsero, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9032be77；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9032be77"
+    },
+    {
+     "id": "stunt-138",
+     "name": "Under the Bridge #8",
+     "gx": -2902,
+     "gy": 483,
+     "note": "桥下穿越 8/202；附近：Balsero, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-acbb835d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-acbb835d"
+    },
+    {
+     "id": "stunt-139",
+     "name": "Under the Bridge #9",
+     "gx": -2690,
+     "gy": 191,
+     "note": "桥下穿越 9/202；附近：Balsero, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-10c03e9b；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-10c03e9b"
+    },
+    {
+     "id": "stunt-140",
+     "name": "Under the Bridge #10",
+     "gx": -2159,
+     "gy": 2902,
+     "note": "桥下穿越 10/202；附近：Belville；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-55a2a19f；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-55a2a19f"
+    },
+    {
+     "id": "stunt-141",
+     "name": "Under the Bridge #11",
+     "gx": -2102,
+     "gy": 2740,
+     "note": "桥下穿越 11/202；附近：Belville；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-50826253；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-50826253"
+    },
+    {
+     "id": "stunt-142",
+     "name": "Under the Bridge #12",
+     "gx": -2811,
+     "gy": -2051,
+     "note": "桥下穿越 12/202；附近：Bluegrass；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-b26d8c43；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-b26d8c43"
+    },
+    {
+     "id": "stunt-143",
+     "name": "Under the Bridge #13",
+     "gx": -2765,
+     "gy": -2062,
+     "note": "桥下穿越 13/202；附近：Bluegrass；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-7a204833；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-7a204833"
+    },
+    {
+     "id": "stunt-144",
+     "name": "Under the Bridge #14",
+     "gx": -3340,
+     "gy": 931,
+     "note": "桥下穿越 14/202；附近：Buckskin；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-2f8f4cb4；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-2f8f4cb4"
+    },
+    {
+     "id": "stunt-145",
+     "name": "Under the Bridge #15",
+     "gx": -7126,
+     "gy": 560,
+     "note": "桥下穿越 15/202；附近：Capri；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-07aaed22；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-07aaed22"
+    },
+    {
+     "id": "stunt-146",
+     "name": "Under the Bridge #16",
+     "gx": -6230,
+     "gy": 341,
+     "note": "桥下穿越 16/202；附近：Capri；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9d72752e；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9d72752e"
+    },
+    {
+     "id": "stunt-147",
+     "name": "Under the Bridge #17",
+     "gx": -6300,
+     "gy": -403,
+     "note": "桥下穿越 17/202；附近：Capri；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-79f10611；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-79f10611"
+    },
+    {
+     "id": "stunt-148",
+     "name": "Under the Bridge #18",
+     "gx": -6411,
+     "gy": -466,
+     "note": "桥下穿越 18/202；附近：Capri；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-f20fa013；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-f20fa013"
+    },
+    {
+     "id": "stunt-149",
+     "name": "Under the Bridge #19",
+     "gx": -5863,
+     "gy": 2748,
+     "note": "桥下穿越 19/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-aab9520b；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-aab9520b"
+    },
+    {
+     "id": "stunt-150",
+     "name": "Under the Bridge #20",
+     "gx": -6262,
+     "gy": 2526,
+     "note": "桥下穿越 20/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-d6a11c19；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-d6a11c19"
+    },
+    {
+     "id": "stunt-151",
+     "name": "Under the Bridge #21",
+     "gx": -6347,
+     "gy": 2120,
+     "note": "桥下穿越 21/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a0d302e1；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a0d302e1"
+    },
+    {
+     "id": "stunt-152",
+     "name": "Under the Bridge #22",
+     "gx": -6540,
+     "gy": 2106,
+     "note": "桥下穿越 22/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-2c361710；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-2c361710"
+    },
+    {
+     "id": "stunt-153",
+     "name": "Under the Bridge #23",
+     "gx": -7106,
+     "gy": 1889,
+     "note": "桥下穿越 23/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-6589de19；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-6589de19"
+    },
+    {
+     "id": "stunt-154",
+     "name": "Under the Bridge #24",
+     "gx": -7019,
+     "gy": 1636,
+     "note": "桥下穿越 24/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9f3dc856；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9f3dc856"
+    },
+    {
+     "id": "stunt-155",
+     "name": "Under the Bridge #25",
+     "gx": -6230,
+     "gy": 1581,
+     "note": "桥下穿越 25/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-df4836ac；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-df4836ac"
+    },
+    {
+     "id": "stunt-156",
+     "name": "Under the Bridge #26",
+     "gx": -6676,
+     "gy": 1552,
+     "note": "桥下穿越 26/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-02e7a311；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-02e7a311"
+    },
+    {
+     "id": "stunt-157",
+     "name": "Under the Bridge #27",
+     "gx": -6379,
+     "gy": 1551,
+     "note": "桥下穿越 27/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-95f98213；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-95f98213"
+    },
+    {
+     "id": "stunt-158",
+     "name": "Under the Bridge #28",
+     "gx": -6386,
+     "gy": 1219,
+     "note": "桥下穿越 28/202；附近：Gellhorn International Raceway；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-db567765；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-db567765"
+    },
+    {
+     "id": "stunt-159",
+     "name": "Under the Bridge #29",
+     "gx": -3069,
+     "gy": -5059,
+     "note": "桥下穿越 29/202；附近：Grassrivers；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-fd50802f；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-fd50802f"
+    },
+    {
+     "id": "stunt-160",
+     "name": "Under the Bridge #30",
+     "gx": -3335,
+     "gy": -2848,
+     "note": "桥下穿越 30/202；附近：Hamlet；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-24a08b7a；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-24a08b7a"
+    },
+    {
+     "id": "stunt-161",
+     "name": "Under the Bridge #31",
+     "gx": -2411,
+     "gy": -2893,
+     "note": "桥下穿越 31/202；附近：Hamlet；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-5798bff3；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-5798bff3"
+    },
+    {
+     "id": "stunt-162",
+     "name": "Under the Bridge #32",
+     "gx": -2120,
+     "gy": -3115,
+     "note": "桥下穿越 32/202；附近：Hamlet；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c14c0e94；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c14c0e94"
+    },
+    {
+     "id": "stunt-163",
+     "name": "Under the Bridge #33",
+     "gx": -2124,
+     "gy": -3543,
+     "note": "桥下穿越 33/202；附近：Hamlet；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-df4d652c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-df4d652c"
+    },
+    {
+     "id": "stunt-164",
+     "name": "Under the Bridge #34",
+     "gx": -2499,
+     "gy": -3562,
+     "note": "桥下穿越 34/202；附近：Hamlet；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a0443c2d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a0443c2d"
+    },
+    {
+     "id": "stunt-165",
+     "name": "Under the Bridge #35",
+     "gx": -3671,
+     "gy": 5154,
+     "note": "桥下穿越 35/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-51803858；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-51803858"
+    },
+    {
+     "id": "stunt-166",
+     "name": "Under the Bridge #36",
+     "gx": -5110,
+     "gy": 5101,
+     "note": "桥下穿越 36/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-b5a2f140；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-b5a2f140"
+    },
+    {
+     "id": "stunt-167",
+     "name": "Under the Bridge #37",
+     "gx": -3371,
+     "gy": 4974,
+     "note": "桥下穿越 37/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-49b9d2f0；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-49b9d2f0"
+    },
+    {
+     "id": "stunt-168",
+     "name": "Under the Bridge #38",
+     "gx": -5026,
+     "gy": 4536,
+     "note": "桥下穿越 38/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a6366b94；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a6366b94"
+    },
+    {
+     "id": "stunt-169",
+     "name": "Under the Bridge #39",
+     "gx": -5341,
+     "gy": 4521,
+     "note": "桥下穿越 39/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-808c3ecb；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-808c3ecb"
+    },
+    {
+     "id": "stunt-170",
+     "name": "Under the Bridge #40",
+     "gx": -5265,
+     "gy": 4265,
+     "note": "桥下穿越 40/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-003e4486；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-003e4486"
+    },
+    {
+     "id": "stunt-171",
+     "name": "Under the Bridge #41",
+     "gx": -5083,
+     "gy": 3930,
+     "note": "桥下穿越 41/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a079e350；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a079e350"
+    },
+    {
+     "id": "stunt-172",
+     "name": "Under the Bridge #42",
+     "gx": -4500,
+     "gy": 3674,
+     "note": "桥下穿越 42/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a2c46c61；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a2c46c61"
+    },
+    {
+     "id": "stunt-173",
+     "name": "Under the Bridge #43",
+     "gx": -3090,
+     "gy": 2993,
+     "note": "桥下穿越 43/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-df1ff2ed；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-df1ff2ed"
+    },
+    {
+     "id": "stunt-174",
+     "name": "Under the Bridge #44",
+     "gx": -2995,
+     "gy": 2952,
+     "note": "桥下穿越 44/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ec526903；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ec526903"
+    },
+    {
+     "id": "stunt-175",
+     "name": "Under the Bridge #45",
+     "gx": -2782,
+     "gy": 2941,
+     "note": "桥下穿越 45/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-2313e559；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-2313e559"
+    },
+    {
+     "id": "stunt-176",
+     "name": "Under the Bridge #46",
+     "gx": -2663,
+     "gy": 2839,
+     "note": "桥下穿越 46/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-46c859c3；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-46c859c3"
+    },
+    {
+     "id": "stunt-177",
+     "name": "Under the Bridge #47",
+     "gx": -2776,
+     "gy": 2729,
+     "note": "桥下穿越 47/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-86ebd1c7；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-86ebd1c7"
+    },
+    {
+     "id": "stunt-178",
+     "name": "Under the Bridge #48",
+     "gx": -4460,
+     "gy": 1719,
+     "note": "桥下穿越 48/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8e0d4fa5；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8e0d4fa5"
+    },
+    {
+     "id": "stunt-179",
+     "name": "Under the Bridge #49",
+     "gx": -4838,
+     "gy": 951,
+     "note": "桥下穿越 49/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-b9ea1b7b；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-b9ea1b7b"
+    },
+    {
+     "id": "stunt-180",
+     "name": "Under the Bridge #50",
+     "gx": -6834,
+     "gy": 855,
+     "note": "桥下穿越 50/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-7824d52c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-7824d52c"
+    },
+    {
+     "id": "stunt-181",
+     "name": "Under the Bridge #51",
+     "gx": -5886,
+     "gy": 644,
+     "note": "桥下穿越 51/202；附近：Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-5e3307d7；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-5e3307d7"
+    },
+    {
+     "id": "stunt-182",
+     "name": "Under the Bridge #52",
+     "gx": -2279,
+     "gy": -4653,
+     "note": "桥下穿越 52/202；附近：Key Lento；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8c50212a；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8c50212a"
+    },
+    {
+     "id": "stunt-183",
+     "name": "Under the Bridge #53",
+     "gx": -1772,
+     "gy": -5156,
+     "note": "桥下穿越 53/202；附近：Key Lento；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-f303ee64；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-f303ee64"
+    },
+    {
+     "id": "stunt-184",
+     "name": "Under the Bridge #54",
+     "gx": 710,
+     "gy": 2889,
+     "note": "桥下穿越 54/202；附近：Leaf Links, Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0b0aaa03；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0b0aaa03"
+    },
+    {
+     "id": "stunt-185",
+     "name": "Under the Bridge #55",
+     "gx": -1733,
+     "gy": 6186,
+     "note": "桥下穿越 55/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-66ac724b；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-66ac724b"
+    },
+    {
+     "id": "stunt-186",
+     "name": "Under the Bridge #56",
+     "gx": -492,
+     "gy": 5720,
+     "note": "桥下穿越 56/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9b3680d9；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9b3680d9"
+    },
+    {
+     "id": "stunt-187",
+     "name": "Under the Bridge #57",
+     "gx": -515,
+     "gy": 5702,
+     "note": "桥下穿越 57/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-5ca4dbf9；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-5ca4dbf9"
+    },
+    {
+     "id": "stunt-188",
+     "name": "Under the Bridge #58",
+     "gx": -269,
+     "gy": 5083,
+     "note": "桥下穿越 58/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-66c04f8d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-66c04f8d"
+    },
+    {
+     "id": "stunt-189",
+     "name": "Under the Bridge #59",
+     "gx": -225,
+     "gy": 5078,
+     "note": "桥下穿越 59/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-24a985d0；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-24a985d0"
+    },
+    {
+     "id": "stunt-190",
+     "name": "Under the Bridge #60",
+     "gx": 13,
+     "gy": 5053,
+     "note": "桥下穿越 60/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-94bd1040；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-94bd1040"
+    },
+    {
+     "id": "stunt-191",
+     "name": "Under the Bridge #61",
+     "gx": -1213,
+     "gy": 4643,
+     "note": "桥下穿越 61/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-7d1e381e；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-7d1e381e"
+    },
+    {
+     "id": "stunt-192",
+     "name": "Under the Bridge #62",
+     "gx": -1293,
+     "gy": 4628,
+     "note": "桥下穿越 62/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-2fe75d0d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-2fe75d0d"
+    },
+    {
+     "id": "stunt-193",
+     "name": "Under the Bridge #63",
+     "gx": -474,
+     "gy": 3787,
+     "note": "桥下穿越 63/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-11392209；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-11392209"
+    },
+    {
+     "id": "stunt-194",
+     "name": "Under the Bridge #64",
+     "gx": -380,
+     "gy": 3192,
+     "note": "桥下穿越 64/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-99465ba3；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-99465ba3"
+    },
+    {
+     "id": "stunt-195",
+     "name": "Under the Bridge #65",
+     "gx": -780,
+     "gy": 2379,
+     "note": "桥下穿越 65/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0014d636；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0014d636"
+    },
+    {
+     "id": "stunt-196",
+     "name": "Under the Bridge #66",
+     "gx": -1286,
+     "gy": 2290,
+     "note": "桥下穿越 66/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-e78322c2；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-e78322c2"
+    },
+    {
+     "id": "stunt-197",
+     "name": "Under the Bridge #67",
+     "gx": -680,
+     "gy": 2231,
+     "note": "桥下穿越 67/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-19d5c0cf；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-19d5c0cf"
+    },
+    {
+     "id": "stunt-198",
+     "name": "Under the Bridge #68",
+     "gx": -847,
+     "gy": 2131,
+     "note": "桥下穿越 68/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-735d2d46；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-735d2d46"
+    },
+    {
+     "id": "stunt-199",
+     "name": "Under the Bridge #69",
+     "gx": -2780,
+     "gy": 1467,
+     "note": "桥下穿越 69/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-1eb37309；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-1eb37309"
+    },
+    {
+     "id": "stunt-200",
+     "name": "Under the Bridge #70",
+     "gx": -2065,
+     "gy": 1311,
+     "note": "桥下穿越 70/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ccf06f52；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ccf06f52"
+    },
+    {
+     "id": "stunt-201",
+     "name": "Under the Bridge #71",
+     "gx": -2758,
+     "gy": 1302,
+     "note": "桥下穿越 71/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-5cb50190；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-5cb50190"
+    },
+    {
+     "id": "stunt-202",
+     "name": "Under the Bridge #72",
+     "gx": -2027,
+     "gy": 1082,
+     "note": "桥下穿越 72/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-06f9eaf8；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-06f9eaf8"
+    },
+    {
+     "id": "stunt-203",
+     "name": "Under the Bridge #73",
+     "gx": -2504,
+     "gy": 1038,
+     "note": "桥下穿越 73/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-b776e883；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-b776e883"
+    },
+    {
+     "id": "stunt-204",
+     "name": "Under the Bridge #74",
+     "gx": -2377,
+     "gy": 1007,
+     "note": "桥下穿越 74/202；附近：Leonard County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-22acb761；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-22acb761"
+    },
+    {
+     "id": "stunt-205",
+     "name": "Under the Bridge #75",
+     "gx": -4439,
+     "gy": 7388,
+     "note": "桥下穿越 75/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-41141fc3；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-41141fc3"
+    },
+    {
+     "id": "stunt-206",
+     "name": "Under the Bridge #76",
+     "gx": -4407,
+     "gy": 7268,
+     "note": "桥下穿越 76/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-fb00220c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-fb00220c"
+    },
+    {
+     "id": "stunt-207",
+     "name": "Under the Bridge #77",
+     "gx": -2728,
+     "gy": 5653,
+     "note": "桥下穿越 77/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-4261a445；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-4261a445"
+    },
+    {
+     "id": "stunt-208",
+     "name": "Under the Bridge #78",
+     "gx": -2722,
+     "gy": 5602,
+     "note": "桥下穿越 78/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-f0403bd1；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-f0403bd1"
+    },
+    {
+     "id": "stunt-209",
+     "name": "Under the Bridge #79",
+     "gx": -2596,
+     "gy": 5326,
+     "note": "桥下穿越 79/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9a75b09c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9a75b09c"
+    },
+    {
+     "id": "stunt-210",
+     "name": "Under the Bridge #80",
+     "gx": -2523,
+     "gy": 5266,
+     "note": "桥下穿越 80/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0bea7858；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0bea7858"
+    },
+    {
+     "id": "stunt-211",
+     "name": "Under the Bridge #81",
+     "gx": -2703,
+     "gy": 5186,
+     "note": "桥下穿越 81/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-e8e9ac55；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-e8e9ac55"
+    },
+    {
+     "id": "stunt-212",
+     "name": "Under the Bridge #82",
+     "gx": -2656,
+     "gy": 2245,
+     "note": "桥下穿越 82/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-4d05a0c8；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-4d05a0c8"
+    },
+    {
+     "id": "stunt-213",
+     "name": "Under the Bridge #83",
+     "gx": -2774,
+     "gy": 2221,
+     "note": "桥下穿越 83/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8788a53f；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8788a53f"
+    },
+    {
+     "id": "stunt-214",
+     "name": "Under the Bridge #84",
+     "gx": -2654,
+     "gy": 1964,
+     "note": "桥下穿越 84/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ec9c975f；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ec9c975f"
+    },
+    {
+     "id": "stunt-215",
+     "name": "Under the Bridge #85",
+     "gx": -2798,
+     "gy": 1675,
+     "note": "桥下穿越 85/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-d783fa9d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-d783fa9d"
+    },
+    {
+     "id": "stunt-216",
+     "name": "Under the Bridge #86",
+     "gx": -1236,
+     "gy": 1577,
+     "note": "桥下穿越 86/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-586bbfe3；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-586bbfe3"
+    },
+    {
+     "id": "stunt-217",
+     "name": "Under the Bridge #87",
+     "gx": -5011,
+     "gy": 9,
+     "note": "桥下穿越 87/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-79bef4d0；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-79bef4d0"
+    },
+    {
+     "id": "stunt-218",
+     "name": "Under the Bridge #88",
+     "gx": -4261,
+     "gy": -581,
+     "note": "桥下穿越 88/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0c7329fc；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0c7329fc"
+    },
+    {
+     "id": "stunt-219",
+     "name": "Under the Bridge #89",
+     "gx": -3144,
+     "gy": -1942,
+     "note": "桥下穿越 89/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-e207ad9f；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-e207ad9f"
+    },
+    {
+     "id": "stunt-220",
+     "name": "Under the Bridge #90",
+     "gx": -3333,
+     "gy": -2112,
+     "note": "桥下穿越 90/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-f7e22095；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-f7e22095"
+    },
+    {
+     "id": "stunt-221",
+     "name": "Under the Bridge #91",
+     "gx": -3197,
+     "gy": -2374,
+     "note": "桥下穿越 91/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a3c7c1cc；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a3c7c1cc"
+    },
+    {
+     "id": "stunt-222",
+     "name": "Under the Bridge #92",
+     "gx": -449,
+     "gy": -2879,
+     "note": "桥下穿越 92/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9aec6328；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9aec6328"
+    },
+    {
+     "id": "stunt-223",
+     "name": "Under the Bridge #93",
+     "gx": -3432,
+     "gy": -3116,
+     "note": "桥下穿越 93/202；附近：Leonida；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-57257ee9；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-57257ee9"
+    },
+    {
+     "id": "stunt-224",
+     "name": "Under the Bridge #94",
+     "gx": -1463,
+     "gy": 464,
+     "note": "桥下穿越 94/202；附近：Little Cuba, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-231f4edd；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-231f4edd"
+    },
+    {
+     "id": "stunt-225",
+     "name": "Under the Bridge #95",
+     "gx": -2030,
+     "gy": 7663,
+     "note": "桥下穿越 95/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0900df94；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0900df94"
+    },
+    {
+     "id": "stunt-226",
+     "name": "Under the Bridge #96",
+     "gx": -1636,
+     "gy": 7484,
+     "note": "桥下穿越 96/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-be83f1fc；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-be83f1fc"
+    },
+    {
+     "id": "stunt-227",
+     "name": "Under the Bridge #97",
+     "gx": -3489,
+     "gy": 7478,
+     "note": "桥下穿越 97/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-92268568；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-92268568"
+    },
+    {
+     "id": "stunt-228",
+     "name": "Under the Bridge #98",
+     "gx": -2674,
+     "gy": 7460,
+     "note": "桥下穿越 98/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-1f94355c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-1f94355c"
+    },
+    {
+     "id": "stunt-229",
+     "name": "Under the Bridge #99",
+     "gx": -2460,
+     "gy": 7455,
+     "note": "桥下穿越 99/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-94598b9e；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-94598b9e"
+    },
+    {
+     "id": "stunt-230",
+     "name": "Under the Bridge #100",
+     "gx": -3957,
+     "gy": 7444,
+     "note": "桥下穿越 100/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ae99a711；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ae99a711"
+    },
+    {
+     "id": "stunt-231",
+     "name": "Under the Bridge #101",
+     "gx": -1254,
+     "gy": 7308,
+     "note": "桥下穿越 101/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-651d4f15；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-651d4f15"
+    },
+    {
+     "id": "stunt-232",
+     "name": "Under the Bridge #102",
+     "gx": -4391,
+     "gy": 7210,
+     "note": "桥下穿越 102/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0203a309；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0203a309"
+    },
+    {
+     "id": "stunt-233",
+     "name": "Under the Bridge #103",
+     "gx": -4372,
+     "gy": 7154,
+     "note": "桥下穿越 103/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-e5acb86c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-e5acb86c"
+    },
+    {
+     "id": "stunt-234",
+     "name": "Under the Bridge #104",
+     "gx": -2767,
+     "gy": 7031,
+     "note": "桥下穿越 104/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-2d6aeac0；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-2d6aeac0"
+    },
+    {
+     "id": "stunt-235",
+     "name": "Under the Bridge #105",
+     "gx": -1268,
+     "gy": 6908,
+     "note": "桥下穿越 105/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a9f75118；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a9f75118"
+    },
+    {
+     "id": "stunt-236",
+     "name": "Under the Bridge #106",
+     "gx": -1032,
+     "gy": 6781,
+     "note": "桥下穿越 106/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8c0af539；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8c0af539"
+    },
+    {
+     "id": "stunt-237",
+     "name": "Under the Bridge #107",
+     "gx": -2910,
+     "gy": 6770,
+     "note": "桥下穿越 107/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9c93a626；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9c93a626"
+    },
+    {
+     "id": "stunt-238",
+     "name": "Under the Bridge #108",
+     "gx": -2546,
+     "gy": 6645,
+     "note": "桥下穿越 108/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-69c03f12；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-69c03f12"
+    },
+    {
+     "id": "stunt-239",
+     "name": "Under the Bridge #109",
+     "gx": -5138,
+     "gy": 6072,
+     "note": "桥下穿越 109/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-056d718f；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-056d718f"
+    },
+    {
+     "id": "stunt-240",
+     "name": "Under the Bridge #110",
+     "gx": -4002,
+     "gy": 5854,
+     "note": "桥下穿越 110/202；附近：Lummox County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-35393721；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-35393721"
+    },
+    {
+     "id": "stunt-241",
+     "name": "Under the Bridge #111",
+     "gx": -4845,
+     "gy": 282,
+     "note": "桥下穿越 111/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-306845c5；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-306845c5"
+    },
+    {
+     "id": "stunt-242",
+     "name": "Under the Bridge #112",
+     "gx": -6038,
+     "gy": -516,
+     "note": "桥下穿越 112/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8d058d73；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8d058d73"
+    },
+    {
+     "id": "stunt-243",
+     "name": "Under the Bridge #113",
+     "gx": -6432,
+     "gy": -859,
+     "note": "桥下穿越 113/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-aac9a36f；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-aac9a36f"
+    },
+    {
+     "id": "stunt-244",
+     "name": "Under the Bridge #114",
+     "gx": -5526,
+     "gy": -1321,
+     "note": "桥下穿越 114/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-7e36fe37；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-7e36fe37"
+    },
+    {
+     "id": "stunt-245",
+     "name": "Under the Bridge #115",
+     "gx": -4061,
+     "gy": -1641,
+     "note": "桥下穿越 115/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-d98e5fdd；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-d98e5fdd"
+    },
+    {
+     "id": "stunt-246",
+     "name": "Under the Bridge #116",
+     "gx": -4385,
+     "gy": -1924,
+     "note": "桥下穿越 116/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c762a98e；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c762a98e"
+    },
+    {
+     "id": "stunt-247",
+     "name": "Under the Bridge #117",
+     "gx": -3981,
+     "gy": -2229,
+     "note": "桥下穿越 117/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-71bf6027；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-71bf6027"
+    },
+    {
+     "id": "stunt-248",
+     "name": "Under the Bridge #118",
+     "gx": -3786,
+     "gy": -2265,
+     "note": "桥下穿越 118/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-57edfb2a；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-57edfb2a"
+    },
+    {
+     "id": "stunt-249",
+     "name": "Under the Bridge #119",
+     "gx": -3985,
+     "gy": -2294,
+     "note": "桥下穿越 119/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-771a271d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-771a271d"
+    },
+    {
+     "id": "stunt-250",
+     "name": "Under the Bridge #120",
+     "gx": -4997,
+     "gy": -2747,
+     "note": "桥下穿越 120/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-6dca7fb5；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-6dca7fb5"
+    },
+    {
+     "id": "stunt-251",
+     "name": "Under the Bridge #121",
+     "gx": -3967,
+     "gy": -2811,
+     "note": "桥下穿越 121/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-95ae76a0；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-95ae76a0"
+    },
+    {
+     "id": "stunt-252",
+     "name": "Under the Bridge #122",
+     "gx": -3960,
+     "gy": -3234,
+     "note": "桥下穿越 122/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-73eb664c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-73eb664c"
+    },
+    {
+     "id": "stunt-253",
+     "name": "Under the Bridge #123",
+     "gx": -688,
+     "gy": -3243,
+     "note": "桥下穿越 123/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-e841d620；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-e841d620"
+    },
+    {
+     "id": "stunt-254",
+     "name": "Under the Bridge #124",
+     "gx": -4195,
+     "gy": -3247,
+     "note": "桥下穿越 124/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c2e9adf8；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c2e9adf8"
+    },
+    {
+     "id": "stunt-255",
+     "name": "Under the Bridge #125",
+     "gx": -917,
+     "gy": -3809,
+     "note": "桥下穿越 125/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c96b5ae7；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c96b5ae7"
+    },
+    {
+     "id": "stunt-256",
+     "name": "Under the Bridge #126",
+     "gx": -1497,
+     "gy": -4549,
+     "note": "桥下穿越 126/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c743a042；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c743a042"
+    },
+    {
+     "id": "stunt-257",
+     "name": "Under the Bridge #127",
+     "gx": -6041,
+     "gy": -6931,
+     "note": "桥下穿越 127/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-6f2519dc；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-6f2519dc"
+    },
+    {
+     "id": "stunt-258",
+     "name": "Under the Bridge #128",
+     "gx": -3767,
+     "gy": -7033,
+     "note": "桥下穿越 128/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ba81f70d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ba81f70d"
+    },
+    {
+     "id": "stunt-259",
+     "name": "Under the Bridge #129",
+     "gx": -5718,
+     "gy": -7183,
+     "note": "桥下穿越 129/202；附近：Mariana County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-96ec81d2；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-96ec81d2"
+    },
+    {
+     "id": "stunt-260",
+     "name": "Under the Bridge #130",
+     "gx": -1388,
+     "gy": 6161,
+     "note": "桥下穿越 130/202；附近：Millport；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-f3d90295；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-f3d90295"
+    },
+    {
+     "id": "stunt-261",
+     "name": "Under the Bridge #131",
+     "gx": -6508,
+     "gy": 5414,
+     "note": "桥下穿越 131/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-442c47d2；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-442c47d2"
+    },
+    {
+     "id": "stunt-262",
+     "name": "Under the Bridge #132",
+     "gx": -6922,
+     "gy": 5007,
+     "note": "桥下穿越 132/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-30b9d5e3；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-30b9d5e3"
+    },
+    {
+     "id": "stunt-263",
+     "name": "Under the Bridge #133",
+     "gx": -6297,
+     "gy": 5001,
+     "note": "桥下穿越 133/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-54877c51；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-54877c51"
+    },
+    {
+     "id": "stunt-264",
+     "name": "Under the Bridge #134",
+     "gx": -6647,
+     "gy": 4961,
+     "note": "桥下穿越 134/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-df8947af；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-df8947af"
+    },
+    {
+     "id": "stunt-265",
+     "name": "Under the Bridge #135",
+     "gx": -5859,
+     "gy": 4860,
+     "note": "桥下穿越 135/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a7707606；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a7707606"
+    },
+    {
+     "id": "stunt-266",
+     "name": "Under the Bridge #136",
+     "gx": -6077,
+     "gy": 4833,
+     "note": "桥下穿越 136/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ffa62ab6；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ffa62ab6"
+    },
+    {
+     "id": "stunt-267",
+     "name": "Under the Bridge #137",
+     "gx": -6212,
+     "gy": 4827,
+     "note": "桥下穿越 137/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-036130e7；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-036130e7"
+    },
+    {
+     "id": "stunt-268",
+     "name": "Under the Bridge #138",
+     "gx": -7152,
+     "gy": 4301,
+     "note": "桥下穿越 138/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-834e83a9；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-834e83a9"
+    },
+    {
+     "id": "stunt-269",
+     "name": "Under the Bridge #139",
+     "gx": -6562,
+     "gy": 2499,
+     "note": "桥下穿越 139/202；附近：Port Gellhorn；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-dfc34167；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-dfc34167"
+    },
+    {
+     "id": "stunt-270",
+     "name": "Under the Bridge #140",
+     "gx": 1082,
+     "gy": -1011,
+     "note": "桥下穿越 140/202；附近：Port Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-bcca6150；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-bcca6150"
+    },
+    {
+     "id": "stunt-271",
+     "name": "Under the Bridge #141",
+     "gx": 1225,
+     "gy": 1412,
+     "note": "桥下穿越 141/202；附近：Rialto Islands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-1a5e8e05；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-1a5e8e05"
+    },
+    {
+     "id": "stunt-272",
+     "name": "Under the Bridge #142",
+     "gx": -116,
+     "gy": 1040,
+     "note": "桥下穿越 142/202；附近：Rialto Islands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c9d333b4；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c9d333b4"
+    },
+    {
+     "id": "stunt-273",
+     "name": "Under the Bridge #143",
+     "gx": -2175,
+     "gy": -1985,
+     "note": "桥下穿越 143/202；附近：Southside, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c80943ac；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c80943ac"
+    },
+    {
+     "id": "stunt-274",
+     "name": "Under the Bridge #144",
+     "gx": -5266,
+     "gy": 3345,
+     "note": "桥下穿越 144/202；附近：Starlet Motel, Kelly County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-d7bd2fb7；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-d7bd2fb7"
+    },
+    {
+     "id": "stunt-275",
+     "name": "Under the Bridge #145",
+     "gx": -487,
+     "gy": -1121,
+     "note": "桥下穿越 145/202；附近：Tequesta Retreat, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ebab3860；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ebab3860"
+    },
+    {
+     "id": "stunt-276",
+     "name": "Under the Bridge #146",
+     "gx": -2478,
+     "gy": 945,
+     "note": "桥下穿越 146/202；附近：Tisha-Wocka, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-5767fa2a；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-5767fa2a"
+    },
+    {
+     "id": "stunt-277",
+     "name": "Under the Bridge #147",
+     "gx": -3040,
+     "gy": 864,
+     "note": "桥下穿越 147/202；附近：Tisha-Wocka, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9fcde073；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9fcde073"
+    },
+    {
+     "id": "stunt-278",
+     "name": "Under the Bridge #148",
+     "gx": -2920,
+     "gy": 852,
+     "note": "桥下穿越 148/202；附近：Tisha-Wocka, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-7233655a；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-7233655a"
+    },
+    {
+     "id": "stunt-279",
+     "name": "Under the Bridge #149",
+     "gx": -2961,
+     "gy": 837,
+     "note": "桥下穿越 149/202；附近：Tisha-Wocka, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-fd9dfcfe；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-fd9dfcfe"
+    },
+    {
+     "id": "stunt-280",
+     "name": "Under the Bridge #150",
+     "gx": -2998,
+     "gy": 831,
+     "note": "桥下穿越 150/202；附近：Tisha-Wocka, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-57c5e893；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-57c5e893"
+    },
+    {
+     "id": "stunt-281",
+     "name": "Under the Bridge #151",
+     "gx": -2993,
+     "gy": 723,
+     "note": "桥下穿越 151/202；附近：Tisha-Wocka, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8a503b18；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8a503b18"
+    },
+    {
+     "id": "stunt-282",
+     "name": "Under the Bridge #152",
+     "gx": 1245,
+     "gy": 2844,
+     "note": "桥下穿越 152/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ee1512a6；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ee1512a6"
+    },
+    {
+     "id": "stunt-283",
+     "name": "Under the Bridge #153",
+     "gx": 1075,
+     "gy": 2842,
+     "note": "桥下穿越 153/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-f818ccfd；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-f818ccfd"
+    },
+    {
+     "id": "stunt-284",
+     "name": "Under the Bridge #154",
+     "gx": 1037,
+     "gy": 2415,
+     "note": "桥下穿越 154/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-60d14f29；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-60d14f29"
+    },
+    {
+     "id": "stunt-285",
+     "name": "Under the Bridge #155",
+     "gx": 1613,
+     "gy": 2125,
+     "note": "桥下穿越 155/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8211fa21；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8211fa21"
+    },
+    {
+     "id": "stunt-286",
+     "name": "Under the Bridge #156",
+     "gx": 1368,
+     "gy": 2017,
+     "note": "桥下穿越 156/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-175eb265；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-175eb265"
+    },
+    {
+     "id": "stunt-287",
+     "name": "Under the Bridge #157",
+     "gx": 1714,
+     "gy": 2012,
+     "note": "桥下穿越 157/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-c2e6032d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-c2e6032d"
+    },
+    {
+     "id": "stunt-288",
+     "name": "Under the Bridge #158",
+     "gx": 1554,
+     "gy": 1899,
+     "note": "桥下穿越 158/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-06e1df87；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-06e1df87"
+    },
+    {
+     "id": "stunt-289",
+     "name": "Under the Bridge #159",
+     "gx": 1360,
+     "gy": 1766,
+     "note": "桥下穿越 159/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-d1e4ecc2；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-d1e4ecc2"
+    },
+    {
+     "id": "stunt-290",
+     "name": "Under the Bridge #160",
+     "gx": 1773,
+     "gy": 1667,
+     "note": "桥下穿越 160/202；附近：Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-1e7432b7；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-1e7432b7"
+    },
+    {
+     "id": "stunt-291",
+     "name": "Under the Bridge #161",
+     "gx": -956,
+     "gy": 1763,
+     "note": "桥下穿越 161/202；附近：Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-b9be3c13；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-b9be3c13"
+    },
+    {
+     "id": "stunt-292",
+     "name": "Under the Bridge #162",
+     "gx": -1397,
+     "gy": 39,
+     "note": "桥下穿越 162/202；附近：Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-eee7d69e；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-eee7d69e"
+    },
+    {
+     "id": "stunt-293",
+     "name": "Under the Bridge #163",
+     "gx": -1253,
+     "gy": -318,
+     "note": "桥下穿越 163/202；附近：Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-2f51c519；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-2f51c519"
+    },
+    {
+     "id": "stunt-294",
+     "name": "Under the Bridge #164",
+     "gx": -45,
+     "gy": -518,
+     "note": "桥下穿越 164/202；附近：Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8c46ed00；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8c46ed00"
+    },
+    {
+     "id": "stunt-295",
+     "name": "Under the Bridge #165",
+     "gx": -540,
+     "gy": -656,
+     "note": "桥下穿越 165/202；附近：Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-1de823f7；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-1de823f7"
+    },
+    {
+     "id": "stunt-296",
+     "name": "Under the Bridge #166",
+     "gx": -709,
+     "gy": -670,
+     "note": "桥下穿越 166/202；附近：Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-26ba31ab；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-26ba31ab"
+    },
+    {
+     "id": "stunt-297",
+     "name": "Under the Bridge #167",
+     "gx": -690,
+     "gy": -1720,
+     "note": "桥下穿越 167/202；附近：Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-bc91f626；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-bc91f626"
+    },
+    {
+     "id": "stunt-298",
+     "name": "Under the Bridge #168",
+     "gx": -2944,
+     "gy": 176,
+     "note": "桥下穿越 168/202；附近：Vice City International Airport；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-a8ca745d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-a8ca745d"
+    },
+    {
+     "id": "stunt-299",
+     "name": "Under the Bridge #169",
+     "gx": -3084,
+     "gy": 163,
+     "note": "桥下穿越 169/202；附近：Vice City International Airport；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0ed12cb9；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0ed12cb9"
+    },
+    {
+     "id": "stunt-300",
+     "name": "Under the Bridge #170",
+     "gx": -2953,
+     "gy": 130,
+     "note": "桥下穿越 170/202；附近：Vice City International Airport；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-e0fb8a09；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-e0fb8a09"
+    },
+    {
+     "id": "stunt-301",
+     "name": "Under the Bridge #171",
+     "gx": -3290,
+     "gy": -1199,
+     "note": "桥下穿越 171/202；附近：Vice City International Airport；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-7a73c5ec；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-7a73c5ec"
+    },
+    {
+     "id": "stunt-302",
+     "name": "Under the Bridge #172",
+     "gx": -101,
+     "gy": 2376,
+     "note": "桥下穿越 172/202；附近：Vice Decor District, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-b05f267b；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-b05f267b"
+    },
+    {
+     "id": "stunt-303",
+     "name": "Under the Bridge #173",
+     "gx": -463,
+     "gy": 2368,
+     "note": "桥下穿越 173/202；附近：Vice Decor District, Vice City；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-d9a6b22d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-d9a6b22d"
+    },
+    {
+     "id": "stunt-304",
+     "name": "Under the Bridge #174",
+     "gx": 875,
+     "gy": 3221,
+     "note": "桥下穿越 174/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-fed34852；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-fed34852"
+    },
+    {
+     "id": "stunt-305",
+     "name": "Under the Bridge #175",
+     "gx": 368,
+     "gy": 2948,
+     "note": "桥下穿越 175/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-74bdfc9c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-74bdfc9c"
+    },
+    {
+     "id": "stunt-306",
+     "name": "Under the Bridge #176",
+     "gx": -384,
+     "gy": 2872,
+     "note": "桥下穿越 176/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-bb28b5a7；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-bb28b5a7"
+    },
+    {
+     "id": "stunt-307",
+     "name": "Under the Bridge #177",
+     "gx": -52,
+     "gy": 2800,
+     "note": "桥下穿越 177/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-e6a77b7a；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-e6a77b7a"
+    },
+    {
+     "id": "stunt-308",
+     "name": "Under the Bridge #178",
+     "gx": 1170,
+     "gy": 2686,
+     "note": "桥下穿越 178/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-9b5bc1e2；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-9b5bc1e2"
+    },
+    {
+     "id": "stunt-309",
+     "name": "Under the Bridge #179",
+     "gx": 533,
+     "gy": 2016,
+     "note": "桥下穿越 179/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-edd91af0；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-edd91af0"
+    },
+    {
+     "id": "stunt-310",
+     "name": "Under the Bridge #180",
+     "gx": -2954,
+     "gy": 966,
+     "note": "桥下穿越 180/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0bfe915d；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0bfe915d"
+    },
+    {
+     "id": "stunt-311",
+     "name": "Under the Bridge #181",
+     "gx": -110,
+     "gy": 505,
+     "note": "桥下穿越 181/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-65de105c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-65de105c"
+    },
+    {
+     "id": "stunt-312",
+     "name": "Under the Bridge #182",
+     "gx": -3721,
+     "gy": 483,
+     "note": "桥下穿越 182/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-6f1478e4；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-6f1478e4"
+    },
+    {
+     "id": "stunt-313",
+     "name": "Under the Bridge #183",
+     "gx": 642,
+     "gy": 186,
+     "note": "桥下穿越 183/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-3b2c8e4c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-3b2c8e4c"
+    },
+    {
+     "id": "stunt-314",
+     "name": "Under the Bridge #184",
+     "gx": 1190,
+     "gy": 61,
+     "note": "桥下穿越 184/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-ade6c23a；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-ade6c23a"
+    },
+    {
+     "id": "stunt-315",
+     "name": "Under the Bridge #185",
+     "gx": 254,
+     "gy": -1556,
+     "note": "桥下穿越 185/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-734da633；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-734da633"
+    },
+    {
+     "id": "stunt-316",
+     "name": "Under the Bridge #186",
+     "gx": -2185,
+     "gy": -1816,
+     "note": "桥下穿越 186/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-27c9f150；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-27c9f150"
+    },
+    {
+     "id": "stunt-317",
+     "name": "Under the Bridge #187",
+     "gx": 189,
+     "gy": -2059,
+     "note": "桥下穿越 187/202；附近：Vice-Dale County；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-586e8dd9；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-586e8dd9"
+    },
+    {
+     "id": "stunt-318",
+     "name": "Under the Bridge #188",
+     "gx": 224,
+     "gy": 4219,
+     "note": "桥下穿越 188/202；附近：Waning Sands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-82726e35；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-82726e35"
+    },
+    {
+     "id": "stunt-319",
+     "name": "Under the Bridge #189",
+     "gx": 143,
+     "gy": 4104,
+     "note": "桥下穿越 189/202；附近：Waning Sands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-fa8aa29f；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-fa8aa29f"
+    },
+    {
+     "id": "stunt-320",
+     "name": "Under the Bridge #190",
+     "gx": -660,
+     "gy": 4037,
+     "note": "桥下穿越 190/202；附近：Waning Sands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-b027cfbe；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-b027cfbe"
+    },
+    {
+     "id": "stunt-321",
+     "name": "Under the Bridge #191",
+     "gx": 312,
+     "gy": 4032,
+     "note": "桥下穿越 191/202；附近：Waning Sands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-238e6936；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-238e6936"
+    },
+    {
+     "id": "stunt-322",
+     "name": "Under the Bridge #192",
+     "gx": -234,
+     "gy": 3470,
+     "note": "桥下穿越 192/202；附近：Waning Sands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-3611a28e；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-3611a28e"
+    },
+    {
+     "id": "stunt-323",
+     "name": "Under the Bridge #193",
+     "gx": -148,
+     "gy": 3445,
+     "note": "桥下穿越 193/202；附近：Waning Sands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-d2908649；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-d2908649"
+    },
+    {
+     "id": "stunt-324",
+     "name": "Under the Bridge #194",
+     "gx": 117,
+     "gy": 3176,
+     "note": "桥下穿越 194/202；附近：Waning Sands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-0864f20a；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-0864f20a"
+    },
+    {
+     "id": "stunt-325",
+     "name": "Under the Bridge #195",
+     "gx": 214,
+     "gy": 3080,
+     "note": "桥下穿越 195/202；附近：Waning Sands；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-dec8b72c；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-dec8b72c"
+    },
+    {
+     "id": "stunt-326",
+     "name": "Under the Bridge #196",
+     "gx": 1303,
+     "gy": 2412,
+     "note": "桥下穿越 196/202；附近：Washington Beach, Vice Beach；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-42a76a60；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-42a76a60"
+    },
+    {
+     "id": "stunt-327",
+     "name": "Under the Bridge #197",
+     "gx": -6031,
+     "gy": -2299,
+     "note": "桥下穿越 197/202；附近：Watson Bay；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-e9d2cf2b；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-e9d2cf2b"
+    },
+    {
+     "id": "stunt-328",
+     "name": "Under the Bridge #198",
+     "gx": -5031,
+     "gy": -2944,
+     "note": "桥下穿越 198/202；附近：Watson Bay；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8f853ccf；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8f853ccf"
+    },
+    {
+     "id": "stunt-329",
+     "name": "Under the Bridge #199",
+     "gx": -5353,
+     "gy": -3049,
+     "note": "桥下穿越 199/202；附近：Watson Bay；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-2fafb8ac；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-2fafb8ac"
+    },
+    {
+     "id": "stunt-330",
+     "name": "Under the Bridge #200",
+     "gx": -4557,
+     "gy": -3184,
+     "note": "桥下穿越 200/202；附近：Watson Bay；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-5a61c4b8；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-5a61c4b8"
+    },
+    {
+     "id": "stunt-331",
+     "name": "Under the Bridge #201",
+     "gx": -3709,
+     "gy": 290,
+     "note": "桥下穿越 201/202；附近：附近区域未标注；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-971345db；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-971345db"
+    },
+    {
+     "id": "stunt-332",
+     "name": "Under the Bridge #202",
+     "gx": -4459,
+     "gy": -1015,
+     "note": "桥下穿越 202/202；附近：附近区域未标注；驾驶飞机/直升机从桥下穿过且保持空中、不触水。源key=game:under-the-bridge-8db8e106；map=https://gta6help.com/map/?place=game%3Aunder-the-bridge-8db8e106"
+    },
+    {
+     "id": "stunt-333",
+     "name": "Knife Flight #1",
+     "gx": -399,
+     "gy": 1416,
+     "note": "刀锋飞行 1/40；附近：Bayside, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-d606a6ec；map=https://gta6help.com/map/?place=game%3Aknife-flights-d606a6ec"
+    },
+    {
+     "id": "stunt-334",
+     "name": "Knife Flight #2",
+     "gx": -500,
+     "gy": 1085,
+     "note": "刀锋飞行 2/40；附近：Bayside, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-93a04243；map=https://gta6help.com/map/?place=game%3Aknife-flights-93a04243"
+    },
+    {
+     "id": "stunt-335",
+     "name": "Knife Flight #3",
+     "gx": -499,
+     "gy": 883,
+     "note": "刀锋飞行 3/40；附近：Bayside, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-3bbc2fe2；map=https://gta6help.com/map/?place=game%3Aknife-flights-3bbc2fe2"
+    },
+    {
+     "id": "stunt-336",
+     "name": "Knife Flight #4",
+     "gx": -531,
+     "gy": 562,
+     "note": "刀锋飞行 4/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-01683e49；map=https://gta6help.com/map/?place=game%3Aknife-flights-01683e49"
+    },
+    {
+     "id": "stunt-337",
+     "name": "Knife Flight #5",
+     "gx": -544,
+     "gy": 515,
+     "note": "刀锋飞行 5/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-9fd72518；map=https://gta6help.com/map/?place=game%3Aknife-flights-9fd72518"
+    },
+    {
+     "id": "stunt-338",
+     "name": "Knife Flight #6",
+     "gx": -537,
+     "gy": 447,
+     "note": "刀锋飞行 6/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-3d70a4ac；map=https://gta6help.com/map/?place=game%3Aknife-flights-3d70a4ac"
+    },
+    {
+     "id": "stunt-339",
+     "name": "Knife Flight #7",
+     "gx": -609,
+     "gy": 129,
+     "note": "刀锋飞行 7/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-6f6d1629；map=https://gta6help.com/map/?place=game%3Aknife-flights-6f6d1629"
+    },
+    {
+     "id": "stunt-340",
+     "name": "Knife Flight #8",
+     "gx": -508,
+     "gy": -193,
+     "note": "刀锋飞行 8/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-82ee9b09；map=https://gta6help.com/map/?place=game%3Aknife-flights-82ee9b09"
+    },
+    {
+     "id": "stunt-341",
+     "name": "Knife Flight #9",
+     "gx": -511,
+     "gy": -261,
+     "note": "刀锋飞行 9/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-efb9b9dc；map=https://gta6help.com/map/?place=game%3Aknife-flights-efb9b9dc"
+    },
+    {
+     "id": "stunt-342",
+     "name": "Knife Flight #10",
+     "gx": -788,
+     "gy": -487,
+     "note": "刀锋飞行 10/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-d4f2701f；map=https://gta6help.com/map/?place=game%3Aknife-flights-d4f2701f"
+    },
+    {
+     "id": "stunt-343",
+     "name": "Knife Flight #11",
+     "gx": -650,
+     "gy": -504,
+     "note": "刀锋飞行 11/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-a65a894a；map=https://gta6help.com/map/?place=game%3Aknife-flights-a65a894a"
+    },
+    {
+     "id": "stunt-344",
+     "name": "Knife Flight #12",
+     "gx": -227,
+     "gy": -512,
+     "note": "刀锋飞行 12/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-ba74d401；map=https://gta6help.com/map/?place=game%3Aknife-flights-ba74d401"
+    },
+    {
+     "id": "stunt-345",
+     "name": "Knife Flight #13",
+     "gx": -455,
+     "gy": -529,
+     "note": "刀锋飞行 13/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-089be1b7；map=https://gta6help.com/map/?place=game%3Aknife-flights-089be1b7"
+    },
+    {
+     "id": "stunt-346",
+     "name": "Knife Flight #14",
+     "gx": -496,
+     "gy": -541,
+     "note": "刀锋飞行 14/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-b88ed844；map=https://gta6help.com/map/?place=game%3Aknife-flights-b88ed844"
+    },
+    {
+     "id": "stunt-347",
+     "name": "Knife Flight #15",
+     "gx": -359,
+     "gy": -555,
+     "note": "刀锋飞行 15/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-a30c9141；map=https://gta6help.com/map/?place=game%3Aknife-flights-a30c9141"
+    },
+    {
+     "id": "stunt-348",
+     "name": "Knife Flight #16",
+     "gx": -307,
+     "gy": -609,
+     "note": "刀锋飞行 16/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-247c3368；map=https://gta6help.com/map/?place=game%3Aknife-flights-247c3368"
+    },
+    {
+     "id": "stunt-349",
+     "name": "Knife Flight #17",
+     "gx": -615,
+     "gy": -616,
+     "note": "刀锋飞行 17/40；附近：Downtown, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-42434512；map=https://gta6help.com/map/?place=game%3Aknife-flights-42434512"
+    },
+    {
+     "id": "stunt-350",
+     "name": "Knife Flight #18",
+     "gx": 1982,
+     "gy": 984,
+     "note": "刀锋飞行 18/40；附近：Ocean Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-f3df025f；map=https://gta6help.com/map/?place=game%3Aknife-flights-f3df025f"
+    },
+    {
+     "id": "stunt-351",
+     "name": "Knife Flight #19",
+     "gx": 1294,
+     "gy": 258,
+     "note": "刀锋飞行 19/40；附近：Ocean Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-30538a68；map=https://gta6help.com/map/?place=game%3Aknife-flights-30538a68"
+    },
+    {
+     "id": "stunt-352",
+     "name": "Knife Flight #20",
+     "gx": 1761,
+     "gy": -281,
+     "note": "刀锋飞行 20/40；附近：Ocean Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-ebc75254；map=https://gta6help.com/map/?place=game%3Aknife-flights-ebc75254"
+    },
+    {
+     "id": "stunt-353",
+     "name": "Knife Flight #21",
+     "gx": -1294,
+     "gy": -2017,
+     "note": "刀锋飞行 21/40；附近：Peacock Bay, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-988d364a；map=https://gta6help.com/map/?place=game%3Aknife-flights-988d364a"
+    },
+    {
+     "id": "stunt-354",
+     "name": "Knife Flight #22",
+     "gx": -1193,
+     "gy": -2018,
+     "note": "刀锋飞行 22/40；附近：Peacock Bay, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-7f8729cf；map=https://gta6help.com/map/?place=game%3Aknife-flights-7f8729cf"
+    },
+    {
+     "id": "stunt-355",
+     "name": "Knife Flight #23",
+     "gx": -1180,
+     "gy": -2030,
+     "note": "刀锋飞行 23/40；附近：Peacock Bay, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-755b7f1e；map=https://gta6help.com/map/?place=game%3Aknife-flights-755b7f1e"
+    },
+    {
+     "id": "stunt-356",
+     "name": "Knife Flight #24",
+     "gx": -1400,
+     "gy": -2068,
+     "note": "刀锋飞行 24/40；附近：Peacock Bay, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-37c0208e；map=https://gta6help.com/map/?place=game%3Aknife-flights-37c0208e"
+    },
+    {
+     "id": "stunt-357",
+     "name": "Knife Flight #25",
+     "gx": -1282,
+     "gy": -2115,
+     "note": "刀锋飞行 25/40；附近：Peacock Bay, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-07bb147b；map=https://gta6help.com/map/?place=game%3Aknife-flights-07bb147b"
+    },
+    {
+     "id": "stunt-358",
+     "name": "Knife Flight #26",
+     "gx": -1386,
+     "gy": -2147,
+     "note": "刀锋飞行 26/40；附近：Peacock Bay, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-5c4d1364；map=https://gta6help.com/map/?place=game%3Aknife-flights-5c4d1364"
+    },
+    {
+     "id": "stunt-359",
+     "name": "Knife Flight #27",
+     "gx": -639,
+     "gy": -833,
+     "note": "刀锋飞行 27/40；附近：Tequesta；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-c5d71c7c；map=https://gta6help.com/map/?place=game%3Aknife-flights-c5d71c7c"
+    },
+    {
+     "id": "stunt-360",
+     "name": "Knife Flight #28",
+     "gx": -734,
+     "gy": -799,
+     "note": "刀锋飞行 28/40；附近：Tequesta, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-827b6f73；map=https://gta6help.com/map/?place=game%3Aknife-flights-827b6f73"
+    },
+    {
+     "id": "stunt-361",
+     "name": "Knife Flight #29",
+     "gx": -490,
+     "gy": -812,
+     "note": "刀锋飞行 29/40；附近：Tequesta, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-49b59c4a；map=https://gta6help.com/map/?place=game%3Aknife-flights-49b59c4a"
+    },
+    {
+     "id": "stunt-362",
+     "name": "Knife Flight #30",
+     "gx": -921,
+     "gy": -820,
+     "note": "刀锋飞行 30/40；附近：Tequesta, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-35aaedd5；map=https://gta6help.com/map/?place=game%3Aknife-flights-35aaedd5"
+    },
+    {
+     "id": "stunt-363",
+     "name": "Knife Flight #31",
+     "gx": -521,
+     "gy": -844,
+     "note": "刀锋飞行 31/40；附近：Tequesta, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-83cd896c；map=https://gta6help.com/map/?place=game%3Aknife-flights-83cd896c"
+    },
+    {
+     "id": "stunt-364",
+     "name": "Knife Flight #32",
+     "gx": -832,
+     "gy": -1240,
+     "note": "刀锋飞行 32/40；附近：Tequesta, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-4a195558；map=https://gta6help.com/map/?place=game%3Aknife-flights-4a195558"
+    },
+    {
+     "id": "stunt-365",
+     "name": "Knife Flight #33",
+     "gx": -693,
+     "gy": -1336,
+     "note": "刀锋飞行 33/40；附近：Tequesta, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-c25c4a99；map=https://gta6help.com/map/?place=game%3Aknife-flights-c25c4a99"
+    },
+    {
+     "id": "stunt-366",
+     "name": "Knife Flight #34",
+     "gx": -1057,
+     "gy": -1400,
+     "note": "刀锋飞行 34/40；附近：Tequesta, Vice City；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-9813744d；map=https://gta6help.com/map/?place=game%3Aknife-flights-9813744d"
+    },
+    {
+     "id": "stunt-367",
+     "name": "Knife Flight #35",
+     "gx": 1484,
+     "gy": 2524,
+     "note": "刀锋飞行 35/40；附近：Washington Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-cc4f48c6；map=https://gta6help.com/map/?place=game%3Aknife-flights-cc4f48c6"
+    },
+    {
+     "id": "stunt-368",
+     "name": "Knife Flight #36",
+     "gx": 1611,
+     "gy": 2441,
+     "note": "刀锋飞行 36/40；附近：Washington Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-453d925f；map=https://gta6help.com/map/?place=game%3Aknife-flights-453d925f"
+    },
+    {
+     "id": "stunt-369",
+     "name": "Knife Flight #37",
+     "gx": 1651,
+     "gy": 2301,
+     "note": "刀锋飞行 37/40；附近：Washington Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-4e6752e6；map=https://gta6help.com/map/?place=game%3Aknife-flights-4e6752e6"
+    },
+    {
+     "id": "stunt-370",
+     "name": "Knife Flight #38",
+     "gx": 1743,
+     "gy": 2112,
+     "note": "刀锋飞行 38/40；附近：Washington Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-294d2644；map=https://gta6help.com/map/?place=game%3Aknife-flights-294d2644"
+    },
+    {
+     "id": "stunt-371",
+     "name": "Knife Flight #39",
+     "gx": 1783,
+     "gy": 2056,
+     "note": "刀锋飞行 39/40；附近：Washington Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-5cfed699；map=https://gta6help.com/map/?place=game%3Aknife-flights-5cfed699"
+    },
+    {
+     "id": "stunt-372",
+     "name": "Knife Flight #40",
+     "gx": 1928,
+     "gy": 1909,
+     "note": "刀锋飞行 40/40；附近：Washington Beach, Vice Beach；驾驶飞机侧滚90°从两栋高楼之间穿过（直升机不行）。源key=game:knife-flights-7663ee3b；map=https://gta6help.com/map/?place=game%3Aknife-flights-7663ee3b"
+    },
+    {
+     "id": "stunt-373",
+     "name": "BASE Jump #1",
+     "gx": -484,
+     "gy": 1129,
+     "note": "定点跳伞 1/25；附近：Bayside, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-8959f2d7；map=https://gta6help.com/map/?place=game%3Abase-jumps-8959f2d7"
+    },
+    {
+     "id": "stunt-374",
+     "name": "BASE Jump #2",
+     "gx": -412,
+     "gy": 1101,
+     "note": "定点跳伞 2/25；附近：Bayside, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-13933c0b；map=https://gta6help.com/map/?place=game%3Abase-jumps-13933c0b"
+    },
+    {
+     "id": "stunt-375",
+     "name": "BASE Jump #3",
+     "gx": -2553,
+     "gy": -2331,
+     "note": "定点跳伞 3/25；附近：Bluegrass；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-9f076c7a；map=https://gta6help.com/map/?place=game%3Abase-jumps-9f076c7a"
+    },
+    {
+     "id": "stunt-376",
+     "name": "BASE Jump #4",
+     "gx": -290,
+     "gy": 853,
+     "note": "定点跳伞 4/25；附近：Delphino Cir, Bayside, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-13bb9426；map=https://gta6help.com/map/?place=game%3Abase-jumps-13bb9426"
+    },
+    {
+     "id": "stunt-377",
+     "name": "BASE Jump #5",
+     "gx": -520,
+     "gy": 556,
+     "note": "定点跳伞 5/25；附近：Downtown, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-dd15bcad；map=https://gta6help.com/map/?place=game%3Abase-jumps-dd15bcad"
+    },
+    {
+     "id": "stunt-378",
+     "name": "BASE Jump #6",
+     "gx": -559,
+     "gy": 113,
+     "note": "定点跳伞 6/25；附近：Downtown, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-76633e78；map=https://gta6help.com/map/?place=game%3Abase-jumps-76633e78"
+    },
+    {
+     "id": "stunt-379",
+     "name": "BASE Jump #7",
+     "gx": -637,
+     "gy": 80,
+     "note": "定点跳伞 7/25；附近：Downtown, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-93501cc8；map=https://gta6help.com/map/?place=game%3Abase-jumps-93501cc8"
+    },
+    {
+     "id": "stunt-380",
+     "name": "BASE Jump #8",
+     "gx": -917,
+     "gy": 62,
+     "note": "定点跳伞 8/25；附近：Downtown, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-05c56e45；map=https://gta6help.com/map/?place=game%3Abase-jumps-05c56e45"
+    },
+    {
+     "id": "stunt-381",
+     "name": "BASE Jump #9",
+     "gx": -794,
+     "gy": -427,
+     "note": "定点跳伞 9/25；附近：Downtown, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-3e89c050；map=https://gta6help.com/map/?place=game%3Abase-jumps-3e89c050"
+    },
+    {
+     "id": "stunt-382",
+     "name": "BASE Jump #10",
+     "gx": -497,
+     "gy": -476,
+     "note": "定点跳伞 10/25；附近：Downtown, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-9019fd2d；map=https://gta6help.com/map/?place=game%3Abase-jumps-9019fd2d"
+    },
+    {
+     "id": "stunt-383",
+     "name": "BASE Jump #11",
+     "gx": -577,
+     "gy": -550,
+     "note": "定点跳伞 11/25；附近：Downtown, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-1158daf2；map=https://gta6help.com/map/?place=game%3Abase-jumps-1158daf2"
+    },
+    {
+     "id": "stunt-384",
+     "name": "BASE Jump #12",
+     "gx": -5238,
+     "gy": 5567,
+     "note": "定点跳伞 12/25；附近：Kelly County；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-c9b4a846；map=https://gta6help.com/map/?place=game%3Abase-jumps-c9b4a846"
+    },
+    {
+     "id": "stunt-385",
+     "name": "BASE Jump #13",
+     "gx": -1112,
+     "gy": -286,
+     "note": "定点跳伞 13/25；附近：Little Cuba, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-601c2dcc；map=https://gta6help.com/map/?place=game%3Abase-jumps-601c2dcc"
+    },
+    {
+     "id": "stunt-386",
+     "name": "BASE Jump #14",
+     "gx": -3061,
+     "gy": 7143,
+     "note": "定点跳伞 14/25；附近：Lummox County；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-5742a769；map=https://gta6help.com/map/?place=game%3Abase-jumps-5742a769"
+    },
+    {
+     "id": "stunt-387",
+     "name": "BASE Jump #15",
+     "gx": -3462,
+     "gy": 6482,
+     "note": "定点跳伞 15/25；附近：Lummox County；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-b670d975；map=https://gta6help.com/map/?place=game%3Abase-jumps-b670d975"
+    },
+    {
+     "id": "stunt-388",
+     "name": "BASE Jump #16",
+     "gx": 1982,
+     "gy": -334,
+     "note": "定点跳伞 16/25；附近：Ocean Beach, Vice Beach；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-c4a77a6c；map=https://gta6help.com/map/?place=game%3Abase-jumps-c4a77a6c"
+    },
+    {
+     "id": "stunt-389",
+     "name": "BASE Jump #17",
+     "gx": -432,
+     "gy": -788,
+     "note": "定点跳伞 17/25；附近：Tequesta, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-244df787；map=https://gta6help.com/map/?place=game%3Abase-jumps-244df787"
+    },
+    {
+     "id": "stunt-390",
+     "name": "BASE Jump #18",
+     "gx": -502,
+     "gy": -804,
+     "note": "定点跳伞 18/25；附近：Tequesta, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-57e6ae92；map=https://gta6help.com/map/?place=game%3Abase-jumps-57e6ae92"
+    },
+    {
+     "id": "stunt-391",
+     "name": "BASE Jump #19",
+     "gx": -490,
+     "gy": -861,
+     "note": "定点跳伞 19/25；附近：Tequesta, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-cfc98343；map=https://gta6help.com/map/?place=game%3Abase-jumps-cfc98343"
+    },
+    {
+     "id": "stunt-392",
+     "name": "BASE Jump #20",
+     "gx": -651,
+     "gy": -934,
+     "note": "定点跳伞 20/25；附近：Tequesta, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-a4fc0e1f；map=https://gta6help.com/map/?place=game%3Abase-jumps-a4fc0e1f"
+    },
+    {
+     "id": "stunt-393",
+     "name": "BASE Jump #21",
+     "gx": -793,
+     "gy": -1115,
+     "note": "定点跳伞 21/25；附近：Tequesta, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-a64bcfef；map=https://gta6help.com/map/?place=game%3Abase-jumps-a64bcfef"
+    },
+    {
+     "id": "stunt-394",
+     "name": "BASE Jump #22",
+     "gx": -1193,
+     "gy": -1401,
+     "note": "定点跳伞 22/25；附近：Tequesta, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-34ae896e；map=https://gta6help.com/map/?place=game%3Abase-jumps-34ae896e"
+    },
+    {
+     "id": "stunt-395",
+     "name": "BASE Jump #23",
+     "gx": -841,
+     "gy": -1531,
+     "note": "定点跳伞 23/25；附近：Tequesta, Vice City；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-875980f1；map=https://gta6help.com/map/?place=game%3Abase-jumps-875980f1"
+    },
+    {
+     "id": "stunt-396",
+     "name": "BASE Jump #24",
+     "gx": 1628,
+     "gy": 2517,
+     "note": "定点跳伞 24/25；附近：Washington Beach, Vice Beach；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-e86ce690；map=https://gta6help.com/map/?place=game%3Abase-jumps-e86ce690"
+    },
+    {
+     "id": "stunt-397",
+     "name": "BASE Jump #25",
+     "gx": 1858,
+     "gy": 1953,
+     "note": "定点跳伞 25/25；附近：Washington Beach, Vice Beach；从高处跳下，穿过检查环后降落在标记区。源key=game:base-jumps-3bb7f46a；map=https://gta6help.com/map/?place=game%3Abase-jumps-3bb7f46a"
+    }
+   ]
+  },
+  {
+   "key": "races",
+   "name": "竞速",
+   "icon": "🏁",
+   "total": 40,
+   "target": 30,
+   "checklistId": "c15",
+   "spawnOnly": false,
+   "source": "GTA6Help 开放地图数据 https://gta6help.com/map/data/ （数据集 updated 2026-12-14；stunt-jumps/under-the-bridge/knife-flights/base-jumps/races/race-challenges/drone-races 各分类 JSON，均为 source=gtavimap、verification=game_files、lastChecked 2026-11-30；GTA6Help 自有字段 CC BY 4.0，gtavimap 行条款为可复用、受游戏权利方权利约束，署名 GTAVIMap by jeanropke https://jeanropke.github.io/GTAVIMap/）",
+   "points": [
+    {
+     "id": "race-1",
+     "name": "Hit 'n' Run VC: Shoreline",
+     "gx": -1500,
+     "gy": 150,
+     "note": "车聚点：Salton；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。注意：开放数据 races.json 无 Shoreline 独立触发点，此坐标为 Salton 车聚点近似位置（gta6help description_derived，约城市街区精度），非该场次精确起点。源key=car-meet:salton；map=https://gta6help.com/map/?place=car-meet%3Asalton"
+    },
+    {
+     "id": "race-2",
+     "name": "Hit 'n' Run VC: Freeway Run",
+     "gx": -2018,
+     "gy": 284,
+     "note": "车聚点：Salton；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。源key=game:races-53a9de07；map=https://gta6help.com/map/?place=game%3Araces-53a9de07"
+    },
+    {
+     "id": "race-3",
+     "name": "Hit 'n' Run VC: Airport Run",
+     "gx": -1685,
+     "gy": -609,
+     "note": "车聚点：Salton；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。源key=game:races-3c67f69b；map=https://gta6help.com/map/?place=game%3Araces-3c67f69b"
+    },
+    {
+     "id": "race-4",
+     "name": "Hit 'n' Run VC: Little Cuba Run",
+     "gx": -1246,
+     "gy": 374,
+     "note": "车聚点：La Perle；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。源key=game:races-f1e372eb；map=https://gta6help.com/map/?place=game%3Araces-f1e372eb"
+    },
+    {
+     "id": "race-5",
+     "name": "Hit 'n' Run VC: Mural Tour",
+     "gx": -563,
+     "gy": 670,
+     "note": "车聚点：La Perle；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。源key=game:races-3960770b；map=https://gta6help.com/map/?place=game%3Araces-3960770b"
+    },
+    {
+     "id": "race-6",
+     "name": "Hit 'n' Run VC: Port Cruise",
+     "gx": 640,
+     "gy": -1915,
+     "note": "车聚点：Gloriana Key；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。源key=game:races-d03322af；map=https://gta6help.com/map/?place=game%3Araces-d03322af"
+    },
+    {
+     "id": "race-7",
+     "name": "Hit 'n' Run VC: The Tunnel",
+     "gx": -443,
+     "gy": 755,
+     "note": "车聚点：Gloriana Key；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。源key=game:races-3f10e8bc；map=https://gta6help.com/map/?place=game%3Araces-3f10e8bc"
+    },
+    {
+     "id": "race-8",
+     "name": "Hit 'n' Run VC: Rialto Run",
+     "gx": 1997,
+     "gy": 1544,
+     "note": "车聚点：Ocean Beach；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。源key=game:races-987401f7；map=https://gta6help.com/map/?place=game%3Araces-987401f7"
+    },
+    {
+     "id": "race-9",
+     "name": "Hit 'n' Run VC: Beach Blast",
+     "gx": 1698,
+     "gy": 367,
+     "note": "车聚点：Ocean Beach；第3章 Dealer's Choice 后解锁（Manuel 群聊→Join a Street Race）；近100m内显示蓝色图标。源key=game:races-807f26df；map=https://gta6help.com/map/?place=game%3Araces-807f26df"
+    },
+    {
+     "id": "race-10",
+     "name": "Animal Crackers: Red Canyon Run",
+     "gx": -6049,
+     "gy": 4658,
+     "note": "车聚点：Grayson（Lummox/Mariana 县）；探索发现即开启，无剧情门槛。源key=game:races-56d52242；map=https://gta6help.com/map/?place=game%3Araces-56d52242"
+    },
+    {
+     "id": "race-11",
+     "name": "Animal Crackers: Farm Tour",
+     "gx": -3899,
+     "gy": 2832,
+     "note": "车聚点：Grayson（Lummox/Mariana 县）；探索发现即开启，无剧情门槛。源key=game:races-577fe3fb；map=https://gta6help.com/map/?place=game%3Araces-577fe3fb"
+    },
+    {
+     "id": "race-12",
+     "name": "Animal Crackers: Strip Mine",
+     "gx": -2845,
+     "gy": 7422,
+     "note": "车聚点：Redshaw's（Lummox/Mariana 县）；探索发现即开启，无剧情门槛。源key=game:races-11fc713b；map=https://gta6help.com/map/?place=game%3Araces-11fc713b"
+    },
+    {
+     "id": "race-13",
+     "name": "Animal Crackers: Mountainside",
+     "gx": -3137,
+     "gy": 6954,
+     "note": "车聚点：Redshaw's（Lummox/Mariana 县）；探索发现即开启，无剧情门槛。源key=game:races-ad7530ff；map=https://gta6help.com/map/?place=game%3Araces-ad7530ff"
+    },
+    {
+     "id": "race-14",
+     "name": "Animal Crackers: Golf Tour",
+     "gx": -6145,
+     "gy": 4509,
+     "note": "车聚点：Ranchers（Lummox/Mariana 县）；探索发现即开启，无剧情门槛。源key=game:races-689dbb7d；map=https://gta6help.com/map/?place=game%3Araces-689dbb7d"
+    },
+    {
+     "id": "race-15",
+     "name": "Animal Crackers: Log Jam",
+     "gx": -1310,
+     "gy": 7022,
+     "note": "车聚点：Ranchers（Lummox/Mariana 县）；探索发现即开启，无剧情门槛。源key=game:races-f8913dbf；map=https://gta6help.com/map/?place=game%3Araces-f8913dbf"
+    },
+    {
+     "id": "race-16",
+     "name": "Animal Crackers: Wetlands Circuit",
+     "gx": -5472,
+     "gy": -1565,
+     "note": "车聚点：Big Pine（Lummox/Mariana 县）；探索发现即开启，无剧情门槛。源key=game:races-3bc8a979；map=https://gta6help.com/map/?place=game%3Araces-3bc8a979"
+    },
+    {
+     "id": "race-17",
+     "name": "Animal Crackers: Landfill",
+     "gx": -2427,
+     "gy": 1794,
+     "note": "车聚点：Big Pine（Lummox/Mariana 县）；探索发现即开启，无剧情门槛。源key=game:races-de445960；map=https://gta6help.com/map/?place=game%3Araces-de445960"
+    },
+    {
+     "id": "race-18",
+     "name": "Gellhorn Raceway: Basic Loop",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Keep It PG；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-19",
+     "name": "Gellhorn Raceway: Short Loop",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Keep It PG；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-20",
+     "name": "Gellhorn Raceway: Intermediate Loop CCW",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Keep It PG；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-21",
+     "name": "Gellhorn Raceway: Long Loop",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Keep It PG；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-22",
+     "name": "Gellhorn Raceway: Short Loop CCW",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Superbikes；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-23",
+     "name": "Gellhorn Raceway: Long Loop CCW",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Superbikes；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-24",
+     "name": "Gellhorn Raceway: Full Loop CCW",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Superbikes；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-25",
+     "name": "Gellhorn Raceway: Basic Loop CCW",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Supercars；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-26",
+     "name": "Gellhorn Raceway: Intermediate Loop",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Supercars；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-27",
+     "name": "Gellhorn Raceway: Full Loop",
+     "gx": -6746,
+     "gy": 2183,
+     "note": "系列：Supercars；先跑 Gellhorn Raceway Introduction，再逐场解锁。注意：开放数据无各环道场次的独立触发点（仅2个通用 Gellhorn Raceway 点 + Rallycross + Introduction 点），此坐标为赛道通用触发点（场馆级共用），10场环道赛共用同一坐标。源key=game:races-8d555691；map=https://gta6help.com/map/?place=game%3Araces-8d555691；场次名单来源见 meta.sources"
+    },
+    {
+     "id": "race-28",
+     "name": "Gellhorn Raceway: Rallycross Loop",
+     "gx": -6952,
+     "gy": 2090,
+     "note": "第11场（口径有分歧：PowerPyx 计11场、IGN 只列10场，此名仅少数攻略提及，但游戏文件数据确有此触发点）。源key=game:races-b449a9a2；map=https://gta6help.com/map/?place=game%3Araces-b449a9a2"
+    },
+    {
+     "id": "race-29",
+     "name": "Boone Speedway: Oval",
+     "gx": -3118,
+     "gy": -3378,
+     "note": "Hamlet 西南角；探索发现即开启；末位逐圈淘汰。注意：开放数据只有1个 Boone Speedway 触发点，2场共用此坐标。源key=game:races-00a57a5d；map=https://gta6help.com/map/?place=game%3Araces-00a57a5d"
+    },
+    {
+     "id": "race-30",
+     "name": "Boone Speedway: Figure 8",
+     "gx": -3118,
+     "gy": -3378,
+     "note": "Hamlet 西南角；探索发现即开启；末位逐圈淘汰。注意：开放数据只有1个 Boone Speedway 触发点，2场共用此坐标。源key=game:races-00a57a5d；map=https://gta6help.com/map/?place=game%3Araces-00a57a5d"
+    },
+    {
+     "id": "race-31",
+     "name": "Ambrosia Raceway Park: Oval",
+     "gx": -3014,
+     "gy": 4681,
+     "note": "Ambrosia 以北；探索发现即开启；仅限租车。源key=game:races-ef4d5360；map=https://gta6help.com/map/?place=game%3Araces-ef4d5360"
+    },
+    {
+     "id": "race-32",
+     "name": "Ambrosia Raceway Park: Figure 8",
+     "gx": -2921,
+     "gy": 4690,
+     "note": "Ambrosia 以北；探索发现即开启；仅限租车。源key=game:races-858cee9c；map=https://gta6help.com/map/?place=game%3Araces-858cee9c"
+    },
+    {
+     "id": "race-33",
+     "name": "Thrillbilly Mud Club: Trash Dash",
+     "gx": -4100,
+     "gy": 4362,
+     "note": "Dirt Track；第2章 Billy 的 Thrillbillies 任务引入。源key=game:races-18677387；map=https://gta6help.com/map/?place=game%3Araces-18677387"
+    },
+    {
+     "id": "race-34",
+     "name": "Thrillbilly Mud Club: Sludge Rush",
+     "gx": -3951,
+     "gy": 4628,
+     "note": "Dirt Track；第2章 Billy 的 Thrillbillies 任务引入。注意：开放数据有2个未标注场次名的 Thrillbilly Mud Club 通用触发点，应对应 Sludge Rush 与 Dirt Slam 两场，但源数据未标明哪个是哪个，此处各配一个、对应关系未核实。源key=game:races-fc2ed017；map=https://gta6help.com/map/?place=game%3Araces-fc2ed017"
+    },
+    {
+     "id": "race-35",
+     "name": "Thrillbilly Mud Club: Dirt Slam",
+     "gx": -4121,
+     "gy": 4474,
+     "note": "Dirt Track；第2章 Billy 的 Thrillbillies 任务引入。注意：开放数据有2个未标注场次名的 Thrillbilly Mud Club 通用触发点，应对应 Sludge Rush 与 Dirt Slam 两场，但源数据未标明哪个是哪个，此处各配一个、对应关系未核实。源key=game:races-93bf4ab8；map=https://gta6help.com/map/?place=game%3Araces-93bf4ab8"
+    },
+    {
+     "id": "race-36",
+     "name": "Thrillbilly Mud Club: Muck Scramble",
+     "gx": -4115,
+     "gy": 4358,
+     "note": "Dirt Track；第2章 Billy 的 Thrillbillies 任务引入。源key=game:races-8927534c；map=https://gta6help.com/map/?place=game%3Araces-8927534c"
+    },
+    {
+     "id": "race-37",
+     "name": "Thrillbilly Mud Club: Hog Hustle",
+     "gx": -4106,
+     "gy": 4483,
+     "note": "Dirt Track；第2章 Billy 的 Thrillbillies 任务引入。源key=game:races-67caa523；map=https://gta6help.com/map/?place=game%3Araces-67caa523"
+    },
+    {
+     "id": "race-38",
+     "name": "Thrillbilly Mud Club: Big Mud",
+     "gx": -4240,
+     "gy": 4356,
+     "note": "Dirt Track；第2章 Billy 的 Thrillbillies 任务引入。源key=game:races-8e0361e7；map=https://gta6help.com/map/?place=game%3Araces-8e0361e7"
+    },
+    {
+     "id": "race-39",
+     "name": "Thrillbilly Mud Club: Skid Loop",
+     "gx": -3932,
+     "gy": 5036,
+     "note": "Oval；第2章 Billy 的 Thrillbillies 任务引入。源key=game:races-c5615cab；map=https://gta6help.com/map/?place=game%3Araces-c5615cab"
+    },
+    {
+     "id": "race-40",
+     "name": "Thrillbilly Mud Club: Figure 8 Blitz",
+     "gx": -3825,
+     "gy": 4992,
+     "note": "Oval；第2章 Billy 的 Thrillbillies 任务引入。源key=game:races-ec2cca37；map=https://gta6help.com/map/?place=game%3Araces-ec2cca37"
+    }
+   ]
+  },
+  {
+   "key": "vehicles",
+   "name": "车辆刷出点",
+   "icon": "🚗",
+   "total": 65,
+   "target": 65,
+   "checklistId": "",
+   "spawnOnly": true,
+   "source": "图鉴条目坐标（见图鉴页来源）",
+   "points": [
+    {
+     "id": "vehicles-102",
+     "name": "Maibatsu '97 Penumbra FF",
+     "gx": 534,
+     "gy": 1302,
+     "note": "固定刷出：Vespucci Island中部现代别墅车库内绿色全改装车（速度与激情彩蛋）"
+    },
+    {
+     "id": "vehicles-185",
+     "name": "Albany Teniente Manana",
+     "gx": -2487,
+     "gy": -3411,
+     "note": "Hamlet的M7 Nova Auto Junkyard仓库内，M7帮众守卫"
+    },
+    {
+     "id": "vehicles-207",
+     "name": "Canis Black Moth Kamacho",
+     "gx": -4586,
+     "gy": -2934,
+     "note": "Watson Bay北部La Polilla Negra安全屋豪宅西侧，集团佣兵守卫"
+    },
+    {
+     "id": "vehicles-212",
+     "name": "Declasse Ghosts Exposed Parkland",
+     "gx": -6656,
+     "gy": 41,
+     "note": "停Capri东南万圣节装饰住宅前"
+    },
+    {
+     "id": "vehicles-222",
+     "name": "Progen Royal Ruby Emerus",
+     "gx": 502,
+     "gy": 1212,
+     "note": "固定刷出：Vespucci Island的Vespucci Mansion非法据点南侧开放车库下"
+    },
+    {
+     "id": "vehicles-223",
+     "name": "Progen Purple Drank Emerus",
+     "gx": 97,
+     "gy": 368,
+     "note": "固定刷出：Waxman Island西侧Chatfield Storage非法据点集装箱内"
+    },
+    {
+     "id": "vehicles-224",
+     "name": "Piccia Dragon Gate Furia",
+     "gx": 2022,
+     "gy": 1577,
+     "note": "第4章离开Y Hotel时代客泊车处出现"
+    },
+    {
+     "id": "vehicles-228",
+     "name": "Vapid Firebug Dominator",
+     "gx": -6841,
+     "gy": 3970,
+     "note": "Port Gellhorn西La Cascara Motel非法据点（Kolt & Associates占据的废弃酒店）内"
+    },
+    {
+     "id": "vehicles-229",
+     "name": "Imponte Bloodbath Phoenix",
+     "gx": -1423,
+     "gy": -1341,
+     "note": "Salton东南近Peacock Bay的Slator Towing拆车场非法据点内"
+    },
+    {
+     "id": "vehicles-230",
+     "name": "Dundreary Cherry Bomb Chino",
+     "gx": -1394,
+     "gy": 165,
+     "note": "Little Cuba西Saber Shipping Yard非法据点（Guardia兄弟船厂）内"
+    },
+    {
+     "id": "vehicles-232",
+     "name": "Benefactor Nightlight Schafter",
+     "gx": -1122,
+     "gy": 416,
+     "note": "Little Cuba的Casa Guardia非法据点内（Guardia兄弟旧楼）"
+    },
+    {
+     "id": "vehicles-234",
+     "name": "Brute Cherry Popper Boxville",
+     "gx": -431,
+     "gy": 835,
+     "note": "Grassrivers中部Sweetbay Rd冰淇淋店旁"
+    },
+    {
+     "id": "vehicles-235",
+     "name": "Declasse Fruit Outlet Walton",
+     "gx": -6564,
+     "gy": 3615,
+     "note": "Port Gellhorn中部水果摊旁路边"
+    },
+    {
+     "id": "vehicles-236",
+     "name": "Vapid Cultivator Sandking",
+     "gx": -5360,
+     "gy": -1142,
+     "note": "Grassrivers的Industrial Weed Grow非法据点大楼西北侧一层"
+    },
+    {
+     "id": "vehicles-237",
+     "name": "Vapid Smuggler Caracara",
+     "gx": -6554,
+     "gy": 4288,
+     "note": "Port Gellhorn北侧码头Brooks Boatworks非法据点内橙色卡车"
+    },
+    {
+     "id": "vehicles-238",
+     "name": "Vapid Truth & Justice Caracara",
+     "gx": -6475,
+     "gy": 3558,
+     "note": "Port Gellhorn中部June Warehouse非法据点后院（Kolt & Associates车库）"
+    },
+    {
+     "id": "vehicles-242",
+     "name": "Piccia Big Cat Furia",
+     "gx": 903,
+     "gy": 645,
+     "note": "Starfish Island东北端临水豪宅前台阶旁"
+    },
+    {
+     "id": "vehicles-243",
+     "name": "Buckingham Bourbon Windsor",
+     "gx": -409,
+     "gy": 1929,
+     "note": "Stockyard西北Sound4Sound Studio非法据点内（拍摄现场）"
+    },
+    {
+     "id": "vehicles-244",
+     "name": "Pegassi Charred Toros",
+     "gx": -771,
+     "gy": 1710,
+     "note": "La Perle中部帮派郊区住宅前，帮众守卫"
+    },
+    {
+     "id": "vehicles-245",
+     "name": "Declasse Pink Gin Tulip",
+     "gx": -1270,
+     "gy": 1205,
+     "note": "La Perle西南角Janjak's Garage（San4San非法据点）内"
+    },
+    {
+     "id": "vehicles-247",
+     "name": "Canis Gunrunner Kamacho",
+     "gx": -2318,
+     "gy": 680,
+     "note": "Balsero中部Leonida Carrier Warehouse非法据点内，军火商看守"
+    },
+    {
+     "id": "vehicles-346",
+     "name": "Raul's Tempesta",
+     "gx": -1825,
+     "gy": 442,
+     "note": "固定刷出点：Balsero, Vice City（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-347",
+     "name": "Pop Art Cypher",
+     "gx": -303,
+     "gy": 718,
+     "note": "固定刷出点：Bayside, Vice City（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-348",
+     "name": "DIY Chavos",
+     "gx": -830,
+     "gy": 1459,
+     "note": "固定刷出点：La Perle, Vice City（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-349",
+     "name": "Kinetic Dominator",
+     "gx": -1187,
+     "gy": 990,
+     "note": "固定刷出点：Rockridge, Vice City（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-350",
+     "name": "Gentrifier Comet",
+     "gx": -1460,
+     "gy": -1295,
+     "note": "固定刷出点：Salton, Vice City（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-351",
+     "name": "Sunrise Emperor",
+     "gx": -285,
+     "gy": 1773,
+     "note": "固定刷出点：Stockyard, Vice City（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-352",
+     "name": "DWNPLY's Schutzen",
+     "gx": -464,
+     "gy": 1741,
+     "note": "固定刷出点：Stockyard, Vice City（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-353",
+     "name": "Mojito Tempesta",
+     "gx": -361,
+     "gy": -1212,
+     "note": "固定刷出点：Tequesta Retreat, Vice City（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-354",
+     "name": "Beer Nuts Yosemite",
+     "gx": -6288,
+     "gy": 4504,
+     "note": "固定刷出点：Port Gellhorn（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-355",
+     "name": "Shining Sea Squalo",
+     "gx": -6564,
+     "gy": 4370,
+     "note": "固定刷出点：Port Gellhorn（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-356",
+     "name": "Yesteryear Boomazoom",
+     "gx": -6386,
+     "gy": 2763,
+     "note": "固定刷出点：Port Gellhorn（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-357",
+     "name": "Diamond Jubilee",
+     "gx": 583,
+     "gy": 2850,
+     "note": "固定刷出点：Leaf Links, Vice Beach（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-358",
+     "name": "Citrus Ganado",
+     "gx": 1368,
+     "gy": 1495,
+     "note": "固定刷出点：Ocean Beach, Vice Beach（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-359",
+     "name": "Seafoam Picador",
+     "gx": 1784,
+     "gy": 1223,
+     "note": "固定刷出点：Ocean Beach, Vice Beach（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-360",
+     "name": "Chameleon Elegy",
+     "gx": 1488,
+     "gy": 1147,
+     "note": "固定刷出点：Ocean Beach, Vice Beach（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-361",
+     "name": "Ocelot Jugular（特别版刷出点）",
+     "gx": 1851,
+     "gy": 1131,
+     "note": "固定刷出点：Ocean Beach, Vice Beach；另一刷出点Waning Sands (-242,3739)（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-362",
+     "name": "Hornet Growler",
+     "gx": 1639,
+     "gy": -235,
+     "note": "固定刷出点：Ocean Beach, Vice Beach（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-363",
+     "name": "Malibu Zombie Bobber",
+     "gx": 1835,
+     "gy": 1569,
+     "note": "固定刷出点：Vice Beach（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-364",
+     "name": "Old Glory Caracara",
+     "gx": -2765,
+     "gy": 4003,
+     "note": "固定刷出点：Allied Crystal, Ambrosia（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-365",
+     "name": "Independence Boomazoom",
+     "gx": -2431,
+     "gy": 4174,
+     "note": "固定刷出点：Ambrosia（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-366",
+     "name": "Devil's Rope Gauntlet",
+     "gx": -2777,
+     "gy": 4062,
+     "note": "固定刷出点：Ambrosia；上牌$8,500（PC Gamer）（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-367",
+     "name": "Emancipator Stallion",
+     "gx": -3591,
+     "gy": 3992,
+     "note": "固定刷出点：Ambrosia（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-368",
+     "name": "Monarch Avarus",
+     "gx": -2029,
+     "gy": 3930,
+     "note": "固定刷出点：Ambrosia（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-369",
+     "name": "Spec Ops Boomazoom",
+     "gx": -4739,
+     "gy": 5466,
+     "note": "固定刷出点：Kelly County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-370",
+     "name": "Freddie's Dubsta",
+     "gx": -2534,
+     "gy": 5453,
+     "note": "固定刷出点：Kelly County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-371",
+     "name": "Revenant Gauntlet",
+     "gx": -3784,
+     "gy": 4263,
+     "note": "固定刷出点：Kelly County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-372",
+     "name": "Trippin' Picador",
+     "gx": -5160,
+     "gy": 4094,
+     "note": "固定刷出点：Kelly County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-373",
+     "name": "Buttermilk Comet Retro",
+     "gx": -7439,
+     "gy": 366,
+     "note": "固定刷出点：Capri（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-374",
+     "name": "Springtime Sungrazer",
+     "gx": -6857,
+     "gy": 196,
+     "note": "固定刷出点：Capri（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-375",
+     "name": "Verdant Buccaneer",
+     "gx": -1383,
+     "gy": 7119,
+     "note": "固定刷出点：Lummox County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-376",
+     "name": "DriveShaft Gauntlet",
+     "gx": -5388,
+     "gy": 6977,
+     "note": "固定刷出点：Lummox County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-377",
+     "name": "Interdimensional Youga",
+     "gx": -4704,
+     "gy": 5895,
+     "note": "固定刷出点：Lummox County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-378",
+     "name": "Andrew Node's Thrax",
+     "gx": 814,
+     "gy": 428,
+     "note": "固定刷出点：Starfish Island；扫10处No Flusher涂鸦收集线奖励（中文站）（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-379",
+     "name": "Fatstaks Dubsta",
+     "gx": 705,
+     "gy": 337,
+     "note": "固定刷出点：Starfish Island（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-380",
+     "name": "Lowrider Boomazoom",
+     "gx": 550,
+     "gy": 3945,
+     "note": "固定刷出点：Waning Sands（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-381",
+     "name": "Memorial Sanchez",
+     "gx": -76,
+     "gy": 3599,
+     "note": "固定刷出点：Waning Sands（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-382",
+     "name": "Bloodless Jugular",
+     "gx": -1399,
+     "gy": 3046,
+     "note": "固定刷出点：Belville（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-383",
+     "name": "Glitterbomb APOC",
+     "gx": -1467,
+     "gy": 2744,
+     "note": "固定刷出点：Belville（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-384",
+     "name": "Gator Shack Bison",
+     "gx": -5584,
+     "gy": -1411,
+     "note": "固定刷出点：Mariana County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-385",
+     "name": "Queen Bee Paragon",
+     "gx": 775,
+     "gy": 3553,
+     "note": "固定刷出点：Vinewood Beach（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-386",
+     "name": "Cotton Candy Devanity",
+     "gx": 813,
+     "gy": 3506,
+     "note": "固定刷出点：Vinewood Beach（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-387",
+     "name": "Flamingo Bobcat",
+     "gx": -7946,
+     "gy": -554,
+     "note": "固定刷出点：Belpoint（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-388",
+     "name": "Searing Zombie Bobber",
+     "gx": -1179,
+     "gy": 3741,
+     "note": "固定刷出点：Leonard County（GTA6Help/GTAVIMap坐标）"
+    },
+    {
+     "id": "vehicles-389",
+     "name": "DriveShaft Youga",
+     "gx": -1028,
+     "gy": 6382,
+     "note": "固定刷出点：Millport（GTA6Help/GTAVIMap坐标）"
+    }
+   ]
+  },
+  {
+   "key": "properties",
+   "name": "房产 · 生意",
+   "icon": "🏠",
+   "total": 21,
+   "target": 21,
+   "checklistId": "",
+   "spawnOnly": true,
+   "source": "图鉴条目坐标（见图鉴页来源）",
+   "points": [
+    {
+     "id": "properties-1",
+     "name": "Mitchell Auto Center",
+     "gx": -5449,
+     "gy": 3594,
+     "note": "Kelly County，Port Gellhorn以东；第2章Daily Driver后Vice City Real Estate app购买，1车位"
+    },
+    {
+     "id": "properties-2",
+     "name": "Persistence Road Garage",
+     "gx": -1709,
+     "gy": 2634,
+     "note": "Leonard County，Belville以西；1车位"
+    },
+    {
+     "id": "properties-3",
+     "name": "7th Avenue Garage",
+     "gx": -1407,
+     "gy": -698,
+     "note": "Salton，Vice City机场以东（Vice-Dale County）；1车位"
+    },
+    {
+     "id": "properties-4",
+     "name": "Store n' Bolt",
+     "gx": -2920,
+     "gy": 4216,
+     "note": "Ambrosia北部，大纪念碑附近；1车位"
+    },
+    {
+     "id": "properties-5",
+     "name": "Wyatt Motors",
+     "gx": -2681,
+     "gy": 4033,
+     "note": "Ambrosia中部，Pay 'n' Spray旁；1车位"
+    },
+    {
+     "id": "properties-6",
+     "name": "Vela Rota Drive Garage",
+     "gx": -6836,
+     "gy": 17,
+     "note": "Capri（Mariana County）；1车位"
+    },
+    {
+     "id": "properties-7",
+     "name": "Bonita Court Garage",
+     "gx": 1511,
+     "gy": 2053,
+     "note": "Vice Beach的Washington Island；1车位"
+    },
+    {
+     "id": "properties-8",
+     "name": "Atlantic Court Garage",
+     "gx": 1825,
+     "gy": 1021,
+     "note": "Ocean Beach，Y Hotel以南；1车位；8座全购解锁Little Boxes奖杯，合计$200,000/折后$160,000"
+    },
+    {
+     "id": "properties-9",
+     "name": "Port Gellhorn Station Garage",
+     "gx": -6626,
+     "gy": 3655,
+     "note": "Port Gellhorn，Kelly County；第2章Daily Driver赠予，1车位"
+    },
+    {
+     "id": "properties-10",
+     "name": "Thompson Court Garage",
+     "gx": 1655,
+     "gy": 443,
+     "note": "Ocean Beach，Vice Beach；第4章Company Cars赠予，2车位"
+    },
+    {
+     "id": "properties-11",
+     "name": "NE 15th Street Garage",
+     "gx": -343,
+     "gy": 1709,
+     "note": "Stockyard，Vice City；第5章Operation Savage Glory赠予，2车位"
+    },
+    {
+     "id": "properties-12",
+     "name": "Pegassi Residences Garage",
+     "gx": -3,
+     "gy": -1002,
+     "note": "Tequesta Retreat，Vice City；第5章Operation Savage Glory赠予，3车位"
+    },
+    {
+     "id": "properties-13",
+     "name": "Paradise Garage",
+     "gx": -3989,
+     "gy": -3006,
+     "note": "Watson Bay；含武器柜与赃物投放点"
+    },
+    {
+     "id": "properties-14",
+     "name": "Shore Court Garage",
+     "gx": 1951,
+     "gy": 862,
+     "note": "Vice Beach；含武器柜与赃物投放点"
+    },
+    {
+     "id": "properties-15",
+     "name": "Southside Storage",
+     "gx": -1411,
+     "gy": -1281,
+     "note": "Southside，Vice City；集齐5幅1010壁画奖励（PowerPyx）"
+    },
+    {
+     "id": "properties-16",
+     "name": "Domestic Timbers",
+     "gx": -1820,
+     "gy": 442,
+     "note": "Vice City；GTA6Help地图21座车库之一，来源未注明可购/剧情归属"
+    },
+    {
+     "id": "properties-17",
+     "name": "Caledonia Boulevard Garage",
+     "gx": -671,
+     "gy": 1386,
+     "note": "Vice City；来源未注明可购/剧情归属"
+    },
+    {
+     "id": "properties-18",
+     "name": "Diablo Roofing",
+     "gx": -1365,
+     "gy": -378,
+     "note": "Vice City；来源未注明可购/剧情归属"
+    },
+    {
+     "id": "properties-19",
+     "name": "Del Rio Boulevard Garage",
+     "gx": -978,
+     "gy": 1382,
+     "note": "Vice City；来源未注明可购/剧情归属"
+    },
+    {
+     "id": "properties-20",
+     "name": "McClane Garage",
+     "gx": -2349,
+     "gy": -3426,
+     "note": "Hamlet一带；来源未注明可购/剧情归属"
+    },
+    {
+     "id": "properties-21",
+     "name": "Scuttlebutt Drive Garage",
+     "gx": -2327,
+     "gy": -5702,
+     "note": "Key Lento一带；来源未注明可购/剧情归属"
+    }
+   ]
   }
- ]
+ ],
+ "vehicles": [
+  {
+   "nameEn": "Vapid '70 Ganado",
+   "nameZh": "Vapid '70 Ganado（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "Jason默认车：第1章主线Gone Fishing后在Brian码头领取",
+   "price": "上牌$6,500；卖价$1,980",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid '67 Dominator Buggy",
+   "nameZh": "Vapid '67 Dominator Buggy（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "终极版：第2章与Wyman去Mud Club后解锁（有来源称Thrillbillies后），停自有车库",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid '55 Stanier",
+   "nameZh": "Vapid '55 Stanier（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "停在Vice City Ocean Beach路边；第3章Welcome to Vice City后不久地图标记（Vintage Vice City Pack）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Grotti '95 Cheetah",
+   "nameZh": "Grotti '95 Cheetah（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "终极版：Tequesta Retreat的Pegassi Residences地下停车场，第5章Honest Abe后解锁",
+   "price": "上牌$32,750；卖价$16,775",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Sirius '67 Transgressor",
+   "nameZh": "Sirius '67 Transgressor（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "终极版Wyman的车：用WAiNK在Port Gellhorn扫描3处残骸后修复",
+   "price": "上牌$21,500；卖价$6,060",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid '70 Riata（厂商有争议）",
+   "nameZh": "Vapid '70 Riata（厂商有争议）（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "终极版Wyman的车：在南部扫描3处残骸后修复",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '64 Mamba GT",
+   "nameZh": "Declasse '64 Mamba GT（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "Randy愿望清单后期（第3章）标记于Leaf Links南部高档住宅；交付后可在Pay 'n' Spray上牌同款",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Reynolds Kit Car",
+   "nameZh": "Reynolds Kit Car（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "终极版Wyman的车：全Leonida扫描5处残骸后修复",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Schyster '72 Deviant",
+   "nameZh": "Schyster '72 Deviant（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "终极版Wyman的车：修好前4辆后Wyman来电赠送，付其$1,500 BuckMe请求",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Sirius（型号名有争议）",
+   "nameZh": "Sirius（型号名有争议）（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Canis '82 Crawler",
+   "nameZh": "Canis '82 Crawler（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "第2章主线Daily Driver：停在Port Gellhorn旧Trader's Union楼旁",
+   "price": "上牌$7,900；卖价$2,365",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Montagne XL",
+   "nameZh": "Vapid Montagne XL（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "第2章任务Moses期间停在Port Gellhorn的Moses车库后",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Police Impaler",
+   "nameZh": "Police Impaler（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "第3章陌生人任务The Impaler：停在Ambrosia警局扣押场后部",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Granforma Zorrusso（有争议）",
+   "nameZh": "Granforma Zorrusso（有争议）（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "第3章主线Clonin' Keys, Makin' Gs：Ocean Beach的Hathaway Apartments围墙停车楼一层东侧",
+   "price": "上牌约$87,400（来源分歧，见meta）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Benefactor Schafter V12",
+   "nameZh": "Benefactor Schafter V12（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "第3章主线Car Service：Salton有顶拆车场中央，交付Leonida Auto World",
+   "price": "上牌$10,650（spoe.ai）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pegassi Vitello",
+   "nameZh": "Pegassi Vitello（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "Waning Sands的Flamingo Parkway别墅车库：翻栅栏开车库，用克隆钥匙启动",
+   "price": "上牌约$43,750（报价可变）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pegassi Infernus",
+   "nameZh": "Pegassi Infernus（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "Crosstown的NE 9th St警局停车楼7层",
+   "price": "上牌$34,750；卖价$17,160",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Buckingham Windsor Drop",
+   "nameZh": "Buckingham Windsor Drop（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "Randy愿望清单16辆高档车之一（第3章Zorrusso任务后开启）；亦见Bayside的Status Auto Imports",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pegassi Toros",
+   "nameZh": "Pegassi Toros（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "Randy愿望清单车；Capri住宅区一带",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pegassi Tempesta",
+   "nameZh": "Pegassi Tempesta（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "无固定刷出，Downtown NE 3rd Street一带偶见；需克隆钥匙；Randy清单车（Tallaloko Resort）",
+   "price": "上牌$38,750（IGN口径）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Ascot Paragon（有争议）",
+   "nameZh": "Ascot Paragon（有争议）（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "Randy愿望清单车；Capri北部半岛豪宅车道/Bayside的Status Auto Imports展示",
+   "price": "上牌$31,400",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Ocelot Jagular/Jugular（拼写有争议）",
+   "nameZh": "Ocelot Jagular/Jugular（拼写有争议）（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "Randy愿望清单车；Belville车库一带",
+   "price": "上牌$28,550（Jugular口径）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Buckingham Jubilee（有争议）",
+   "nameZh": "Buckingham Jubilee（有争议）（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "Randy愿望清单车",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Grotti Itali RSX",
+   "nameZh": "Grotti Itali RSX（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "Randy愿望清单车；Bayside的Status Auto Imports",
+   "price": "上牌约$40,650（报价可变）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pfister Growler",
+   "nameZh": "Pfister Growler（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "Randy愿望清单车；Southside的Marlin Motors",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Gauntlet Hellfire",
+   "nameZh": "Bravado Gauntlet Hellfire（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "Hamlet的Boone Speedway附近M7废车场后部；需克隆钥匙；亦为Randy清单车",
+   "price": "上牌$28,400",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Piccia Furia（有争议）",
+   "nameZh": "Piccia Furia（有争议）（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "Randy愿望清单车；Peacock Estates豪宅",
+   "price": "上牌$66,250（IGN口径）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Benefactor Dubsta",
+   "nameZh": "Benefactor Dubsta（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "Randy愿望清单车；Bayside的Status Auto Imports外/Tequesta Retreat的Pegassi Residences停车楼上层",
+   "price": "上牌约$20,750（报价可变）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Banshee",
+   "nameZh": "Bravado Banshee（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "Randy愿望清单车（收到短信后）；Southside的Sunrise Premium Autos",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Gallivanter Baller ST-D",
+   "nameZh": "Gallivanter Baller ST-D（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "Randy愿望清单车；Southside的Gallivanter门店",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Interstate Ambulance",
+   "nameZh": "Interstate Ambulance（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "交通与主线中出现（第2章Ambulance Chaser）；通关后可用作弊码刷出",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid '65 Dominator",
+   "nameZh": "Vapid '65 Dominator（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$6,900；卖价$2,035",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Progen Emerus",
+   "nameZh": "Progen Emerus（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "交通中刷出（PowerPyx称超跑随机出现）；高级追踪器",
+   "price": "上牌$59,900（IGN口径）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Truffade Thrax",
+   "nameZh": "Truffade Thrax（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "交通中刷出；Starfish Island/Tequesta Retreat一带；高级追踪器",
+   "price": "上牌$70,000–$100,000（来源分歧：PC Gamer$70,000/IGN$100,000）；卖价$20,000–$23,375",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "MTL Pumper（消防车）",
+   "nameZh": "MTL Pumper（消防车）（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "全Leonida消防站（门前/停车场/开放车库）及随机火灾事件",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Stanier G2 Taxi（有争议）",
+   "nameZh": "Vapid Stanier G2 Taxi（有争议）（车型名保留英文）",
+   "type": "服务车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "HVY Bulldozer（推土机）",
+   "nameZh": "HVY Bulldozer（推土机）（车型名保留英文）",
+   "type": "工业车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Brimstone Golfer（有争议）",
+   "nameZh": "Brimstone Golfer（有争议）（车型名保留英文）",
+   "type": "多功能车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Hauners APC",
+   "nameZh": "Hauners APC（车型名保留英文）",
+   "type": "军用车辆",
+   "obtain": "Mariana County的Mile Zero Air Station（坦克/APC区）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Mammoth '92 Patriot",
+   "nameZh": "Mammoth '92 Patriot（车型名保留英文）",
+   "type": "军用车辆",
+   "obtain": "Mile Zero Air Station",
+   "price": "卖价$10,835",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Annis '90 Elegy（有争议）",
+   "nameZh": "Annis '90 Elegy（有争议）（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "GTA+会员权益：第3章起可领取宽体Elegy与Crosstown车库；亦停Key Lento Jason家西侧海滩",
+   "price": "上牌$14,250；卖价$4,235",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '72 Picador（有争议）",
+   "nameZh": "Declasse '72 Picador（有争议）（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$9,900；卖价$2,970",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Tulip",
+   "nameZh": "Declasse Tulip（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$9,400；卖价$2,805",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Tulip M-100",
+   "nameZh": "Declasse Tulip M-100（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$8,200；卖价$2,420",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Vamos",
+   "nameZh": "Declasse Vamos（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "Moses偷车活（第2章）：Grayson武装院落亮灯车库内红车，侧门密码2727",
+   "price": "上牌$6,000；卖价$1,760",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Ubermacht Sentinel Classic",
+   "nameZh": "Ubermacht Sentinel Classic（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "Capri市中心有顶停车楼一层；热力图Southside/Hamlet最多",
+   "price": "上牌$6,000；卖价$1,760",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Burrito",
+   "nameZh": "Declasse Burrito（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$8,000；卖价$2,365",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Interstate '99 Stockade",
+   "nameZh": "Interstate '99 Stockade（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Police Buffalo",
+   "nameZh": "Bravado Police Buffalo（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Tow Truck（拖车）",
+   "nameZh": "Vapid Tow Truck（拖车）（车型名保留英文）",
+   "type": "未确认",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Caracara 4x4",
+   "nameZh": "Vapid Caracara 4x4（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu Penumbra",
+   "nameZh": "Maibatsu Penumbra（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "Shirley的车，停Key Lento Jason家隔两户的她家；陌生人任务后可借",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Bison",
+   "nameZh": "Bravado Bison（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "常停Key Lento北部Sunbelt Highway沿线商家停车场",
+   "price": "上牌约$9,000",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Granger 3600LX",
+   "nameZh": "Declasse Granger 3600LX（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Rancher",
+   "nameZh": "Declasse Rancher（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$4,750；卖价$1,180",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Stanier LE Police Cruiser",
+   "nameZh": "Vapid Stanier LE Police Cruiser（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany Emperor",
+   "nameZh": "Albany Emperor（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "'85款停Southwind的Mile Zero Air Station旁加油站后（spoe.ai）",
+   "price": "上牌$5,650；卖价$1,705",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Brute Police Riot",
+   "nameZh": "Brute Police Riot（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Buffalo STX",
+   "nameZh": "Bravado Buffalo STX（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Imponte Phoenix",
+   "nameZh": "Imponte Phoenix（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "主线Unwanted Attention期间红色'77 Phoenix挂在扣押场后部拖车上",
+   "price": "上牌$11,900；卖价$3,575",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Benefactor Schafter",
+   "nameZh": "Benefactor Schafter（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Brute Shuttle Bus",
+   "nameZh": "Brute Shuttle Bus（车型名保留英文）",
+   "type": "未确认",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Speedo",
+   "nameZh": "Vapid Speedo（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Whiffler Dashound",
+   "nameZh": "Whiffler Dashound（车型名保留英文）",
+   "type": "运输车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Jobuilt Phantom",
+   "nameZh": "Jobuilt Phantom（车型名保留英文）",
+   "type": "未确认",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany Primo",
+   "nameZh": "Albany Primo（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "Ambrosia星条旗水塔旁员工停车场（spoe.ai）",
+   "price": "上牌$2,250（spoe.ai）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dundreary '65 Chino（有争议）",
+   "nameZh": "Dundreary '65 Chino（有争议）（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$17,750；卖价$5,335",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany Buccaneer Custom",
+   "nameZh": "Albany Buccaneer Custom（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Schyster PMP 700",
+   "nameZh": "Schyster PMP 700（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "停Ocean Beach南端Fin and Farm Bar前停车场",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pfister Comet S2 Cabrio",
+   "nameZh": "Pfister Comet S2 Cabrio（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "剧情奖励：第4章Company Cars在Status Auto Imports可选车之一",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pfister Comet Retro Custom",
+   "nameZh": "Pfister Comet Retro Custom（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "以'88 Comet形态多见于Balsero/Capri/Ocean Beach；高级安防+高级追踪器",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Grotti Cheetah Classic",
+   "nameZh": "Grotti Cheetah Classic（车型名保留英文）",
+   "type": "未确认",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Grotti Carbonizzare",
+   "nameZh": "Grotti Carbonizzare（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "常停Capri公共停车场",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Obey Tailgater",
+   "nameZh": "Obey Tailgater（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Invetero Coquette D10",
+   "nameZh": "Invetero Coquette D10（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "Sunbelt Highway（Key Lento）交通中；Randy单独活：Waxman Island",
+   "price": "上牌$28,150",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Invetero Coquette",
+   "nameZh": "Invetero Coquette（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "偶停加油站外",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dundreary Landstalker XL",
+   "nameZh": "Dundreary Landstalker XL（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Stanier",
+   "nameZh": "Vapid Stanier（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Sandking XL",
+   "nameZh": "Vapid Sandking XL（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Imponte Ruiner",
+   "nameZh": "Imponte Ruiner（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Liberator",
+   "nameZh": "Vapid Liberator（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Annis Hellion",
+   "nameZh": "Annis Hellion（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "Moses偷车活（第2章）：Port Gellhorn南端Orchard Avenue车道；'95款亦停Key Lento的Peach Palm Dr车棚",
+   "price": "上牌$4,400；卖价$1,320",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Karin Intruder",
+   "nameZh": "Karin Intruder（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Rumpo（有争议）",
+   "nameZh": "Vapid Rumpo（有争议）（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Gauntlet Interceptor",
+   "nameZh": "Bravado Gauntlet Interceptor（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Karin Futo",
+   "nameZh": "Karin Futo（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "Moses偷车活（第2章）：Draper Island码头锁仓内，经屋顶舱口进入",
+   "price": "上牌$4,750；卖价$1,430",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Police Cruiser Interceptor",
+   "nameZh": "Vapid Police Cruiser Interceptor（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki Blazer",
+   "nameZh": "Nagasaki Blazer（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Mer-Can Outlaw（有争议）",
+   "nameZh": "Mer-Can Outlaw（有争议）（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany Manana",
+   "nameZh": "Albany Manana（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "'77款停Vespucci Island的Neptune Cir别墅开放车库（spoe.ai）",
+   "price": "上牌$4,900；卖价$1,430",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Canis Kamacho（有争议）",
+   "nameZh": "Canis Kamacho（有争议）（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Canis Mesa（有争议）",
+   "nameZh": "Canis Mesa（有争议）（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Youga（有争议）",
+   "nameZh": "Bravado Youga（有争议）（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$5,400；卖价$1,595",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Oceanic（厂商未明）",
+   "nameZh": "Oceanic（厂商未明）（车型名保留英文）",
+   "type": "未确认",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Akane",
+   "nameZh": "Declasse Akane（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$5,250；卖价$1,595",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Ubermacht Apoc",
+   "nameZh": "Ubermacht Apoc（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$6,000；卖价$1,760",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dinka '85 Blista",
+   "nameZh": "Dinka '85 Blista（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$2,750；卖价$825",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Ubermacht Cypher",
+   "nameZh": "Ubermacht Cypher（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "停Vice Beach的Shore Drive路边，Dominion Hotel露天餐区对面；Randy清单相关",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Fathoms FR36",
+   "nameZh": "Fathoms FR36（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid '32 Hustler",
+   "nameZh": "Vapid '32 Hustler（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$21,900；卖价$6,545",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Willard '90 Lasso",
+   "nameZh": "Willard '90 Lasso（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$13,750；卖价$4,125",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu '97 Penumbra FF",
+   "nameZh": "Maibatsu '97 Penumbra FF（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "固定刷出：Vespucci Island中部现代别墅车库内绿色全改装车（速度与激情彩蛋）",
+   "price": "上牌$6,750；卖价$2,035",
+   "gx": 534,
+   "gy": 1302,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Imponte '82 Ruiner（有争议）",
+   "nameZh": "Imponte '82 Ruiner（有争议）（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$6,400；卖价$1,925",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Benefactor Shutzen",
+   "nameZh": "Benefactor Shutzen（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "别墅车道栅栏后（关猎豹的车库旁，别墅未具名）；Vespucci Island的Neptune Cir别墅",
+   "price": "上牌$31,750（spoe.ai）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Emperor Vectre",
+   "nameZh": "Emperor Vectre（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "停Ocean Beach南端Fin and Farm Bar前停车场",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany '65 Buccaneer",
+   "nameZh": "Albany '65 Buccaneer（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "Washington Beach海滩旁露天停车场，常一次三辆（spoe.ai）",
+   "price": "上牌$9,400；卖价$2,805",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Dominator",
+   "nameZh": "Vapid Dominator（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Dominator GT",
+   "nameZh": "Vapid Dominator GT（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Classique '68 Stallion",
+   "nameZh": "Classique '68 Stallion（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$10,650；卖价$3,190",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "BF '77 Bandito",
+   "nameZh": "BF '77 Bandito（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "Moses偷车活（第2章）：Buckskin Swamp北缘泥地环道",
+   "price": "上牌$4,750；卖价$1,430",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Mer-Can Blast",
+   "nameZh": "Mer-Can Blast（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "BF '73 Injection",
+   "nameZh": "BF '73 Injection（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$4,650；卖价$1,430",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "HVY Wastelander",
+   "nameZh": "HVY Wastelander（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Bison 1800",
+   "nameZh": "Bravado Bison 1800（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Bison 3800",
+   "nameZh": "Bravado Bison 3800（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "多停Capri/Vice City等富裕城镇停车场；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado '95 Bison 900",
+   "nameZh": "Bravado '95 Bison 900（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "停Key Lento北部Sunbelt Highway沿线商家停车场",
+   "price": "上牌$7,400；卖价$2,200",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '84 Bobcat XL",
+   "nameZh": "Declasse '84 Bobcat XL（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$7,250；卖价$2,145",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Karin Contender",
+   "nameZh": "Karin Contender（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "停Key Lento北部Sunbelt Highway沿线商家停车场（如Hamilton Private Health Clinic）；需克隆钥匙",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Montagne Pickup",
+   "nameZh": "Vapid Montagne Pickup（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "Key Lento北部商家停车场（如Ammu-Nation前、Hamilton诊所旁）；6座",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Reclaimer",
+   "nameZh": "Vapid Reclaimer（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "偶停Key Lento北部商店停车场；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid '70 Reclaimer",
+   "nameZh": "Vapid '70 Reclaimer（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$7,500；卖价$2,255",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Riata",
+   "nameZh": "Vapid Riata（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "稀有刷出：Port Gellhorn北部Gellhorn Avenue爱心涂装房外、Vice City西Buckskin Swamp泥路",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Sandking XT",
+   "nameZh": "Vapid Sandking XT（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '81 Walton",
+   "nameZh": "Declasse '81 Walton（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$3,400；卖价$1,045",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Yosemite 1500",
+   "nameZh": "Declasse Yosemite 1500（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "Moses偷车活（第2章）：Port Gellhorn的Bastion Street上挂拖车的黄色车，先松拖钩",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Obey Animus",
+   "nameZh": "Obey Animus（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "Rockridge的Harper Simmons Legal Services停车场可刷，不保证，存读档重试",
+   "price": "上牌$8,650；卖价$2,585",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Karin Asterope GZ",
+   "nameZh": "Karin Asterope GZ（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$1,650；卖价$495",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Bogan",
+   "nameZh": "Bravado Bogan（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado '07 Buffalo",
+   "nameZh": "Bravado '07 Buffalo（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$8,000；卖价$2,365",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dinka Chavos XS",
+   "nameZh": "Dinka Chavos XS（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Karin '98 Feroci",
+   "nameZh": "Karin '98 Feroci（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$3,150；卖价$935",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "BF Greta",
+   "nameZh": "BF Greta（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Willard '92 Grouse",
+   "nameZh": "Willard '92 Grouse（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$1,400；卖价$440",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '80 Impaler",
+   "nameZh": "Declasse '80 Impaler（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$3,500；卖价$1,045",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '95 Impaler SZ",
+   "nameZh": "Declasse '95 Impaler SZ（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$5,400；卖价$1,595",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Lowline",
+   "nameZh": "Vapid Lowline（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '71 Parkland",
+   "nameZh": "Declasse '71 Parkland（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$10,500；卖价$3,135",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Coil Raiden",
+   "nameZh": "Coil Raiden（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "偶停Key Lento北部商家停车场；需克隆钥匙",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Benefactor Shafter S",
+   "nameZh": "Benefactor Shafter S（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "常停Balsero的NW 27th Street上Merlin's Palace Casino对面停车场；需克隆钥匙",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid '98 Stanier",
+   "nameZh": "Vapid '98 Stanier（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$3,400；卖价$1,045",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Stanier G2",
+   "nameZh": "Vapid Stanier G2（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dinka Sugoi",
+   "nameZh": "Dinka Sugoi（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Willard Transient",
+   "nameZh": "Willard Transient（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany V-STR",
+   "nameZh": "Albany V-STR（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "Vice Beach的Barlow St海滨停车场（spoe.ai）；需克隆钥匙",
+   "price": "上牌$14,750（spoe.ai）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pfister '88 Comet",
+   "nameZh": "Pfister '88 Comet（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$34,250；卖价$17,050",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pfister Neon",
+   "nameZh": "Pfister Neon（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "常停Capri公共停车场；Randy清单相关",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Emperor Sultan",
+   "nameZh": "Emperor Sultan（车型名保留英文）",
+   "type": "跑车",
+   "obtain": "Moses奖励：完成其全部7辆交付后赠送，停其主车库旁车库",
+   "price": "上牌$5,400",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Aleutian",
+   "nameZh": "Vapid Aleutian（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$8,150；卖价$2,420",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Karin Allander",
+   "nameZh": "Karin Allander（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$2,650；卖价$770",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pfister Astron",
+   "nameZh": "Pfister Astron（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$15,500；卖价$4,620",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Gallivanter Baller",
+   "nameZh": "Gallivanter Baller（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany Cavalcade XL",
+   "nameZh": "Albany Cavalcade XL（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "Downtown海湾付费停车场，Waxman Island对岸（spoe.ai）；需克隆钥匙",
+   "price": "上牌$28,250；卖价约$8,850（spoe.ai）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Dorado",
+   "nameZh": "Bravado Dorado（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Granger",
+   "nameZh": "Declasse Granger（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Montagne",
+   "nameZh": "Vapid Montagne（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Ubermacht Rebla GTS",
+   "nameZh": "Ubermacht Rebla GTS（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "偶停Key Lento北部Sunbelt Highway沿线购物停车场",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Benefactor XLS",
+   "nameZh": "Benefactor XLS（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Brute Boxville",
+   "nameZh": "Brute Boxville（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Osprey '78 Journey",
+   "nameZh": "Osprey '78 Journey（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "Key Lento的Ammu-Nation小停车场（Ill Eagle Fireworks前）及Sunbelt Highway沿线停车场",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Willard '83 Moocher",
+   "nameZh": "Willard '83 Moocher（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Shifter",
+   "nameZh": "Vapid Shifter（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Sojourn",
+   "nameZh": "Bravado Sojourn（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "停Key Lento北部商家停车场（Ammu-Nation外、加油站旁、Hamilton诊所旁）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado '79 Youga XL",
+   "nameZh": "Bravado '79 Youga XL（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$10,650；卖价$3,190",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Interstate '97 Benson",
+   "nameZh": "Interstate '97 Benson（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Cartright Biff",
+   "nameZh": "Cartright Biff（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse D7700",
+   "nameZh": "Declasse D7700（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Guardian TX2",
+   "nameZh": "Vapid Guardian TX2（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Cartright Hauler",
+   "nameZh": "Cartright Hauler（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu Iota",
+   "nameZh": "Maibatsu Iota（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Jobuilt MB2-10",
+   "nameZh": "Jobuilt MB2-10（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu Mule",
+   "nameZh": "Maibatsu Mule（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "MTL Packer",
+   "nameZh": "MTL Packer（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Jobuilt '81 Phantom Custom",
+   "nameZh": "Jobuilt '81 Phantom Custom（车型名保留英文）",
+   "type": "卡车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "HVY Airtug",
+   "nameZh": "HVY Airtug（车型名保留英文）",
+   "type": "多功能车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu Caddy",
+   "nameZh": "Maibatsu Caddy（车型名保留英文）",
+   "type": "多功能车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Brute Taco Van",
+   "nameZh": "Brute Taco Van（车型名保留英文）",
+   "type": "多功能车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Interstate '80 Yankee",
+   "nameZh": "Interstate '80 Yankee（车型名保留英文）",
+   "type": "多功能车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Hauners Brigade",
+   "nameZh": "Hauners Brigade（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dinka B3000 Excavator（挖掘机）",
+   "nameZh": "Dinka B3000 Excavator（挖掘机）（车型名保留英文）",
+   "type": "工业车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Stanely Furrow TC 2350",
+   "nameZh": "Stanely Furrow TC 2350（车型名保留英文）",
+   "type": "工业车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Brute Rental Bus",
+   "nameZh": "Brute Rental Bus（车型名保留英文）",
+   "type": "运输车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Willard '95 Trotter",
+   "nameZh": "Willard '95 Trotter（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "停Key Lento游客信息楼旁，偶成对出现；该点也可刷'83 Moocher/'78 Journey",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Vigero ZX Convertible",
+   "nameZh": "Declasse Vigero ZX Convertible（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Twinstripe Vigero",
+   "nameZh": "Declasse Twinstripe Vigero（车型名保留英文）",
+   "type": "特别版-街头赛车",
+   "obtain": "固定刷出：Key Lento西南Sunset Dr上Brian's Lockup外；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany Teniente Manana",
+   "nameZh": "Albany Teniente Manana（车型名保留英文）",
+   "type": "特别版-低趴车",
+   "obtain": "Hamlet的M7 Nova Auto Junkyard仓库内，M7帮众守卫",
+   "price": null,
+   "gx": -2487,
+   "gy": -3411,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Vapid Driveshaft Hustler",
+   "nameZh": "Vapid Driveshaft Hustler（车型名保留英文）",
+   "type": "特别版",
+   "obtain": "固定刷出：Key Lento东南Dolphin Dr大宅前院，Jeb's Snack Bar东",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Shitzu Street Art Squalo",
+   "nameZh": "Shitzu Street Art Squalo（车型名保留英文）",
+   "type": "特别版-艺术涂装船",
+   "obtain": "Key Lento中部Sunset Dr东北端船拖车上；拖/推入水使用",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado '19 Buffalo",
+   "nameZh": "Bravado '19 Buffalo（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$11,250；卖价$3,555",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '20 Impaler",
+   "nameZh": "Declasse '20 Impaler（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "停Ocean Beach南端Fin and Farm Bar前停车场",
+   "price": "上牌$5,400；卖价$1,595",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany '50 Hermes",
+   "nameZh": "Albany '50 Hermes（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "Hamlet的Boone Speedway南泥院汽车拖车上（spoe.ai）",
+   "price": "上牌$21,650；卖价$6,435",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '55 Bobcat 500",
+   "nameZh": "Declasse '55 Bobcat 500（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$14,750；卖价$4,400",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid '56 Slamvan",
+   "nameZh": "Vapid '56 Slamvan（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$17,500；卖价$5,225",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Albany '59 Devanity",
+   "nameZh": "Albany '59 Devanity（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "停Waning Sands南部小水体附近住宅车库内；Belville与Waning Sands间Mamey Cir西班牙式住宅封闭车库（spoe.ai）",
+   "price": "上牌$21,750；卖价$6,490",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Sirius '61 Sungrazer",
+   "nameZh": "Sirius '61 Sungrazer（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "常停Ocean Beach的Shore Drive上Ocean View Hotel前",
+   "price": "上牌$15,500；卖价$4,620",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Invetero '64 Coquette",
+   "nameZh": "Invetero '64 Coquette（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$29,150；卖价$12,320",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse '67 Yosemite",
+   "nameZh": "Declasse '67 Yosemite（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$6,250；卖价$1,870",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado '69 Gauntlet Custom",
+   "nameZh": "Bravado '69 Gauntlet Custom（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$23,750；卖价$7,095",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Karin '84 Rebel",
+   "nameZh": "Karin '84 Rebel（车型名保留英文）",
+   "type": "皮卡",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$6,750；卖价$2,035",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Schyster '85 Woodland",
+   "nameZh": "Schyster '85 Woodland（车型名保留英文）",
+   "type": "轿车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$7,400；卖价$2,200",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dundreary '93 Arcturus",
+   "nameZh": "Dundreary '93 Arcturus（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$3,250；卖价$990",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado '95 Bison 900 (Lifted)",
+   "nameZh": "Bravado '95 Bison 900 (Lifted)（车型名保留英文）",
+   "type": "越野车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "卖价$3,080",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Jack Sheepe '99 Fieldmaster",
+   "nameZh": "Jack Sheepe '99 Fieldmaster（车型名保留英文）",
+   "type": "工业车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Obey 8F Drafter",
+   "nameZh": "Obey 8F Drafter（车型名保留英文）",
+   "type": "轿跑",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": "上牌$18,650；卖价$5,555",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Whiffler Airport Bus",
+   "nameZh": "Whiffler Airport Bus（车型名保留英文）",
+   "type": "运输车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Ambulance (90s)",
+   "nameZh": "Declasse Ambulance (90s)（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Venomous Marshall",
+   "nameZh": "Vapid Venomous Marshall（车型名保留英文）",
+   "type": "特别版-泥地车",
+   "obtain": "Hamlet西南Boone Speedway车展中心展车；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Canis Black Moth Kamacho",
+   "nameZh": "Canis Black Moth Kamacho（车型名保留英文）",
+   "type": "特别版-全地形",
+   "obtain": "Watson Bay北部La Polilla Negra安全屋豪宅西侧，集团佣兵守卫",
+   "price": null,
+   "gx": -4586,
+   "gy": -2934,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Vapid Smush! Ganado",
+   "nameZh": "Vapid Smush! Ganado（车型名保留英文）",
+   "type": "特别版-顶饰车",
+   "obtain": "停South Kelly County中部路边",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Shrimp and Save Shifter",
+   "nameZh": "Vapid Shrimp and Save Shifter（车型名保留英文）",
+   "type": "特别版-顶饰车",
+   "obtain": "停Key Lento中部Shrimp and Save餐厅外",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Cousin Carlo's Akane",
+   "nameZh": "Declasse Cousin Carlo's Akane（车型名保留英文）",
+   "type": "特别版-顶饰车",
+   "obtain": "停Key Lento西南Cousin Carlo's披萨店前",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Bugstars Burrito",
+   "nameZh": "Declasse Bugstars Burrito（车型名保留英文）",
+   "type": "特别版-怀旧",
+   "obtain": "停Capri东南被除虫帐篷罩住的住宅外",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Ghosts Exposed Parkland",
+   "nameZh": "Declasse Ghosts Exposed Parkland（车型名保留英文）",
+   "type": "特别版",
+   "obtain": "停Capri东南万圣节装饰住宅前",
+   "price": null,
+   "gx": -6656,
+   "gy": 41,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Invetero Enforcer Coquette",
+   "nameZh": "Invetero Enforcer Coquette（车型名保留英文）",
+   "type": "特别版-警务主题",
+   "obtain": "Capri西南Vela Rota Dr警局前展示台；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Red Hot Hustler",
+   "nameZh": "Vapid Red Hot Hustler（车型名保留英文）",
+   "type": "特别版-热棒",
+   "obtain": "Capri西南Vela Rota Dr海滨酒店后停车场",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Beach Candy Bobcat",
+   "nameZh": "Declasse Beach Candy Bobcat（车型名保留英文）",
+   "type": "特别版",
+   "obtain": "Bobcat Key北侧Bobcat Bight停车场；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Declasse Mountain Yosemite",
+   "nameZh": "Declasse Mountain Yosemite（车型名保留英文）",
+   "type": "特别版-全地形",
+   "obtain": "Watson Bay东北端住宅旁开放车库内",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "BF Blood Moon Bandito",
+   "nameZh": "BF Blood Moon Bandito（车型名保留英文）",
+   "type": "特别版-全地形",
+   "obtain": "Hamlet的Boone Speedway西南侧帐篷下",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Tropic Dawn Youga",
+   "nameZh": "Bravado Tropic Dawn Youga（车型名保留英文）",
+   "type": "特别版-艺术涂装",
+   "obtain": "Key Lento东侧修船商家私人仓库内；开仓触发警报",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Dominator ASP",
+   "nameZh": "Vapid Dominator ASP（车型名保留英文）",
+   "type": "肌肉车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Benefactor Pubsta",
+   "nameZh": "Benefactor Pubsta（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "停Vice Beach的Shore Drive路边，Dominion Hotel露天餐区对面；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Gresley XT",
+   "nameZh": "Bravado Gresley XT（车型名保留英文）",
+   "type": "SUV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Progen Royal Ruby Emerus",
+   "nameZh": "Progen Royal Ruby Emerus（车型名保留英文）",
+   "type": "特别版-奢华",
+   "obtain": "固定刷出：Vespucci Island的Vespucci Mansion非法据点南侧开放车库下",
+   "price": null,
+   "gx": 502,
+   "gy": 1212,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Progen Purple Drank Emerus",
+   "nameZh": "Progen Purple Drank Emerus（车型名保留英文）",
+   "type": "特别版-奢华",
+   "obtain": "固定刷出：Waxman Island西侧Chatfield Storage非法据点集装箱内",
+   "price": null,
+   "gx": 97,
+   "gy": 368,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Piccia Dragon Gate Furia",
+   "nameZh": "Piccia Dragon Gate Furia（车型名保留英文）",
+   "type": "特别版-奢华",
+   "obtain": "第4章离开Y Hotel时代客泊车处出现",
+   "price": null,
+   "gx": 2022,
+   "gy": 1577,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Pegassi Gold Rush Tempesta",
+   "nameZh": "Pegassi Gold Rush Tempesta（车型名保留英文）",
+   "type": "特别版-镀金",
+   "obtain": "两处固定刷出：Ocean Beach东Shore Drive的Cirque de Cuisine餐厅前等",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Invetero Oubliette Coquette",
+   "nameZh": "Invetero Oubliette Coquette（车型名保留英文）",
+   "type": "特别版-复古",
+   "obtain": "La Perle南侧集装箱内；或需切割工具开箱",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pfister Class Act Comet",
+   "nameZh": "Pfister Class Act Comet（车型名保留英文）",
+   "type": "特别版-复古",
+   "obtain": "Starfish Island西南豪宅后院；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Firebug Dominator",
+   "nameZh": "Vapid Firebug Dominator（车型名保留英文）",
+   "type": "特别版",
+   "obtain": "Port Gellhorn西La Cascara Motel非法据点（Kolt & Associates占据的废弃酒店）内",
+   "price": null,
+   "gx": -6841,
+   "gy": 3970,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Imponte Bloodbath Phoenix",
+   "nameZh": "Imponte Bloodbath Phoenix（车型名保留英文）",
+   "type": "特别版",
+   "obtain": "Salton东南近Peacock Bay的Slator Towing拆车场非法据点内",
+   "price": null,
+   "gx": -1423,
+   "gy": -1341,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Dundreary Cherry Bomb Chino",
+   "nameZh": "Dundreary Cherry Bomb Chino（车型名保留英文）",
+   "type": "特别版",
+   "obtain": "Little Cuba西Saber Shipping Yard非法据点（Guardia兄弟船厂）内",
+   "price": null,
+   "gx": -1394,
+   "gy": 165,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Granforma Tsunami Zorrusso",
+   "nameZh": "Granforma Tsunami Zorrusso（车型名保留英文）",
+   "type": "特别版-街头赛车",
+   "obtain": "Peacock Estates东南豪宅车库内；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Benefactor Nightlight Schafter",
+   "nameZh": "Benefactor Nightlight Schafter（车型名保留英文）",
+   "type": "特别版-街头赛车",
+   "obtain": "Little Cuba的Casa Guardia非法据点内（Guardia兄弟旧楼）",
+   "price": null,
+   "gx": -1122,
+   "gy": 416,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Progen Seaspray Emerus",
+   "nameZh": "Progen Seaspray Emerus（车型名保留英文）",
+   "type": "特别版-赛车",
+   "obtain": "Capri西北侧车库内；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Brute Cherry Popper Boxville",
+   "nameZh": "Brute Cherry Popper Boxville（车型名保留英文）",
+   "type": "特别版-顶饰车",
+   "obtain": "Grassrivers中部Sweetbay Rd冰淇淋店旁",
+   "price": null,
+   "gx": -431,
+   "gy": 835,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Declasse Fruit Outlet Walton",
+   "nameZh": "Declasse Fruit Outlet Walton（车型名保留英文）",
+   "type": "特别版-顶饰车",
+   "obtain": "Port Gellhorn中部水果摊旁路边",
+   "price": null,
+   "gx": -6564,
+   "gy": 3615,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Vapid Cultivator Sandking",
+   "nameZh": "Vapid Cultivator Sandking（车型名保留英文）",
+   "type": "特别版-全地形",
+   "obtain": "Grassrivers的Industrial Weed Grow非法据点大楼西北侧一层",
+   "price": null,
+   "gx": -5360,
+   "gy": -1142,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Vapid Smuggler Caracara",
+   "nameZh": "Vapid Smuggler Caracara（车型名保留英文）",
+   "type": "特别版-全地形",
+   "obtain": "Port Gellhorn北侧码头Brooks Boatworks非法据点内橙色卡车",
+   "price": null,
+   "gx": -6554,
+   "gy": 4288,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Vapid Truth & Justice Caracara",
+   "nameZh": "Vapid Truth & Justice Caracara（车型名保留英文）",
+   "type": "特别版-爱国涂装",
+   "obtain": "Port Gellhorn中部June Warehouse非法据点后院（Kolt & Associates车库）",
+   "price": null,
+   "gx": -6475,
+   "gy": 3558,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Vapid Driveshaft Marshall",
+   "nameZh": "Vapid Driveshaft Marshall（车型名保留英文）",
+   "type": "特别版",
+   "obtain": "Port Gellhorn中部郊区住宅前；需克隆钥匙（第3章）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Acid Youga",
+   "nameZh": "Bravado Acid Youga（车型名保留英文）",
+   "type": "特别版-艺术涂装",
+   "obtain": "South Kelly County西侧近Gellhorn Raceway海滩派对屋前（与Elven Queen Youga同点轮刷）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Elven Queen Youga",
+   "nameZh": "Bravado Elven Queen Youga（车型名保留英文）",
+   "type": "特别版-艺术涂装",
+   "obtain": "South Kelly County西侧近Gellhorn Raceway海滩派对屋前（与Acid Youga同点）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Piccia Big Cat Furia",
+   "nameZh": "Piccia Big Cat Furia（车型名保留英文）",
+   "type": "特别版",
+   "obtain": "Starfish Island东北端临水豪宅前台阶旁",
+   "price": "上牌约$66,250；卖价约$12,350（游戏内报价）",
+   "gx": 903,
+   "gy": 645,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Buckingham Bourbon Windsor",
+   "nameZh": "Buckingham Bourbon Windsor（车型名保留英文）",
+   "type": "特别版-大轮毂",
+   "obtain": "Stockyard西北Sound4Sound Studio非法据点内（拍摄现场）",
+   "price": null,
+   "gx": -409,
+   "gy": 1929,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Pegassi Charred Toros",
+   "nameZh": "Pegassi Charred Toros（车型名保留英文）",
+   "type": "特别版-大轮毂",
+   "obtain": "La Perle中部帮派郊区住宅前，帮众守卫",
+   "price": null,
+   "gx": -771,
+   "gy": 1710,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Declasse Pink Gin Tulip",
+   "nameZh": "Declasse Pink Gin Tulip（车型名保留英文）",
+   "type": "特别版-大轮毂",
+   "obtain": "La Perle西南角Janjak's Garage（San4San非法据点）内",
+   "price": null,
+   "gx": -1270,
+   "gy": 1205,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Maibatsu Blue Drake Penumbra",
+   "nameZh": "Maibatsu Blue Drake Penumbra（车型名保留英文）",
+   "type": "特别版-赛车",
+   "obtain": "Gellhorn Raceway北侧集装箱内锁着；需第3章后解锁的切割工具",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Canis Gunrunner Kamacho",
+   "nameZh": "Canis Gunrunner Kamacho（车型名保留英文）",
+   "type": "特别版-全地形",
+   "obtain": "Balsero中部Leonida Carrier Warehouse非法据点内，军火商看守",
+   "price": null,
+   "gx": -2318,
+   "gy": 680,
+   "precision": "exact",
+   "source": "https://gta6wiki.eu/vehicles/all/ ; https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Vapid Brimstone Golfer",
+   "nameZh": "Vapid Brimstone Golfer（车型名保留英文）",
+   "type": "特别版-热棒",
+   "obtain": "Leaf Links东南豪宅车库内；作弊码亦可刷（通关后）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Pegassi Lustrous Toros（有争议）",
+   "nameZh": "Pegassi Lustrous Toros（有争议）（车型名保留英文）",
+   "type": "特别版-镀金",
+   "obtain": "Rialto Islands最东Casanova Island南部道路中段大宅车库内",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Grotti Cheetah 1010",
+   "nameZh": "Grotti Cheetah 1010（车型名保留英文）",
+   "type": "超级跑车",
+   "obtain": "奖励：第3章Snapmatic帖后拍齐5幅1010壁画，车在Southside无标记车库等候",
+   "price": "免费（上牌费未公布）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Shuttle",
+   "nameZh": "Vapid Shuttle（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "MTL CR5013",
+   "nameZh": "MTL CR5013（车型名保留英文）",
+   "type": "工业车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Whiffler Bus（巴士）",
+   "nameZh": "Whiffler Bus（巴士）（车型名保留英文）",
+   "type": "运输车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lifta",
+   "nameZh": "Lifta（车型名保留英文）",
+   "type": "多功能车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Jobuilt Rubble",
+   "nameZh": "Jobuilt Rubble（车型名保留英文）",
+   "type": "工业车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Journey II",
+   "nameZh": "Journey II（车型名保留英文）",
+   "type": "厢式车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dump（自卸车）",
+   "nameZh": "Dump（自卸车）（车型名保留英文）",
+   "type": "工业车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Police Lowline",
+   "nameZh": "Vapid Police Lowline（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Police Montagne",
+   "nameZh": "Vapid Police Montagne（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Vapid Police Stanier G2",
+   "nameZh": "Vapid Police Stanier G2（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Sojourn Taxi",
+   "nameZh": "Bravado Sojourn Taxi（车型名保留英文）",
+   "type": "服务车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Karin Allander Taxi",
+   "nameZh": "Karin Allander Taxi（车型名保留英文）",
+   "type": "服务车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Police Bison 900",
+   "nameZh": "Bravado Police Bison 900（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Police Bison 1800",
+   "nameZh": "Bravado Police Bison 1800（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Mer-Can Police Blast",
+   "nameZh": "Mer-Can Police Blast（车型名保留英文）",
+   "type": "应急车辆",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Principe Alvino V1",
+   "nameZh": "Principe Alvino V1（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "Starfish Island守卫豪宅后车库（与SFB 1000同处，leonidachronicle）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki SFB 1000",
+   "nameZh": "Nagasaki SFB 1000（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "Starfish Island守卫豪宅后车库；Capri豪宅车库亦有来源提及",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki Carbon RS",
+   "nameZh": "Nagasaki Carbon RS（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "Hung Carbon RS吊在Belville西北铁路旁大树上，射断绳索放下（leonidachronicle）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Western Zombie Bobber",
+   "nameZh": "Western Zombie Bobber（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "LCC Avarus",
+   "nameZh": "LCC Avarus（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Western Nightblade",
+   "nameZh": "Western Nightblade（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "Moses偷车链（第2章Daily Driver后）：Ambrosia的Final Chapter俱乐部车库下层橙色车，带防弹衣",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Western Sovereign 107",
+   "nameZh": "Western Sovereign 107（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki Nimbe",
+   "nameZh": "Nagasaki Nimbe（车型名保留英文）",
+   "type": "踏板车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Taci Ragno",
+   "nameZh": "Taci Ragno（车型名保留英文）",
+   "type": "踏板车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Shift-E Fan-E",
+   "nameZh": "Shift-E Fan-E（车型名保留英文）",
+   "type": "踏板车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu Boomazoom（有争议）",
+   "nameZh": "Maibatsu Boomazoom（有争议）（车型名保留英文）",
+   "type": "踏板车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu Sanchez",
+   "nameZh": "Maibatsu Sanchez（车型名保留英文）",
+   "type": "越野摩托/ATV",
+   "obtain": "Kelly County的Thrillbilly Mud Club内Roostere's Rentals可租（第2章支线Thrillbillies）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu Manchez",
+   "nameZh": "Maibatsu Manchez（车型名保留英文）",
+   "type": "越野摩托/ATV",
+   "obtain": "Thrillbilly Mud Club的Roostere's Rentals可租（第2章支线Thrillbillies）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dinka '72 Enduro",
+   "nameZh": "Dinka '72 Enduro（车型名保留英文）",
+   "type": "越野摩托/ATV",
+   "obtain": "终极版：第1章Jason家车道下，仅第1章可得",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bravado Aphid",
+   "nameZh": "Bravado Aphid（车型名保留英文）",
+   "type": "越野摩托/ATV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki Street Blazer",
+   "nameZh": "Nagasaki Street Blazer（车型名保留英文）",
+   "type": "越野摩托/ATV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dinka Verus",
+   "nameZh": "Dinka Verus（车型名保留英文）",
+   "type": "越野摩托/ATV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Tuff BMX",
+   "nameZh": "Tuff BMX（车型名保留英文）",
+   "type": "自行车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Walter Cruiser（有争议）",
+   "nameZh": "Walter Cruiser（有争议）（车型名保留英文）",
+   "type": "自行车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Del Perro Erode",
+   "nameZh": "Del Perro Erode（车型名保留英文）",
+   "type": "自行车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Del Perro Scorcher",
+   "nameZh": "Del Perro Scorcher（车型名保留英文）",
+   "type": "自行车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Walter Lombike",
+   "nameZh": "Walter Lombike（车型名保留英文）",
+   "type": "自行车",
+   "obtain": "全Leonida共享单车租赁站",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Airgator Airboat 09（气垫船）",
+   "nameZh": "Airgator Airboat 09（气垫船）（车型名保留英文）",
+   "type": "船只",
+   "obtain": "Grassrivers湿地（推荐水域）；Grassrivers码头",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Blade 500",
+   "nameZh": "Blade 500（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Clarion Clarion",
+   "nameZh": "Clarion Clarion（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Speeder 700 GT",
+   "nameZh": "Speeder 700 GT（车型名保留英文）",
+   "type": "船只",
+   "obtain": "Peacock Bay码头（leonidaguide）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dingus Como",
+   "nameZh": "Dingus Como（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dingus Nepa",
+   "nameZh": "Dingus Nepa（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dingus Garda",
+   "nameZh": "Dingus Garda（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Rugger Fortune",
+   "nameZh": "Rugger Fortune（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Rugger Hemming",
+   "nameZh": "Rugger Hemming（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Rugger Rhode",
+   "nameZh": "Rugger Rhode（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lure Predator L20S",
+   "nameZh": "Lure Predator L20S（车型名保留英文）",
+   "type": "船只",
+   "obtain": "Key Lento/Peacock Bay（leonidaguide）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lure Predator L35P",
+   "nameZh": "Lure Predator L35P（车型名保留英文）",
+   "type": "船只",
+   "obtain": "停Vice City的Washington Island上Trinity Apartments，可偷（单一粉丝清单，未经媒体确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bombora S23 CCS",
+   "nameZh": "Bombora S23 CCS（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Hulls Sea Enchantress",
+   "nameZh": "Hulls Sea Enchantress（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Calder Shasa",
+   "nameZh": "Calder Shasa（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Calder Torlan",
+   "nameZh": "Calder Torlan（车型名保留英文）",
+   "type": "船只",
+   "obtain": "Peacock Bay/Waning Sands（leonidaguide）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki Tao",
+   "nameZh": "Nagasaki Tao（车型名保留英文）",
+   "type": "船只",
+   "obtain": "Peacock Bay/Key Lento（leonidaguide）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Shitzu Squalo",
+   "nameZh": "Shitzu Squalo（车型名保留英文）",
+   "type": "船只",
+   "obtain": "终极版：第4章起停Washington Beach运河码头",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Crest Kayak（皮划艇）",
+   "nameZh": "Crest Kayak（皮划艇）（车型名保留英文）",
+   "type": "船只",
+   "obtain": "终极版：第1章Jason家船坡道，仅第1章",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Seashark Azure（水上摩托）",
+   "nameZh": "Seashark Azure（水上摩托）（车型名保留英文）",
+   "type": "个人水上载具",
+   "obtain": "码头与海滩，尤其Key Lento一带",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Seashark Hydroblast（水上摩托）",
+   "nameZh": "Seashark Hydroblast（水上摩托）（车型名保留英文）",
+   "type": "个人水上载具",
+   "obtain": "Ocean Beach/Vice City/Capri一带",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Mammoth Dodo（水上飞机）",
+   "nameZh": "Mammoth Dodo（水上飞机）（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "Southwind小机库与码头，Sherwin Boatworks/Chicki's Tiki Bar旁，Jason家西南约2.5英里",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lapwing Mallard",
+   "nameZh": "Lapwing Mallard（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "Kyle McKittrick支线后可取其农场（East Kelly County）的Kyle's Mallard",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lapwing 300-H",
+   "nameZh": "Lapwing 300-H（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lapwing Mammatus",
+   "nameZh": "Lapwing Mammatus（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Bottcher Duster（有争议）",
+   "nameZh": "Bottcher Duster（有争议）（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "Mariana County的Boundary Road旁小机场，距Jason家约1.4km",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lapwing Nimbus",
+   "nameZh": "Lapwing Nimbus（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lapwing Streamer 216-C",
+   "nameZh": "Lapwing Streamer 216-C（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "Vice City国际机场（VCIA），Vice-Dale County西侧",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Botticher 015A",
+   "nameZh": "Botticher 015A（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "VCIA；Mile Zero Air Station（Goose Key）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Hauners P-996 Lazer（战斗机，有争议）",
+   "nameZh": "Hauners P-996 Lazer（战斗机，有争议）（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "Mile Zero Air Station（Goose Key，地图西南角）；偷取触发通缉/拦截",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Buckingham Maverick（直升机）",
+   "nameZh": "Buckingham Maverick（直升机）（车型名保留英文）",
+   "type": "直升机",
+   "obtain": "Southwind的Sherwin Boatworks/Chicki's Tiki Bar停车场后码头；Ambrosia赛道附近亦有标记",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Buckingham Superovolito",
+   "nameZh": "Buckingham Superovolito（车型名保留英文）",
+   "type": "直升机",
+   "obtain": "Hamlet东水边T.H. Power Station厂区内停机坪",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki Sea Sparrow",
+   "nameZh": "Nagasaki Sea Sparrow（车型名保留英文）",
+   "type": "直升机",
+   "obtain": "Grassrivers/Lake Leonida/Hamlet一带（leonidaguide）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Botticher Buzzard（有争议）",
+   "nameZh": "Botticher Buzzard（有争议）（车型名保留英文）",
+   "type": "直升机",
+   "obtain": "Mile Zero Air Station；Wild Hog Point的Wild Hog Airfield远端亦有标记",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Hauners Cargobob",
+   "nameZh": "Hauners Cargobob（车型名保留英文）",
+   "type": "直升机",
+   "obtain": "Goose Key（Mile Zero Air Station所在）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Hauners Rhino Tank（坦克）",
+   "nameZh": "Hauners Rhino Tank（坦克）（车型名保留英文）",
+   "type": "军用/特殊",
+   "obtain": "Mile Zero Air Station（Goose Key）；偷取即3星通缉",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Inflatable Flamingo（充气火烈鸟）",
+   "nameZh": "Inflatable Flamingo（充气火烈鸟）（车型名保留英文）",
+   "type": "其他",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Western '72 Cliffhanger（有争议）",
+   "nameZh": "Western '72 Cliffhanger（有争议）（车型名保留英文）",
+   "type": "越野摩托/ATV",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Western Magma Clifhanger（有争议）",
+   "nameZh": "Western Magma Clifhanger（有争议）（车型名保留英文）",
+   "type": "越野摩托/ATV",
+   "obtain": "固定刷出：Watson Bay西北Sweetbay Rd临水住宅旁",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "LCC Midnight Sun Avarus",
+   "nameZh": "LCC Midnight Sun Avarus（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "固定刷出：Hamlet中部郊区住宅后院车库内，开车库门",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Tuff Immortal BMX",
+   "nameZh": "Tuff Immortal BMX（车型名保留英文）",
+   "type": "自行车",
+   "obtain": "固定刷出：Hamlet北部BMX赛道围栏与坡道旁地面",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki Rudolph Tao",
+   "nameZh": "Nagasaki Rudolph Tao（车型名保留英文）",
+   "type": "船只",
+   "obtain": "固定刷出：Key Lento的Sunset Dr东北端海滩屋外拖车上",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lure Rainbow Ripple L20S",
+   "nameZh": "Lure Rainbow Ripple L20S（车型名保留英文）",
+   "type": "船只",
+   "obtain": "固定刷出：Gambit Bay西端小岛旁，船主主播Merman Ray在旁",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Airgator Dr Sheehan's Airboat",
+   "nameZh": "Airgator Dr Sheehan's Airboat（车型名保留英文）",
+   "type": "船只",
+   "obtain": "固定刷出：Pelican Valley西南研究岛码头",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Seashark Westbound Azure",
+   "nameZh": "Seashark Westbound Azure（车型名保留英文）",
+   "type": "个人水上载具",
+   "obtain": "固定刷出：Pelican Valley西北沼泽中部，船主在旁",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lapwing Pussycat Mammatus",
+   "nameZh": "Lapwing Pussycat Mammatus（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "固定刷出：Hamlet南（Grassrivers）废弃机场废机库内",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lapwing Stolen Valor 300-H",
+   "nameZh": "Lapwing Stolen Valor 300-H（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "固定刷出：Bobcat Key东南机场围栏草地旁",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Nagasaki KD's SFB 1000",
+   "nameZh": "Nagasaki KD's SFB 1000（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "剧情奖励：主线Photo/Shoot后Dre'Quan短信通知，La Perle南拆车场领取",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Western Driveshaft Sovereign",
+   "nameZh": "Western Driveshaft Sovereign（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "固定刷出：South Kelly County西海滩屋前（与Acid/Elven Queen Youga同点）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Walter Ghost Cruiser",
+   "nameZh": "Walter Ghost Cruiser（车型名保留英文）",
+   "type": "自行车",
+   "obtain": "Port Gellhorn南公路旁路边纪念点白色自行车",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Maibatsu Speedy Boomazoom",
+   "nameZh": "Maibatsu Speedy Boomazoom（车型名保留英文）",
+   "type": "踏板车",
+   "obtain": "Little Cuba南侧车库内绿色代步车，先开车库门",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lapwing Kyle's Mallard",
+   "nameZh": "Lapwing Kyle's Mallard（车型名保留英文）",
+   "type": "飞机",
+   "obtain": "Snapmatic发现Kyle帖子开启其支线后出现于Frogswater跑道",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Principe Lectro",
+   "nameZh": "Principe Lectro（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Dinka Double-T",
+   "nameZh": "Dinka Double-T（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "Vespucci Island的Neptune Circle旁守卫豪宅（leonidachronicle）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Ubermacht FCR 1000",
+   "nameZh": "Ubermacht FCR 1000（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Principe Esskey",
+   "nameZh": "Principe Esskey（车型名保留英文）",
+   "type": "摩托车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Endurex Aerobike",
+   "nameZh": "Endurex Aerobike（车型名保留英文）",
+   "type": "自行车",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Lure Police Predator L35P",
+   "nameZh": "Lure Police Predator L35P（车型名保留英文）",
+   "type": "船只",
+   "obtain": "来源未注明固定刷出点（图鉴收录，街头/交通中留意，用WAiNK扫描确认）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6wiki.eu/vehicles/all/"
+  },
+  {
+   "nameEn": "Raul's Tempesta",
+   "nameZh": "Raul's Tempesta（特别版，保留英文）",
+   "type": "特别版-超级跑车",
+   "obtain": "固定刷出点：Balsero, Vice City（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -1825,
+   "gy": 442,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Pop Art Cypher",
+   "nameZh": "Pop Art Cypher（特别版，保留英文）",
+   "type": "特别版-轿跑",
+   "obtain": "固定刷出点：Bayside, Vice City（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -303,
+   "gy": 718,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "DIY Chavos",
+   "nameZh": "DIY Chavos（特别版，保留英文）",
+   "type": "特别版-轿车",
+   "obtain": "固定刷出点：La Perle, Vice City（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -830,
+   "gy": 1459,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Kinetic Dominator",
+   "nameZh": "Kinetic Dominator（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Rockridge, Vice City（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -1187,
+   "gy": 990,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Gentrifier Comet",
+   "nameZh": "Gentrifier Comet（特别版，保留英文）",
+   "type": "特别版-跑车",
+   "obtain": "固定刷出点：Salton, Vice City（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -1460,
+   "gy": -1295,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Sunrise Emperor",
+   "nameZh": "Sunrise Emperor（特别版，保留英文）",
+   "type": "特别版-轿车",
+   "obtain": "固定刷出点：Stockyard, Vice City（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -285,
+   "gy": 1773,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "DWNPLY's Schutzen",
+   "nameZh": "DWNPLY's Schutzen（特别版，保留英文）",
+   "type": "特别版-轿跑",
+   "obtain": "固定刷出点：Stockyard, Vice City（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -464,
+   "gy": 1741,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Mojito Tempesta",
+   "nameZh": "Mojito Tempesta（特别版，保留英文）",
+   "type": "特别版-超级跑车",
+   "obtain": "固定刷出点：Tequesta Retreat, Vice City（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -361,
+   "gy": -1212,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Beer Nuts Yosemite",
+   "nameZh": "Beer Nuts Yosemite（特别版，保留英文）",
+   "type": "特别版-皮卡",
+   "obtain": "固定刷出点：Port Gellhorn（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -6288,
+   "gy": 4504,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Shining Sea Squalo",
+   "nameZh": "Shining Sea Squalo（特别版，保留英文）",
+   "type": "特别版-船只",
+   "obtain": "固定刷出点：Port Gellhorn（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -6564,
+   "gy": 4370,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Yesteryear Boomazoom",
+   "nameZh": "Yesteryear Boomazoom（特别版，保留英文）",
+   "type": "特别版-踏板车",
+   "obtain": "固定刷出点：Port Gellhorn（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -6386,
+   "gy": 2763,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Diamond Jubilee",
+   "nameZh": "Diamond Jubilee（特别版，保留英文）",
+   "type": "特别版-SUV",
+   "obtain": "固定刷出点：Leaf Links, Vice Beach（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 583,
+   "gy": 2850,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Citrus Ganado",
+   "nameZh": "Citrus Ganado（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Ocean Beach, Vice Beach（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 1368,
+   "gy": 1495,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Seafoam Picador",
+   "nameZh": "Seafoam Picador（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Ocean Beach, Vice Beach（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 1784,
+   "gy": 1223,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Chameleon Elegy",
+   "nameZh": "Chameleon Elegy（特别版，保留英文）",
+   "type": "特别版-轿跑",
+   "obtain": "固定刷出点：Ocean Beach, Vice Beach（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 1488,
+   "gy": 1147,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Ocelot Jugular（特别版刷出点）",
+   "nameZh": "Ocelot Jugular（特别版刷出点）（特别版，保留英文）",
+   "type": "特别版-轿车",
+   "obtain": "固定刷出点：Ocean Beach, Vice Beach；另一刷出点Waning Sands (-242,3739)（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 1851,
+   "gy": 1131,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Hornet Growler",
+   "nameZh": "Hornet Growler（特别版，保留英文）",
+   "type": "特别版-跑车",
+   "obtain": "固定刷出点：Ocean Beach, Vice Beach（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 1639,
+   "gy": -235,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Malibu Zombie Bobber",
+   "nameZh": "Malibu Zombie Bobber（特别版，保留英文）",
+   "type": "特别版-摩托车",
+   "obtain": "固定刷出点：Vice Beach（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 1835,
+   "gy": 1569,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Old Glory Caracara",
+   "nameZh": "Old Glory Caracara（特别版，保留英文）",
+   "type": "特别版-皮卡",
+   "obtain": "固定刷出点：Allied Crystal, Ambrosia（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -2765,
+   "gy": 4003,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Independence Boomazoom",
+   "nameZh": "Independence Boomazoom（特别版，保留英文）",
+   "type": "特别版-踏板车",
+   "obtain": "固定刷出点：Ambrosia（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -2431,
+   "gy": 4174,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Devil's Rope Gauntlet",
+   "nameZh": "Devil's Rope Gauntlet（特别版，保留英文）",
+   "type": "特别版-肌肉车（防弹）",
+   "obtain": "固定刷出点：Ambrosia；上牌$8,500（PC Gamer）（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -2777,
+   "gy": 4062,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Emancipator Stallion",
+   "nameZh": "Emancipator Stallion（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Ambrosia（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -3591,
+   "gy": 3992,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Monarch Avarus",
+   "nameZh": "Monarch Avarus（特别版，保留英文）",
+   "type": "特别版-摩托车",
+   "obtain": "固定刷出点：Ambrosia（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -2029,
+   "gy": 3930,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Spec Ops Boomazoom",
+   "nameZh": "Spec Ops Boomazoom（特别版，保留英文）",
+   "type": "特别版-踏板车",
+   "obtain": "固定刷出点：Kelly County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -4739,
+   "gy": 5466,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Freddie's Dubsta",
+   "nameZh": "Freddie's Dubsta（特别版，保留英文）",
+   "type": "特别版-SUV",
+   "obtain": "固定刷出点：Kelly County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -2534,
+   "gy": 5453,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Revenant Gauntlet",
+   "nameZh": "Revenant Gauntlet（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Kelly County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -3784,
+   "gy": 4263,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Trippin' Picador",
+   "nameZh": "Trippin' Picador（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Kelly County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -5160,
+   "gy": 4094,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Buttermilk Comet Retro",
+   "nameZh": "Buttermilk Comet Retro（特别版，保留英文）",
+   "type": "特别版-跑车",
+   "obtain": "固定刷出点：Capri（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -7439,
+   "gy": 366,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Springtime Sungrazer",
+   "nameZh": "Springtime Sungrazer（特别版，保留英文）",
+   "type": "特别版-轿车",
+   "obtain": "固定刷出点：Capri（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -6857,
+   "gy": 196,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Verdant Buccaneer",
+   "nameZh": "Verdant Buccaneer（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Lummox County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -1383,
+   "gy": 7119,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "DriveShaft Gauntlet",
+   "nameZh": "DriveShaft Gauntlet（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Lummox County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -5388,
+   "gy": 6977,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Interdimensional Youga",
+   "nameZh": "Interdimensional Youga（特别版，保留英文）",
+   "type": "特别版-厢式车",
+   "obtain": "固定刷出点：Lummox County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -4704,
+   "gy": 5895,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Andrew Node's Thrax",
+   "nameZh": "Andrew Node's Thrax（特别版，保留英文）",
+   "type": "特别版-超级跑车",
+   "obtain": "固定刷出点：Starfish Island；扫10处No Flusher涂鸦收集线奖励（中文站）（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 814,
+   "gy": 428,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Fatstaks Dubsta",
+   "nameZh": "Fatstaks Dubsta（特别版，保留英文）",
+   "type": "特别版-SUV",
+   "obtain": "固定刷出点：Starfish Island（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 705,
+   "gy": 337,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Lowrider Boomazoom",
+   "nameZh": "Lowrider Boomazoom（特别版，保留英文）",
+   "type": "特别版-踏板车",
+   "obtain": "固定刷出点：Waning Sands（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 550,
+   "gy": 3945,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Memorial Sanchez",
+   "nameZh": "Memorial Sanchez（特别版，保留英文）",
+   "type": "特别版-越野摩托",
+   "obtain": "固定刷出点：Waning Sands（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -76,
+   "gy": 3599,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Bloodless Jugular",
+   "nameZh": "Bloodless Jugular（特别版，保留英文）",
+   "type": "特别版-轿车",
+   "obtain": "固定刷出点：Belville（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -1399,
+   "gy": 3046,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Glitterbomb APOC",
+   "nameZh": "Glitterbomb APOC（特别版，保留英文）",
+   "type": "特别版-轿跑",
+   "obtain": "固定刷出点：Belville（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -1467,
+   "gy": 2744,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Gator Shack Bison",
+   "nameZh": "Gator Shack Bison（特别版，保留英文）",
+   "type": "特别版-皮卡",
+   "obtain": "固定刷出点：Mariana County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -5584,
+   "gy": -1411,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Queen Bee Paragon",
+   "nameZh": "Queen Bee Paragon（特别版，保留英文）",
+   "type": "特别版-轿跑",
+   "obtain": "固定刷出点：Vinewood Beach（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 775,
+   "gy": 3553,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Cotton Candy Devanity",
+   "nameZh": "Cotton Candy Devanity（特别版，保留英文）",
+   "type": "特别版-肌肉车",
+   "obtain": "固定刷出点：Vinewood Beach（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": 813,
+   "gy": 3506,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Flamingo Bobcat",
+   "nameZh": "Flamingo Bobcat（特别版，保留英文）",
+   "type": "特别版-皮卡",
+   "obtain": "固定刷出点：Belpoint（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -7946,
+   "gy": -554,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "Searing Zombie Bobber",
+   "nameZh": "Searing Zombie Bobber（特别版，保留英文）",
+   "type": "特别版-摩托车",
+   "obtain": "固定刷出点：Leonard County（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -1179,
+   "gy": 3741,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  },
+  {
+   "nameEn": "DriveShaft Youga",
+   "nameZh": "DriveShaft Youga（特别版，保留英文）",
+   "type": "特别版-厢式车",
+   "obtain": "固定刷出点：Millport（GTA6Help/GTAVIMap坐标）",
+   "price": null,
+   "gx": -1028,
+   "gy": 6382,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/standout-vehicles/"
+  }
+ ],
+ "weapons": [
+  {
+   "nameEn": "Scorpio Nipper .38",
+   "nameZh": "Scorpio Nipper .38（紧凑手枪）",
+   "type": "紧凑手枪",
+   "obtain": "Ammu-Nation购买；Key Lento屋顶有免费拾取（lootmapped）",
+   "price": "$550",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Girardi ES9",
+   "nameZh": "Girardi ES9（军用手枪）",
+   "type": "军用手枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$700",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Klose K17",
+   "nameZh": "Klose K17（勤务手枪）",
+   "type": "勤务手枪",
+   "obtain": "Ammu-Nation购买；终极版含Lucia雕花版",
+   "price": "$975",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Duke 1922",
+   "nameZh": "Duke 1922（重型手枪(.45)）",
+   "type": "重型手枪(.45)",
+   "obtain": "Ammu-Nation购买，需银行账户",
+   "price": "$1,050",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Girardi ES18",
+   "nameZh": "Girardi ES18（点射手枪）",
+   "type": "点射手枪",
+   "obtain": "仅Expanded级枪店（6家）",
+   "price": "$1,550",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Klose K17 MCD",
+   "nameZh": "Klose K17 MCD（自动手枪）",
+   "type": "自动手枪",
+   "obtain": "仅Expanded级枪店",
+   "price": "$1,700",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Schlamm DRX",
+   "nameZh": "Schlamm DRX（战术手枪）",
+   "type": "战术手枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$2,100",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Fairview Kalinga .50",
+   "nameZh": "Fairview Kalinga .50（重型手枪）",
+   "type": "重型手枪",
+   "obtain": "仅Expanded级枪店；Hamlet附近帮派仓库有免费拾取",
+   "price": "$3,100",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hawk & Little .38",
+   "nameZh": "Hawk & Little .38（双动左轮）",
+   "type": "双动左轮",
+   "obtain": "Ammu-Nation购买",
+   "price": "$1,075",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Duke Mustang .357",
+   "nameZh": "Duke Mustang .357（左轮）",
+   "type": "左轮",
+   "obtain": "Ammu-Nation购买",
+   "price": "$1,800",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Wortham WCR1",
+   "nameZh": "Wortham WCR1（紧凑左轮）",
+   "type": "紧凑左轮",
+   "obtain": "Ammu-Nation购买（先在该店买过其他枪后解锁）；Key Lento的Wonder Whale附近免费拾取",
+   "price": "$600",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Scorpio Akulus",
+   "nameZh": "Scorpio Akulus（重型左轮）",
+   "type": "重型左轮",
+   "obtain": "Expanded或Hunting级枪店",
+   "price": "$3,000",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hawk & Little Morgan",
+   "nameZh": "Hawk & Little Morgan（左轮（双持））",
+   "type": "左轮（双持）",
+   "obtain": "终极版专属：第2章起在Ammu-Nation武器柜领取Jason/Lucia各一把，不出售",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Wortham W-10",
+   "nameZh": "Wortham W-10（微型冲锋枪）",
+   "type": "微型冲锋枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$825",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Zhang Wu Type 9",
+   "nameZh": "Zhang Wu Type 9（冲锋手枪）",
+   "type": "冲锋手枪",
+   "obtain": "Ammu-Nation购买；Hamlet仓库免费拾取",
+   "price": "$1,100",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "BZI Vatra",
+   "nameZh": "BZI Vatra（重型冲锋枪）",
+   "type": "重型冲锋枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$1,200",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Deever Tech DSG",
+   "nameZh": "Deever Tech DSG（点射冲锋枪）",
+   "type": "点射冲锋枪",
+   "obtain": "Ammu-Nation购买（先买过其他枪后解锁）",
+   "price": "$1,350–$1,950（来源分歧）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Schlamm DW-9",
+   "nameZh": "Schlamm DW-9（战斗冲锋枪）",
+   "type": "战斗冲锋枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$1,750",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Vom Feuer VF5",
+   "nameZh": "Vom Feuer VF5（军用冲锋枪）",
+   "type": "军用冲锋枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$2,325",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Vom Feuer VF5C",
+   "nameZh": "Vom Feuer VF5C（紧凑冲锋枪）",
+   "type": "紧凑冲锋枪",
+   "obtain": "仅Expanded级枪店",
+   "price": "$2,600",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "AdB PD-90",
+   "nameZh": "AdB PD-90（冲锋枪）",
+   "type": "冲锋枪",
+   "obtain": "仅Expanded级枪店（个别来源写作PD-80）",
+   "price": "$3,350",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Fortune & Son Moreland 850",
+   "nameZh": "Fortune & Son Moreland 850（泵动霰弹枪）",
+   "type": "泵动霰弹枪",
+   "obtain": "Ammu-Nation购买；第1章Gear Up期间Chuck's Tackle & Shot折扣（有来源称$350）",
+   "price": "$700",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Fortune & Son Gorse 425",
+   "nameZh": "Fortune & Son Gorse 425（短管泵动霰弹枪）",
+   "type": "短管泵动霰弹枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$850",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Shrewsbury Drifter",
+   "nameZh": "Shrewsbury Drifter（双管霰弹枪）",
+   "type": "双管霰弹枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$1,150",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Shrewsbury Hobo",
+   "nameZh": "Shrewsbury Hobo（锯短双管霰弹枪）",
+   "type": "锯短双管霰弹枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$1,325",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Mason & Keen Longshot",
+   "nameZh": "Mason & Keen Longshot（运动霰弹枪）",
+   "type": "运动霰弹枪",
+   "obtain": "Ammu-Nation购买（先买过其他枪后解锁）",
+   "price": "$1,425",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Mason & Keen Shortstraw",
+   "nameZh": "Mason & Keen Shortstraw（运动锯短霰弹枪）",
+   "type": "运动锯短霰弹枪",
+   "obtain": "Ammu-Nation购买（先买过其他枪后解锁）",
+   "price": "$1,625",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Girardi AZ1200",
+   "nameZh": "Girardi AZ1200（半自动霰弹枪）",
+   "type": "半自动霰弹枪",
+   "obtain": "Ammu-Nation购买（先买过其他枪后解锁）",
+   "price": "$2,300",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Girardi Verro",
+   "nameZh": "Girardi Verro（短管半自动霰弹枪）",
+   "type": "短管半自动霰弹枪",
+   "obtain": "Ammu-Nation购买（先买过其他枪后解锁）",
+   "price": "$2,700",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Girardi Super400",
+   "nameZh": "Girardi Super400（重型霰弹枪）",
+   "type": "重型霰弹枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$2,825",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Kozlov KVGA-12",
+   "nameZh": "Kozlov KVGA-12（自动霰弹枪）",
+   "type": "自动霰弹枪",
+   "obtain": "仅Expanded级枪店",
+   "price": "$3,650",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Goodwin Comshot 12",
+   "nameZh": "Goodwin Comshot 12（战斗霰弹枪）",
+   "type": "战斗霰弹枪",
+   "obtain": "仅Expanded级枪店；Key Lento有免费的Unpacked Comshot 12",
+   "price": "$3,825",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Duke 556",
+   "nameZh": "Duke 556（卡宾枪/突击步枪）",
+   "type": "卡宾枪/突击步枪",
+   "obtain": "Ammu-Nation（含Chuck's）购买，开银行账户后；Hamlet仓库免费拾取",
+   "price": "$1,450",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Kozlov KZ-59",
+   "nameZh": "Kozlov KZ-59（突击步枪）",
+   "type": "突击步枪",
+   "obtain": "Ammu-Nation购买（先买过其他枪后解锁）",
+   "price": "$1,250",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Kozlov Hind",
+   "nameZh": "Kozlov Hind（紧凑突击步枪）",
+   "type": "紧凑突击步枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$1,700",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hillinger Heathen",
+   "nameZh": "Hillinger Heathen（点射无托步枪）",
+   "type": "点射无托步枪",
+   "obtain": "仅Expanded级枪店",
+   "price": "$2,450",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "AdB FRA",
+   "nameZh": "AdB FRA（战斗步枪）",
+   "type": "战斗步枪",
+   "obtain": "Ammu-Nation购买（先买过其他枪后解锁）",
+   "price": "$2,900",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Vom Feuer VF-G1",
+   "nameZh": "Vom Feuer VF-G1（突击步枪）",
+   "type": "突击步枪",
+   "obtain": "仅Expanded级枪店",
+   "price": "$3,700",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hawk & Little Mediator",
+   "nameZh": "Hawk & Little Mediator（半自动战术步枪）",
+   "type": "半自动战术步枪",
+   "obtain": "Ammu-Nation购买；Gear Up期间Chuck's折扣",
+   "price": "$900",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Wortham W-14",
+   "nameZh": "Wortham W-14（半自动战斗步枪）",
+   "type": "半自动战斗步枪",
+   "obtain": "Ammu-Nation购买",
+   "price": "$1,400",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hillinger M306",
+   "nameZh": "Hillinger M306（半自动战术步枪）",
+   "type": "半自动战术步枪",
+   "obtain": "Expanded/Hunting级枪店（先买过其他枪后解锁）",
+   "price": "$2,375",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hillinger M306 TMR",
+   "nameZh": "Hillinger M306 TMR（战术步枪）",
+   "type": "战术步枪",
+   "obtain": "两处射击场全部课程金牌解锁（Griffin Shooting Range+Rodgers Ranch）",
+   "price": "$2,550（标价）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Wortham W-22",
+   "nameZh": "Wortham W-22（小猎物步枪）",
+   "type": "小猎物步枪",
+   "obtain": "Hunting级枪店；Bret Vogel首个Target Deck后赠送",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Fortune & Son Laird 350",
+   "nameZh": "Fortune & Son Laird 350（栓动运动步枪/狙击）",
+   "type": "栓动运动步枪/狙击",
+   "obtain": "Chuck's、Hunting级及全部Expanded级枪店",
+   "price": "$950",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Shrewsbury SM-69",
+   "nameZh": "Shrewsbury SM-69（栓动猎枪/狙击）",
+   "type": "栓动猎枪/狙击",
+   "obtain": "Expanded/Hunting级枪店（先买过其他枪后解锁）",
+   "price": "$1,850",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Shrewsbury SMS-01",
+   "nameZh": "Shrewsbury SMS-01（高级狙击步枪）",
+   "type": "高级狙击步枪",
+   "obtain": "Bret Vogel第9个狩猎任务后（任务线第2章开启）",
+   "price": "$2,150",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Fairview FF-SR",
+   "nameZh": "Fairview FF-SR（栓动狙击步枪）",
+   "type": "栓动狙击步枪",
+   "obtain": "仅Expanded级枪店",
+   "price": "$2,950",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Fairview FF-50",
+   "nameZh": "Fairview FF-50（半自动狙击步枪）",
+   "type": "半自动狙击步枪",
+   "obtain": "仅Expanded级枪店",
+   "price": "$3,975",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "AdB M350",
+   "nameZh": "AdB M350（轻机枪）",
+   "type": "轻机枪",
+   "obtain": "仅Expanded级枪店",
+   "price": "$10,000",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Goodwin LMG 6",
+   "nameZh": "Goodwin LMG 6（轻机枪）",
+   "type": "轻机枪",
+   "obtain": "仅Expanded级枪店；Port Vice City码头有免费Mercenary LMG 6变体",
+   "price": "$15,250（仅KeenGamer一家）",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hillinger Boomer",
+   "nameZh": "Hillinger Boomer（单发榴弹发射器）",
+   "type": "单发榴弹发射器",
+   "obtain": "仅Expanded级枪店",
+   "price": "$12,000",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Deever Tech GLR40",
+   "nameZh": "Deever Tech GLR40（转轮榴弹发射器）",
+   "type": "转轮榴弹发射器",
+   "obtain": "仅Expanded级枪店；Tequesta的Sunrise Motel车库免费拾取",
+   "price": "$15,500",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hauners H-AT",
+   "nameZh": "Hauners H-AT（单发火箭筒）",
+   "type": "单发火箭筒",
+   "obtain": "仅Expanded级枪店；Griffin Shooting Range西南扣押场RV地堡免费拾取",
+   "price": "$16,000",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Baseball Bat",
+   "nameZh": "Baseball Bat（近战-棒球棍）",
+   "type": "近战-棒球棍",
+   "obtain": "世界拾取，如Key Lento海滨甲板",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Brass Knuckles",
+   "nameZh": "Brass Knuckles（近战-指虎）",
+   "type": "近战-指虎",
+   "obtain": "Ammu-Nation购买",
+   "price": "$95",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Hammer",
+   "nameZh": "Hammer（近战-锤子）",
+   "type": "近战-锤子",
+   "obtain": "世界拾取，如工具存放区",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Golf Club",
+   "nameZh": "Golf Club（近战-高尔夫球杆）",
+   "type": "近战-高尔夫球杆",
+   "obtain": "世界拾取，Key Lento高尔夫练习区门廊下",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Knife",
+   "nameZh": "Knife（近战-刀）",
+   "type": "近战-刀",
+   "obtain": "Ammu-Nation售多种刀型（价格随型）；世界亦可拾取",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Heavy-Duty Blade",
+   "nameZh": "Heavy-Duty Blade（近战-重型刃具）",
+   "type": "近战-重型刃具",
+   "obtain": "来源未注明获取方式",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Wrench",
+   "nameZh": "Wrench（近战-扳手）",
+   "type": "近战-扳手",
+   "obtain": "世界拾取，Key Lento一带",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Pool Cue",
+   "nameZh": "Pool Cue（近战-台球杆）",
+   "type": "近战-台球杆",
+   "obtain": "来源未注明获取方式",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Switchblade",
+   "nameZh": "Switchblade（近战-弹簧刀）",
+   "type": "近战-弹簧刀",
+   "obtain": "Ammu-Nation购买",
+   "price": "$290",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Flash Grenade",
+   "nameZh": "Flash Grenade（投掷-闪光弹）",
+   "type": "投掷-闪光弹",
+   "obtain": "Ammu-Nation爆炸物货架（价格未公布）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Frag Grenade",
+   "nameZh": "Frag Grenade（投掷-破片手雷）",
+   "type": "投掷-破片手雷",
+   "obtain": "Ammu-Nation购买",
+   "price": "$140",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Molotov",
+   "nameZh": "Molotov（投掷-燃烧瓶）",
+   "type": "投掷-燃烧瓶",
+   "obtain": "Ammu-Nation爆炸物货架（价格未公布）",
+   "price": null,
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  },
+  {
+   "nameEn": "Sticky Bomb",
+   "nameZh": "Sticky Bomb（投掷-黏性炸弹）",
+   "type": "投掷-黏性炸弹",
+   "obtain": "Ammu-Nation购买",
+   "price": "$185",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://sixshore.com/gta-6/weapons/"
+  }
+ ],
+ "trophies": [
+  {
+   "nameEn": "Vice Got a Price!",
+   "nameZh": "罪恶有价！（白金）",
+   "condition": "获得其他全部奖杯",
+   "missable": false,
+   "note": "白金；Xbox为0G Mythic成就；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "A Long Road",
+   "nameZh": "漫漫长路（金）",
+   "condition": "达成100%完成度",
+   "missable": false,
+   "note": "金杯；最难/最耗时；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "You Gotta Know When to Get Off",
+   "nameZh": "见好就收（金）",
+   "condition": "完成第5章（主线通关）",
+   "missable": false,
+   "note": "金杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Cunning Stunts",
+   "nameZh": "特技高手（银）",
+   "condition": "完成250个特技",
+   "missable": false,
+   "note": "银杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "The Shootist",
+   "nameZh": "神枪手（银）",
+   "condition": "射击场全部挑战金牌",
+   "missable": false,
+   "note": "银杯；两处射击场共12课程；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Strangers & Freaks",
+   "nameZh": "陌生人与怪人（银）",
+   "condition": "完成8条陌生人任务线",
+   "missable": false,
+   "note": "银杯；PowerPyx列9条计入（Kirk/Kyle/Alvan/Yago/Pilot Pete/Dr. Merle/Freddie/Papa Audacity/Dodos Rising），任8条即可，GTABase只认前8条；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Don't Touch My Deck",
+   "nameZh": "别碰我的牌组（银）",
+   "condition": "集齐3套收藏卡",
+   "missable": false,
+   "note": "银杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "You WAiNKer!",
+   "nameZh": "扫描达人（银）",
+   "condition": "用WAiNK扫描100个地点",
+   "missable": false,
+   "note": "银杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Maximum Withdrawal",
+   "nameZh": "最大提款（银）",
+   "condition": "抢劫5座银行金库并逃脱",
+   "missable": false,
+   "note": "银杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Master of None",
+   "nameZh": "样样通（铜）",
+   "condition": "每种活动类型都尝试一次",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Top Fun",
+   "nameZh": "顶级乐趣（铜）",
+   "condition": "每个地点的Top Fun无人机竞速都获胜",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Earn Cash, Not Kudos",
+   "nameZh": "赚钱不要夸（铜）",
+   "condition": "赢得20场不同竞速",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Baited My Tackle",
+   "nameZh": "上钩了（铜）",
+   "condition": "钓鱼挑战中击败Cal",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Stick Fiddler",
+   "nameZh": "摇杆玩家（铜）",
+   "condition": "完成一款街机游戏",
+   "missable": false,
+   "note": "铜杯；四款视频游戏之一，三款在家中电视；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Positive Mental Attitude",
+   "nameZh": "积极心态（铜）",
+   "condition": "在Leonida每个冥想点冥想",
+   "missable": false,
+   "note": "铜杯；18个冥想点/10处地点（PowerPyx），100%需15/18；第1章阳台冥想经PowerPyx确认非必需，GTABase曾标可能错过——保险起见第1章答应Lucia冥想；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "One Last Thing",
+   "nameZh": "最后一件事（铜）",
+   "condition": "完成50个挑战",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Hot Together",
+   "nameZh": "一起火热（铜）",
+   "condition": "与搭档一起摆脱4星通缉",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Retail Therapy",
+   "nameZh": "零售疗法（铜）",
+   "condition": "与搭档在通缉未消时连抢3家商店",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Whip It Good",
+   "nameZh": "车轮滚滚（铜）",
+   "condition": "发现100辆载具",
+   "missable": false,
+   "note": "铜杯；进入或扫描计入；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Gunslinger",
+   "nameZh": "枪手（铜）",
+   "condition": "一次战斗专注（Combat Focus）中击倒5名敌人",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Sneakthief",
+   "nameZh": "潜行小偷（铜）",
+   "condition": "不被发现地抢劫一家珠宝店",
+   "missable": false,
+   "note": "铜杯；用Snap Gun开后门；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "A Classic Blitz Play",
+   "nameZh": "经典闪电战（铜）",
+   "condition": "抢劫运钞车并逃脱",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "The Goodtime State",
+   "nameZh": "欢乐之州（铜）",
+   "condition": "探索整个Leonida（清除地图迷雾）",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Pest Control",
+   "nameZh": "害虫防治（铜）",
+   "condition": "抢劫每个帮派各一处非法据点",
+   "missable": false,
+   "note": "铜杯；共9个帮派；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Dime on the Dollar",
+   "nameZh": "一毛对一元（铜）",
+   "condition": "通过联系人洗白$250,000标记钞票",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Treat Yo Self",
+   "nameZh": "犒劳自己（铜）",
+   "condition": "在全部商店累计消费$100,000",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Little Boxes",
+   "nameZh": "小盒子（铜）",
+   "condition": "买下Vice City Real Estate app全部8座车库",
+   "missable": false,
+   "note": "铜杯；合计$200,000，BuckMe Gold折后$160,000；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "On the Spot",
+   "nameZh": "随叫随到（铜）",
+   "condition": "用Scooter Bros app登记10辆载具",
+   "missable": false,
+   "note": "铜杯；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Just Like Paradise",
+   "nameZh": "宛若天堂（铜）",
+   "condition": "完成Gone Fishing",
+   "missable": false,
+   "note": "铜杯，隐藏；第1章首个主线；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Paradise Lost",
+   "nameZh": "失乐园（铜）",
+   "condition": "完成第1章",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "T**s Ass Drug Money",
+   "nameZh": "毒资滚滚（铜）",
+   "condition": "完成第2章",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Vice City, Baby!",
+   "nameZh": "罪恶都市，宝贝！（铜）",
+   "condition": "完成第3章",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Top Of The World, Ma",
+   "nameZh": "世界之巅，妈妈（铜）",
+   "condition": "完成第4章",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Trust",
+   "nameZh": "信任（铜）",
+   "condition": "完成Breakfast Run",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Break the Bank",
+   "nameZh": "攻破银行（铜）",
+   "condition": "完成The Cartel Heist",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Family Matters",
+   "nameZh": "家庭事务（铜）",
+   "condition": "完成Child's Play",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "DWNFALL",
+   "nameZh": "坠落（铜）",
+   "condition": "完成Headliners",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Hi-Jacked",
+   "nameZh": "劫机（铜）",
+   "condition": "完成VCIA Takedown",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Snow Storm",
+   "nameZh": "暴风雪（铜）",
+   "condition": "完成Operation Savage Glory",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Road to Rehabilitation",
+   "nameZh": "康复之路（铜）",
+   "condition": "完成Andy的最后一个任务",
+   "missable": false,
+   "note": "铜杯，隐藏；支线角色线；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "This Was No Boat Accident",
+   "nameZh": "这不是船祸（铜）",
+   "condition": "完成Kenton的最后一个任务",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "The Lone Rider",
+   "nameZh": "独行骑士（铜）",
+   "condition": "完成Billy的最后一个任务",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Supply & Demand",
+   "nameZh": "供需（铜）",
+   "condition": "完成Randy的最后一个任务",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Spin On This!",
+   "nameZh": "转起来！（铜）",
+   "condition": "完成Tyrone的最后一个任务",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Fair Game",
+   "nameZh": "公平猎物（铜）",
+   "condition": "为Bret猎杀一只独特动物：Target Deck 13-15的Snapmatic Panther/Coyote/White Fox任一",
+   "missable": false,
+   "note": "铜杯，隐藏；Jason专属线，第2章Coffee Break后开启；捷径：提前猎其他Snapmatic独特动物拍照叫Bret回收亦可；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Catch Me If You Can",
+   "nameZh": "有本事来抓我（铜）",
+   "condition": "偷VCIA登机桥旁客机起飞并飞离机场至少1km",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Challenging Tank",
+   "nameZh": "挑战坦克（铜）",
+   "condition": "在Mile Zero Air Station偷一辆坦克并用它射击敌人",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "In The Beginning...",
+   "nameZh": "太初有道…（铜）",
+   "condition": "在Ocean Beach的Ocean View屋顶酒吧买一杯Apple Martini并在吧台旁喝下",
+   "missable": false,
+   "note": "铜杯，隐藏；社区报告触发，GTABase曾标未确认；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Capital Offense",
+   "nameZh": "死罪（铜）",
+   "condition": "拿到克隆钥匙后把Vice City南部展厅的蓝色Banshee开穿橱窗",
+   "missable": false,
+   "note": "铜杯，隐藏；仅该车有效，解锁略延迟；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Let's Go Bowling",
+   "nameZh": "去打保龄球吧（铜）",
+   "condition": "抢Kingpin Bowling（Port Gellhorn）：拿齐3件贵重物（手表、Gutterball Moreland 850霰弹枪、保险柜密码0300）并摆脱警察",
+   "missable": false,
+   "note": "铜杯，隐藏；第2章开启，据点会刷新；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Personal Best",
+   "nameZh": "个人最佳（铜）",
+   "condition": "Jason与Lucia力量同时满级",
+   "missable": false,
+   "note": "铜杯，隐藏；第2章Coffee Break后在健身俱乐部一起训练；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Actions Speak Louder",
+   "nameZh": "行动胜于言语（铜）",
+   "condition": "做出500个影响犯罪档案的行动",
+   "missable": false,
+   "note": "铜杯，隐藏；进度显示在奖杯列表，通常自然解锁；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Bad Luck, I Guess",
+   "nameZh": "算我倒霉吧（铜）",
+   "condition": "第3章Credit Check后以Lucia单人再抢Little Cuba Payday Loans，清空3个钱柜并徒步逃脱",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "The Truth Is Out There",
+   "nameZh": "真相在外（铜）",
+   "condition": "夜间2点后独自在Kelly County的Starlet Motel西北公路找到闪灯汽车，循迹入林帮女子回到车边",
+   "missable": false,
+   "note": "铜杯，隐藏；Push Square路线略不同（南部海滩遇Bud）；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  },
+  {
+   "nameEn": "Ten Pin",
+   "nameZh": "十瓶全倒（铜）",
+   "condition": "骑任意摩托60秒内踢倒10名行人",
+   "missable": false,
+   "note": "铜杯，隐藏；全单人、无难度要求，作弊期间禁用奖杯与存档（PowerPyx）",
+   "source": "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden"
+  }
+ ],
+ "properties": [
+  {
+   "nameEn": "Mitchell Auto Center",
+   "nameZh": "Mitchell汽车中心车库（可购）",
+   "type": "房产",
+   "price": "$5,000原价/$4,000 BuckMe Gold折后",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Kelly County，Port Gellhorn以东；第2章Daily Driver后Vice City Real Estate app购买，1车位",
+   "gx": -5449,
+   "gy": 3594,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Persistence Road Garage",
+   "nameZh": "Persistence路车库（可购）",
+   "type": "房产",
+   "price": "$9,500/$7,600折后",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Leonard County，Belville以西；1车位",
+   "gx": -1709,
+   "gy": 2634,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "7th Avenue Garage",
+   "nameZh": "第七大道车库（可购）",
+   "type": "房产",
+   "price": "$15,000/$12,000折后",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Salton，Vice City机场以东（Vice-Dale County）；1车位",
+   "gx": -1407,
+   "gy": -698,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Store n' Bolt",
+   "nameZh": "Store n' Bolt车库（可购）",
+   "type": "房产",
+   "price": "$21,000/$16,800折后",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Ambrosia北部，大纪念碑附近；1车位",
+   "gx": -2920,
+   "gy": 4216,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Wyatt Motors",
+   "nameZh": "Wyatt Motors车库（可购）",
+   "type": "房产",
+   "price": "$27,000/$21,600折后（Beebom正文曾作$21,500，其表格与PowerPyx为$21,600）",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Ambrosia中部，Pay 'n' Spray旁；1车位",
+   "gx": -2681,
+   "gy": 4033,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Vela Rota Drive Garage",
+   "nameZh": "Vela Rota路车库（可购）",
+   "type": "房产",
+   "price": "$30,000/$24,000折后",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Capri（Mariana County）；1车位",
+   "gx": -6836,
+   "gy": 17,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Bonita Court Garage",
+   "nameZh": "Bonita Court车库（可购）",
+   "type": "房产",
+   "price": "$42,500/$34,000折后",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Vice Beach的Washington Island；1车位",
+   "gx": 1511,
+   "gy": 2053,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Atlantic Court Garage",
+   "nameZh": "Atlantic Court车库（可购）",
+   "type": "房产",
+   "price": "$50,000/$40,000折后",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Ocean Beach，Y Hotel以南；1车位；8座全购解锁Little Boxes奖杯，合计$200,000/折后$160,000",
+   "gx": 1825,
+   "gy": 1021,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Port Gellhorn Station Garage",
+   "nameZh": "Port Gellhorn车站车库（剧情免费）",
+   "type": "房产",
+   "price": "免费",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Port Gellhorn，Kelly County；第2章Daily Driver赠予，1车位",
+   "gx": -6626,
+   "gy": 3655,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Thompson Court Garage",
+   "nameZh": "Thompson Court车库（剧情免费）",
+   "type": "房产",
+   "price": "免费",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Ocean Beach，Vice Beach；第4章Company Cars赠予，2车位",
+   "gx": 1655,
+   "gy": 443,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "NE 15th Street Garage",
+   "nameZh": "东北15街车库（剧情免费）",
+   "type": "房产",
+   "price": "免费",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Stockyard，Vice City；第5章Operation Savage Glory赠予，2车位",
+   "gx": -343,
+   "gy": 1709,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Pegassi Residences Garage",
+   "nameZh": "Pegassi Residences车库（剧情免费）",
+   "type": "房产",
+   "price": "免费",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Tequesta Retreat，Vice City；第5章Operation Savage Glory赠予，3车位",
+   "gx": -3,
+   "gy": -1002,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Paradise Garage",
+   "nameZh": "Paradise车库（终极版）",
+   "type": "房产",
+   "price": "终极版附带",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Watson Bay；含武器柜与赃物投放点",
+   "gx": -3989,
+   "gy": -3006,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Shore Court Garage",
+   "nameZh": "Shore Court车库（Vintage Vice City Pack）",
+   "type": "房产",
+   "price": "版本包附带",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Vice Beach；含武器柜与赃物投放点",
+   "gx": 1951,
+   "gy": 862,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Southside Storage",
+   "nameZh": "Southside Storage车库（奖励）",
+   "type": "房产",
+   "price": "免费（奖励）",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Southside，Vice City；集齐5幅1010壁画奖励（PowerPyx）",
+   "gx": -1411,
+   "gy": -1281,
+   "precision": "exact",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/ ; https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Domestic Timbers",
+   "nameZh": "Domestic Timbers车库（状态未注明）",
+   "type": "房产",
+   "price": null,
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Vice City；GTA6Help地图21座车库之一，来源未注明可购/剧情归属",
+   "gx": -1820,
+   "gy": 442,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Caledonia Boulevard Garage",
+   "nameZh": "Caledonia大道车库（状态未注明）",
+   "type": "房产",
+   "price": null,
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Vice City；来源未注明可购/剧情归属",
+   "gx": -671,
+   "gy": 1386,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Diablo Roofing",
+   "nameZh": "Diablo Roofing车库（状态未注明）",
+   "type": "房产",
+   "price": null,
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Vice City；来源未注明可购/剧情归属",
+   "gx": -1365,
+   "gy": -378,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Del Rio Boulevard Garage",
+   "nameZh": "Del Rio大道车库（状态未注明）",
+   "type": "房产",
+   "price": null,
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Vice City；来源未注明可购/剧情归属",
+   "gx": -978,
+   "gy": 1382,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "McClane Garage",
+   "nameZh": "McClane车库（状态未注明）",
+   "type": "房产",
+   "price": null,
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Hamlet一带；来源未注明可购/剧情归属",
+   "gx": -2349,
+   "gy": -3426,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Scuttlebutt Drive Garage",
+   "nameZh": "Scuttlebutt路车库（状态未注明）",
+   "type": "房产",
+   "price": null,
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Key Lento一带；来源未注明可购/剧情归属",
+   "gx": -2327,
+   "gy": -5702,
+   "precision": "exact",
+   "source": "https://gta6help.com/map/garages/"
+  },
+  {
+   "nameEn": "Jason's House",
+   "nameZh": "Jason的家（第1章安全屋）",
+   "type": "房产",
+   "price": "剧情赠予，不可购买",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Key Lento，Leonida Keys；游戏开始入住，第1章末离开",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/"
+  },
+  {
+   "nameEn": "Starlet Motel",
+   "nameZh": "Starlet汽车旅馆（第2章安全屋）",
+   "type": "房产",
+   "price": "剧情赠予，不可购买",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Port Gellhorn，Kelly County；第2章开始入住",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/"
+  },
+  {
+   "nameEn": "Bayside Apartments",
+   "nameZh": "Bayside公寓（第3章安全屋）",
+   "type": "房产",
+   "price": "剧情赠予，不可购买",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Bayside，Vice City；第3章Welcome to Vice City获得，有顶停车场标记车位",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/"
+  },
+  {
+   "nameEn": "The Y Hotel Room 701",
+   "nameZh": "Y酒店701房（第4章安全屋）",
+   "type": "房产",
+   "price": "剧情赠予，不可购买",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Vice Beach（games.gg）/Washington Beach（Beebom），区域说法分歧；第4章入住",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/"
+  },
+  {
+   "nameEn": "Pegassi Residences",
+   "nameZh": "Pegassi Residences住所（第5章安全屋）",
+   "type": "房产",
+   "price": "剧情赠予，不可购买",
+   "income": "无收益：本作无被动收入，车库/房产不产生租金（多源一致）",
+   "loc": "Tequesta Retreat（games.gg）/South Vice City（Beebom），区域说法分歧；第5章入住，附3车位储藏车库",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://gta6help.com/properties/first-safehouse-guide/"
+  },
+  {
+   "nameEn": "Jack of Hearts",
+   "nameZh": "Jack of Hearts俱乐部（Boobie Ike产业）",
+   "type": "生意",
+   "price": "不可购买",
+   "income": "无收益：NPC产业，玩家不能收购/经营",
+   "loc": "Vice City；Boobie Ike的脱衣舞俱乐部",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://vicesoluce.com/actus/gta-6-properties-businesses-list-can-you-buy-proprietes-commerces"
+  },
+  {
+   "nameEn": "Only Raw Records",
+   "nameZh": "Only Raw Records唱片公司（Boobie Ike产业）",
+   "type": "生意",
+   "price": "不可购买",
+   "income": "无收益：NPC产业，玩家不能收购/经营",
+   "loc": "Vice City；Boobie Ike的唱片厂牌",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://vicesoluce.com/actus/gta-6-properties-businesses-list-can-you-buy-proprietes-commerces"
+  },
+  {
+   "nameEn": "Brian's Boat Yard & Marina",
+   "nameZh": "Brian的船厂码头（Brian Heder产业）",
+   "type": "生意",
+   "price": "不可购买",
+   "income": "无收益：NPC产业，早期收租任务是替Brian收租而非自有收入",
+   "loc": "Leonida Keys",
+   "gx": null,
+   "gy": null,
+   "precision": "none",
+   "source": "https://vicesoluce.com/actus/gta-6-properties-businesses-list-can-you-buy-proprietes-commerces"
+  }
+ ],
+ "catalogMeta": {
+  "sources": [
+   "https://gta6wiki.eu/vehicles/all/ （345辆全表：车型/厂商/类别/上牌卖价/刷出点，汇总gtabase315/game8 296/IGN92/PowerPyx68等）",
+   "https://gta6help.com/map/standout-vehicles/ （69个特别版刷出点游戏坐标，源GTAVIMap/jeanropke，2026-12-07核查）",
+   "https://spoe.ai/gta-6/cars （汽车刷出点/上牌价/追踪器等级，交叉核对）",
+   "https://gta6codebook.com/vehicles/ （273基础型/PowerPyx 557总口径说明）",
+   "https://leonidachronicle.net/bikes-boats-planes （摩托/船/飞机刷出点）",
+   "https://sixshore.com/gta-6/weapons/ （66件标准武器全表，口径PowerPyx/KeenGamer，价格KeenGamer/GTA Boss/OP.GG一致）",
+   "https://lootmapped.com/gta-6/weapons/ （免费拾取点交叉核对）",
+   "https://www.gamesnews.gg/guides/gta-6-trophies-list-platinum-missable-hidden （55奖杯全表，核对GTABase/PowerPyx/Push Square，2026-12-23）",
+   "https://www.pushsquare.com/guides/gta-6-lets-go-bowling-trophy-walkthrough （Let's Go Bowling确名）",
+   "https://gta6help.com/properties/first-safehouse-guide/ （5安全屋+8可购/4剧情车库价格车位，源PowerPyx/Beebom/games.gg）",
+   "https://gta6help.com/map/garages/ （21座车库游戏坐标，源GTAVIMap，2026-11-30核查）",
+   "https://vicesoluce.com/actus/gta-6-properties-businesses-list-can-you-buy-proprietes-commerces （无房产/生意可买结论与8车库原价表）",
+   "https://gta6briefing.com/guides/gta-6-businesses-properties （无生意/无被动收入，价格双口径说明）",
+   "https://www.playnesta.com/zh/games/gta6/guides/gta6-vehicles-guide （中文站交叉核对：Thrax上牌$70,000、车库口径）",
+   "https://gta6help.com/map/data/ （开放数据坐标系说明：x东/y北，游戏米，与软件gx/gy同系）"
+  ],
+  "countsNote": "车辆：本文件389条=345全表（gta6wiki.eu，含基础型+部分特别版）+44条带坐标特别版（GTA6Help 69点中未在345表内者；另21条主表车匹配到精确坐标）。来源总数分歧：PowerPyx 557（277基础+280特别版）、GTABase 599（281特别版）/其数据库曾列317、gta6codebook 273基础型、gtaonlinewiki 175辆汽车、leonidaguide 206有专页/557总。即全图鉴约557-599，本文件收389，未收约168-210多为未逐一核实的特别版涂装变体。上牌价分歧示例：Thrax $70,000(PC Gamer/中文站) vs $100,000(IGN)，已在字段标区间；Zorrusso上牌约$87,400为单一口径。武器：66件标准武器全收（53枪+9近战+4投掷，游戏内Progress口径，100%需任意50）；130件独特变体未收（另册），含变体共196，GTA Boss计207（含刀型/电击枪/鱼叉枪等非图鉴物），GTA6Help武器数据185行。DSG价格$1,350/$1,950分歧已标注；部分店面价约低10%（Chuck's/Zenon's）。奖杯：55全收（1白金2金6银46铜，28隐藏），Xbox同55成就1000G；无可错过（PowerPyx/Push Square），GTABase曾标Positive Mental Attitude可能错过已注。房产：可购仅8车库（原价合计$200,000，BuckMe Gold 8折$160,000；只报折后价的来源为PowerPyx/Beebom口径），无住宅/生意可买、无被动收入（多源一致，含通关后核查）。本文件29条=21地图车库（8可购+4剧情+3版本/奖励+6状态未注明）+5剧情安全屋+3 NPC生意（标注不可购买）。坐标：gx/gy为游戏米（x东y北），与现有data.js同系；exact仅用于GTA6Help/GTAVIMap给出坐标者，其余precision=none且gx/gy=null，未编造。中文名：载具/武器专名保留英文并附中文类别（译名未定），奖杯/房产为译名。",
+  "eliminated": "未收：约168-210辆特别版涂装变体（来源仅给总数280/281与69个带坐标点，逐一名称/位置未核实，不凑数）；130件独特武器变体（非66标准图鉴，待另册）；武器/车辆的交通随机刷出无固定点者坐标留空；6座地图车库（Domestic Timbers等）可购/剧情归属未注明，已收录并标注而非淘汰；GTA+ Crosstown车库无名称/坐标来源，未单列（已在meta提及口径）；传闻/未确认车型（如Sirius、Oceanic）保留并标争议，未淘汰但不应作确证展示。"
+ },
+ "modsSection": {
+  "statusNote": "截至2026-12-29核实：GTA6于2026-11-19仅在PS5/PS5 Pro与Xbox Series X|S发售，Rockstar未公布PC版日期、商店页或配置，主机为封闭系统、无官方mod支持。因此目前不存在可用于官方PC版的画面/载具/地图mod，也不存在能在未破解主机上直接运行的PC修改器、帧率补丁或解锁工具；网上所谓GTA6 PC版、PS5模拟器、修改器、mod菜单、刷钱生成器绝大多数是诈骗或病毒，Huntress于2026-12-10剖析的三条假下载链均投放窃密木马/后门。唯一核实到作者、官方发布页与持续更新记录的单机工具是主机存档编辑器Save Garage。Nexus Mods已于2026-12-16开设GTA6专区并计划PC版Vortex支持与Modathon，但专区目前无mod文件，只是为官方PC版预留。Rockstar 2026-09-10的Mod Guidelines允许合规的离线单机mod，但禁止改剧情、跨作拼地图/资产、未发售平台移植、联机作弊菜单与平台外售卖。切勿下载要求关闭杀毒、粘贴PowerShell命令、输入PSN/Xbox/Rockstar密码或使用带密码压缩包的所谓修改器。",
+  "officialWays": [
+   {
+    "name": "PS Remote Play（自有 PS5 串流到 PC）",
+    "need": "自有 PS5/PS5 Pro 并已装 GTA6、同一 PlayStation 账号、Windows 10 64位/11 PC（7代 Intel Core 或更高、2GB RAM、100MB 空间）、DualSense 手柄 USB 连接；上下行至少 5 Mbps，建议 15 Mbps；主机需开启远程游玩，待机唤醒需开保持联网与网络开机。不需 PS Plus 会员才能串流自有主机（联机等功能另计）。",
+    "desc": "官方合法在 PC 屏幕上玩的方式：游戏仍在你的 PS5 上运行，PC 只接收画面并回传手柄输入，不是 PC 版、不能装 MOD。延迟与画质取决于网络，主机最好有线连接。",
+    "url": "https://www.playstation.com/zh-hans-cn/support/games/playstation-remote-play-on-pc-and-mac/"
+   },
+   {
+    "name": "Xbox Remote Play（自有 Xbox 串流到 PC）",
+    "need": "自有 Xbox Series X|S（已装 GTA6）并开启远程功能、同一 Microsoft/Xbox 账号、Windows 10/11 v22H2+ PC（Xbox 应用或浏览器）、Xbox 无线手柄；官方要求 5GHz Wi-Fi 或移动数据、下载 10 Mbps。主机需开机或睡眠/即时开机状态。Remote Play 本身不另收订阅费，部分游戏/联机可能需 Game Pass。",
+    "desc": "官方合法在 PC 屏幕上玩的方式：游戏在你的 Xbox 上运行并串流到 PC，不是 PC 版、不能装 MOD。微软 2026-11-23 亦以此方式演示从 Series X|S 串流 GTA6 到其他设备。",
+    "url": "https://www.xbox.com/en-US/consoles/remote-play"
+   },
+   {
+    "name": "Xbox Cloud Gaming（Xbox 主机 / 三星电视，非 PC）",
+    "need": "已购买 Xbox 版 GTA6（不在 Game Pass 目录内，须单独买游戏）+ 云游玩时长：Game Pass 含月度云时长，或单独购买云时长，或带广告免费串流；设备限 Xbox One / Series X|S 主机，以及 2021 年起部分三星智能电视（Xbox 应用）；三星电视需蓝牙手柄、建议 20 Mbps 以上（有线或 5GHz Wi-Fi），可用地区/机型因市场而异。",
+    "desc": "注意：这不是 PC 方案。GTA6 云串流目前只到 Xbox 主机与部分三星电视，PC 浏览器、Xbox PC 应用与手机均未开放；云端以 Xbox Series S 画质设置运行。想在 PC 屏幕玩只能用上面的 Xbox Remote Play（需自有主机）。",
+    "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"
+   },
+   {
+    "name": "PS Plus Premium 云串流（PS5 / PlayStation Portal，非 PC）",
+    "need": "PS Plus Premium 会员（Essential/Extra 不含云串流）+ 已购买的数字版 GTA6（不在 PS Plus 目录内，须自购）+ 成人 PlayStation 账号与支持地区；设备为 PS5 或 PlayStation Portal；宽带上下行至少 5 Mbps 才能建会话，Portal 720p 需 7 Mbps、1080p 需 13 Mbps。2026-11-23/24 起商店页标注支持 PS5 与 Portal 云串流（仅 Premium）。",
+    "desc": "注意：这不是 PC 方案，PS5 游戏云串流只到 PS5 与 Portal，PC 端 PS Plus 云串流仅限目录内 PS4/经典游戏，不含 GTA6。Portal 用此方式可不开自家 PS5；无 Premium 时 Portal 只能 Remote Play 自有 PS5。",
+    "url": "https://www.playstation.com/en-fi/ps5-game-cloud-streaming"
+   }
+  ],
+  "ports": [
+   {
+    "name": "VODKA（原版）",
+    "author": "SKUZA（skuza-oss）",
+    "versions": "LarpCity的帧率向独立fork：v0.4.0→v0.7.7（12-17）→v0.8/0.8.1（12-19/21，新增PS5 Pro画质预设、启动器重做、帧率上限120）→v0.9.0（12-21晚公布/12-22发布，帧 pacing与驾驶加载冻结修复）→转自建服务器后v0.9.1、v0.9.2（12-23，DualSense与帧限速），为最终版。",
+    "perf": "预设分Series S/X与PS5 Pro档。作者测RTX 3070 1080p DLSS质量：v0.4.0市中心中位30.4fps（1% low 23.4）、序章47fps；v0.7.7市中心40.3fps、180km/h驾驶36.8fps。PortWatch Lab社区556人归一约29.7fps（RTX4070级、1440p升4K、光追开、无帧生成）。0.9.0称1% low提升约20-25%。均为作者/社区自报，非官方配置。",
+    "status": "已停更：2026-12-22 Take-Two DMCA使GitHub仓库及2441个fork网络被禁（HTTP 451），即0.9.0发布当天；12-24 SKUZA宣布不再开发/维护/分发，官网与社区服务器下线。已装旧版据报仍可运行但无更新支持。",
+    "identify": "真项目均为开源兼容层、不含游戏本体、要求自备主机文件；程序普遍无数字签名（SmartScreen/杀软报警本身不能证真伪），只能核对作者唯一发布渠道与发布页SHA-256。凡承诺完整PC版/解压即玩、带密码压缩包、要求关Defender、粘贴PowerShell命令、刷星新仓库、收费或仿冒域名，均为假冒/木马特征（Huntress 2026-12-10剖析REVSTEALER等窃密链）。原版官方渠道已关闭，此后任何以原版名义的新下载/新站/种子都应按假冒处理。",
+    "risk": "非官方未发售平台移植，违反Rockstar Mod Guidelines；依赖泄露Xbox文件（本体不在包内也不能合法化）；无签名匿名程序、崩溃/显存与驱动风险；停更后假冒窃密包激增。",
+    "url": "https://gtavimaps.com/news/report-take-two-dmca-vodka-gta-6-pc-port-multiplayer-mods/"
+   },
+   {
+    "name": "VODKA Continued（社区续作）",
+    "author": "ClemEsBot1（非原作者、无SKUZA支持）",
+    "versions": "12-22起fork，12-24改名并重编1.x：1.0.2→1.1.0/1.1.1（12-26）→1.1.3稳定版（12-27），1.1.4 beta测试中；四天约25个发布，主打降内存、减冻结、画面修正。",
+    "perf": "1.0.0作者自报RTX 4070 SUPER 1440p DLSS质量平均42.2fps、1% low 29.8fps；PortWatch归一约29.3fps（N卡）/33.2fps（A卡）。1.1.4 beta光追实验单机56→37fps且关帧生成。场景/预设不一，不可与原版直接横比。",
+    "status": "截至12-28/29仍在更新，未见DMCA下架，但随时可能被Take-Two波及；仅GTA Hub与CodeFloe两处为作者自称唯一渠道。",
+    "identify": "真项目均为开源兼容层、不含游戏本体、要求自备主机文件；程序普遍无数字签名（SmartScreen/杀软报警本身不能证真伪），只能核对作者唯一发布渠道与发布页SHA-256。凡承诺完整PC版/解压即玩、带密码压缩包、要求关Defender、粘贴PowerShell命令、刷星新仓库、收费或仿冒域名，均为假冒/木马特征（Huntress 2026-12-10剖析REVSTEALER等窃密链）。特别警惕vodkacontinued.com（12-25注册，作者12-26警告为密码窃取假站）及GitHub同名拷贝仓的Vodka-Continued-Setup.zip（真包名不同、假包含Main.asi挖矿/窃密链，12-28仍有4个拷贝在线）；真发布附SHA256SUMS.txt，哈希不符即假。",
+    "risk": "同原版法律风险；无签名、更新极快未经审计；假站已实证投放Vidar类窃密与XMRig挖矿，误运行须断网并在另一设备改密/注销会话。",
+    "url": "https://gtapcport.org/vodka-continued-gta-6"
+   },
+   {
+    "name": "Leonida（原版）/ Mandy续作",
+    "author": "原版ItsNotRexed；续作ProjectLeonida/Mandy团队（Forgejo）",
+    "versions": "静态重编译路线（Xbox D3D12→Vulkan/SPIR-V）：原版峰值34,254星、10,958提交；11-24被DMCA。续作Mandy 11-23建仓，11-26进世界、11-29可读档/步行/驾驶/存档，12-3 GitHub仓再被DMCA，后转Forgejo，12-29追踪称达Stop 32（菜单→进游戏阶段）。",
+    "perf": "最慢但架构最干净：Mandy 11-29 RTX 4060 Ti 16GB 1440p动态分辨率、帧生成开，站立16-18fps；11-30 RX 6800步行市区14-16fps、驾驶约13fps、开场任务约19fps（Series X预设）。12-29原生Vulkan约4.8-5fps（RTX 3090）、内置d3d12路径16-18fps；Linux/AMD街景间歇约1帧/6秒。无成熟画质预设可言。",
+    "status": "原版已下架（11-24，3007仓网络）；续作在GitHub外低速推进，研究级、不可通关游玩。",
+    "identify": "真项目均为开源兼容层、不含游戏本体、要求自备主机文件；程序普遍无数字签名（SmartScreen/杀软报警本身不能证真伪），只能核对作者唯一发布渠道与发布页SHA-256。凡承诺完整PC版/解压即玩、带密码压缩包、要求关Defender、粘贴PowerShell命令、刷星新仓库、收费或仿冒域名，均为假冒/木马特征（Huntress 2026-12-10剖析REVSTEALER等窃密链）。原版无代币/捐赠钱包，凡借Leonida名义卖币、收费下载或完整包均为假。",
+    "risk": "法律风险同上；性能与几何缺陷明显，NVIDIA/Windows仍有驱动错误；镜像真假难辨。",
+    "url": "https://doesleonidaboot.com/project/leonida-original"
+   },
+   {
+    "name": "VIctory（原版）",
+    "author": "Marvisak（Marvis）",
+    "versions": "多数Windows兼容层fork的源头：11-23公开，Rust层直跑Xbox x86-64代码并重建系统服务；11-24/25报告首启/菜单/存档，12-1被DMCA（约2700仓网络、14,666星）后无原版新版，后续靠VIctory-NVIDIA/Darner、LarpCity、VODKA等fork演进。",
+    "perf": "原版仅菜单30fps、进世界约1fps（1-2秒/帧、画面未打光、远景缺失），单机RX 6700 XT自报；无可用画质预设。其fork才达20-40fps量级，不能把fork帧数算到原版头上。",
+    "status": "已下架停更（12-1 DMCA，HTTP 451），仅具历史/源头意义。",
+    "identify": "真项目均为开源兼容层、不含游戏本体、要求自备主机文件；程序普遍无数字签名（SmartScreen/杀软报警本身不能证真伪），只能核对作者唯一发布渠道与发布页SHA-256。凡承诺完整PC版/解压即玩、带密码压缩包、要求关Defender、粘贴PowerShell命令、刷星新仓库、收费或仿冒域名，均为假冒/木马特征（Huntress 2026-12-10剖析REVSTEALER等窃密链）。现流传VIctory完整包/一键版多为fork改名或整合包冒充，须看具体fork作者与渠道。",
+    "risk": "法律风险同上；原版不可玩，下载所谓原版只增加木马与侵权风险。",
+    "url": "https://doesleonidaboot.com/project/victory"
+   },
+   {
+    "name": "PengVIn",
+    "author": "维护者未公开真实身份（Radicle项目，签名发布；GTAHub镜像署名Panzanella为非官方镜像，勿认作作者）",
+    "versions": "Linux原生Vulkan兼容层（源自Leonida系、GPL-3.0）：0.3.0（DLSS超分/光线重建、Frame Warp、模组支持）→0.3.1（12-21，AppImage、自定义存档、HDR修复）→0.3.2热修（12-24，物理/忙碌场景/加载崩溃）→0.3.3热修（12-26）。Windows明确不支持，NVIDIA仅Nightly预览。",
+    "perf": "PortWatch Lab长期居首：归一34.7-36.8fps（AMD 36.1/NVIDIA 25.6，242人268报）；0.3.3单测RX 7800 XT原生41.1fps、帧生成显示82.3fps。Steam Deck低预设（1024x640、FSR4超性能、低细节、关光追、XeSS帧生成）最高约45fps、市区驾驶约30fps。AMD RDNA2-4最优，RDNA4有神经渲染。",
+    "status": "截至12-28/29活跃，驻Radicle去中心网络（GitHub仓12-20已404），未见DMCA点名，但不在GitHub不等于免疫。",
+    "identify": "真项目均为开源兼容层、不含游戏本体、要求自备主机文件；程序普遍无数字签名（SmartScreen/杀软报警本身不能证真伪），只能核对作者唯一发布渠道与发布页SHA-256。凡承诺完整PC版/解压即玩、带密码压缩包、要求关Defender、粘贴PowerShell命令、刷星新仓库、收费或仿冒域名，均为假冒/木马特征（Huntress 2026-12-10剖析REVSTEALER等窃密链）。真项目只有Linux版且发布经维护者签名、Radicle ID固定；任何PengVIn Windows下载包都不是本项目。",
+    "risk": "法律风险同上；NVIDIA预览可冻机/重启；需AVX2与RDNA2+，自编译门槛高，第三方镜像可能被投毒。",
+    "url": "https://doesleonidaboot.com/project/pengvin"
+   },
+   {
+    "name": "Darner（原VIctory-NVIDIA）",
+    "author": "trustno1-coder团队（GitHub镜像tyr0nsur/Darner）",
+    "versions": "VIctory的NVIDIA向fork，12-1原仓被下架后改名Darner：11-26至30连发22版→v2026.12.04.01（12-5）→12-15/16 GitHub镜像DMCA（451）、Codeberg 404，转GTA Hub→v2026.12.25.01起只剩Native路径（单exe约38MB）→v2026.12.28.01。",
+    "perf": "预设Ultra Performance/Low（Series S 540p）至Max（Series X 4K DLAA+硬件光追）。RTX 5070 1440p DLSS质量开场房间26-30fps、原生1440p路线15.7-18.4fps；12-15版繁忙市区20→27.6fps。RTX 4090 1440p开阔30-45fps、密集市区23-26fps。PortWatch归一27.9fps。帧生成2x（RTX40）至6x（RTX50）为显示帧，原生模拟帧不变；硬件光追约砍半帧。8GB显存只宜Series S 1080p，12GB为Series X/1440p实际门槛。",
+    "status": "截至12-28活跃高频更新，仅GTA Hub为现行渠道；光追仍不稳定，AMD/GTX16未获维护者验证。",
+    "identify": "真项目均为开源兼容层、不含游戏本体、要求自备主机文件；程序普遍无数字签名（SmartScreen/杀软报警本身不能证真伪），只能核对作者唯一发布渠道与发布页SHA-256。凡承诺完整PC版/解压即玩、带密码压缩包、要求关Defender、粘贴PowerShell命令、刷星新仓库、收费或仿冒域名，均为假冒/木马特征（Huntress 2026-12-10剖析REVSTEALER等窃密链）。真发布为单个darner.exe并附SHA-256；整合包、汉化启动器捆绑版与网盘包均非官方。",
+    "risk": "法律风险同上；无签名、需网格着色器/SM6.6、显存与驱动崩溃常见；DLSS5模型等外置文件来源须核对。",
+    "url": "https://doesleonidaboot.com/project/darner"
+   },
+   {
+    "name": "LarpCity（larp / CNF社区版）",
+    "author": "CNF原始源码（commit 1c2a608）+ gamingwithhomie/LarpCity社区维护",
+    "versions": "基于VIctory：12-5建仓（峰值约15,300-17,100星）→统一稳定版v1.3.1→v1.4-rc.1（12-14，513项改动，四平台）→GitHub 12-15/16被DMCA（1600+fork）→转自建Forgejo后v1.4.0稳定版（12-27，Windows N/A/Intel Arc+Linux/Proton）。VODKA即其帧率向fork。",
+    "perf": "官方仅一处发布说明测RTX 3070 Ti中位23.4fps；PortWatch历史归一23.0fps（855人，N卡21.3/A卡24.2/Intel 13.3，Linux 28.3高于Windows 23.4）。个别Linux RTX 3090 Ti Series S预设1080p DLSS+光追中位33-45fps（存档场景差异大）。RTX 4060 Ti无帧生成27.6fps的报道高于同期Darner。需DX12 Ultimate，GTX10/16不支持，8GB显存仍吃紧。",
+    "status": "截至12-29活跃，GitHub已下架、自建服务器续发；v1.4.0未公布新桌面帧数表。",
+    "identify": "真项目均为开源兼容层、不含游戏本体、要求自备主机文件；程序普遍无数字签名（SmartScreen/杀软报警本身不能证真伪），只能核对作者唯一发布渠道与发布页SHA-256。凡承诺完整PC版/解压即玩、带密码压缩包、要求关Defender、粘贴PowerShell命令、刷星新仓库、收费或仿冒域名，均为假冒/木马特征（Huntress 2026-12-10剖析REVSTEALER等窃密链）。13日误发的v1.4.0-rc.1从未官方，持此名包必假/过期；官方包附SHA-256，第三方站拷贝与整合包无关。",
+    "risk": "法律风险同上；首次着色器编译久、内存占用高（约20GB）、长会话/音频与8GB显存问题未清。",
+    "url": "https://doesleonidaboot.com/project/larp"
+   }
+  ],
+  "mods": [
+   {
+    "author": "NotHGM（HGM / George）",
+    "desc": "免费开源（GPL-3.0），有简体中文界面。无需破解主机、不在PS5上安装任何东西：通过PS5自带数据传输把剧情存档传到电脑，改金钱、弹药武器、车库载具与改装、露西亚/杰森服装外观、90项统计、100%完成度清单、时间/生命/护甲等，再传回主机；Xbox版经Windows上的Xbox应用下载/回传云存档。需GarlicSaves账号负责存档解密/重加密。不能解锁奖杯，不能用于线上模式，也不是PC版游戏。",
+    "name": "Save Garage（GTA VI 存档编辑器）",
+    "origin": "国外",
+    "platform": "PS5/PS5 Pro剧情模式（系统软件14.23已测，14.40部分主机传回未完成）；Xbox Series X|S云存档（Windows，需Xbox应用）；编辑器运行于Windows/macOS/Linux",
+    "risk": "可信度高（开源、签名发布、持续更新），但非Rockstar/Sony/Microsoft认可：实验项可能损坏存档，必须先备份原档；存档（含PSN账号ID）会经GarlicSaves解密/重加密；改存档可能违反平台条款，存在账号处罚风险，目前报道未见确切封号案例不等于无风险；只认官方站/GitHub发布，网盘、群文件、付费Pro版均为假冒，曾有假冒工具传播盗号木马。",
+    "type": "主机端存档修改工具（单机剧情）",
+    "url": "https://savegarage.dev/zh-cn",
+    "verified": "官方站savegarage.dev与GitHub仓库NotHGM/save-garage一致：2026-11-24首发，2026-12-29更新至1.70.0，1.30.0起发布签名，官网称官方发布仅在GitHub；Dexerto/VICE等报道及游民星空2026-12-15中文报道均指向同一作者与工具。本次于2026-12-29打开官方站核对版本与功能标注（每项标已测/未测/可能损坏存档）。"
+   }
+  ],
+  "domesticTools": [
+   {
+    "name": "DualCaption（中英双语字幕叠加）",
+    "author": "ttk19-ctrl",
+    "desc": "Windows 11本地OCR识别画面已有字幕并在下方叠加另一语言原句，MIT开源、不改游戏文件、不附台词库（对照表自备/本地生成），v1.9.1仅验证过一种1.0.2.1文件布局；也可用于串流画面。",
+    "risk": "本身不分发泄露文件；但生成对照表若指向泄露本体仍涉侵权来源，且OCR会漏快切对白、无字幕路人对话补不出；只认作者渠道，勿下整合包捆绑版。",
+    "url": "https://gta6x.com/en/mods/dualcaption-gta6-chinese-english-subtitles-888d70"
+   },
+   {
+    "name": "FishSub（实时中文字幕叠加）",
+    "author": "yiiyaahaa（字幕库/引擎上游liusihang的Veyra-LocalizationPlus）",
+    "desc": "抓系统回环音频做本地识别，为电台/歌词/路人/警情叠加中文，MIT显示层、不装模组不改游戏文件；字幕数据库来自上游Veyra-LocalizationPlus。",
+    "risk": "工具本身不含游戏本体，但字幕库源于游戏音频整理、版权归属有争议；上游整包体积大且有时只发网盘，假包/捆绑风险高，警情包等分卷须核SHA-256。",
+    "url": "https://github.com/yiiyaahaa/fishsub"
+   },
+   {
+    "name": "gta6-pc-cn（中文导航文档）/ victory-zh（菜单汉化）",
+    "author": "N21-Dev（导航）；suluojin-ui（victory-zh）",
+    "desc": "前者为仅文档的中文索引（自称不提供本体/破解/二进制），后者为VIctory文档/菜单/字模简体汉化分发；快照停在12-01，生态变化快须复核。",
+    "risk": "导航指向的移植项目本身涉泄露文件与DMCA，汉化依附已下架的VIctory；文档过时可能把人引向假站，只作资讯索引、不作下载依据。",
+    "url": "https://github.com/N21-Dev/gta6-pc-cn"
+   }
+  ],
+  "eliminated": [
+   {
+    "name": "GTA6 PC版安装包 / PS5模拟器 / 帧率解锁补丁（GitHub等散布）",
+    "reason": "假下载/病毒：无官方PC版；Huntress 2026-12-10剖析三条链均为窃密木马、后门或REVSTEALER，特征包括带密码压缩包、要求关闭Defender、粘贴PowerShell命令、刷星仓库。"
+   },
+   {
+    "name": "VODKA / VI-Launcher / Darner / LarpCity / Americas等民间Windows移植启动器及整合包（国内站热传）",
+    "reason": "非官方移植：基于泄露的Xbox v1.0.2.1本体文件，属未发售平台移植，违反Rockstar Mod Guidelines，Take-Two已自2026-11-24起批量DMCA下架GitHub相关仓库（逾万个）；且捆绑本体属盗版分发，不收录、不链接。"
+   },
+   {
+    "name": "ViceHook / ViceMenu、Chiev VI、Kerosene、WorldSmith、Menyoo DX12等移植版菜单",
+    "reason": "只能跑在上述泄露文件移植版上，无官方PC版可依托；随移植版被下架、版本碎片化且来源多为整合包转载，无法核实到面向官方版本的作者发布页与更新记录。"
+   },
+   {
+    "name": "GTA6一修大师修改器（老猫和一修）及3DM/游侠转载版",
+    "reason": "核实不到：仅见内容农场转载文章，无可打开核对的作者官方发布页与版本更新记录；文章自承面向模拟器/兼容层、主机原版不能用，与无官方PC版的现状矛盾，病毒与捆绑风险无法排除。"
+   },
+   {
+    "name": "Project Vice（Dark Space在GTA V里复刻Leonida地图）",
+    "reason": "已下架：2025-03作者因Take-Two版权投诉删除全部官方下载并停更；现流传的均为非官方转载，且属GTA V mod而非GTA6 mod，跨作拼地图亦为2026年新规明令禁止。"
+   },
+   {
+    "name": "Leonida Interactive Map Overlay等ViceHook插件（GitHub）",
+    "reason": "依托非官方移植版ViceHook，作者自述全AI生成、无更新计划；不满足持续更新记录与官方版本适用两项标准。"
+   },
+   {
+    "name": "主机mod菜单 / 刷钱生成器 / 奖杯解锁器 / 存档生成网站",
+    "reason": "诈骗：主机封闭系统无法安装，真实作弊码在游戏内手机输入、无需下载；要求登录PSN/Xbox/Rockstar账号或下载App的均为盗号/木马，Save Garage官方亦明确无破解奖杯解锁器是骗局。"
+   },
+   {
+    "name": "Script Hook VI / OpenIV GTA6版等冒名工具",
+    "reason": "无作者官方发布：Alexander Blade与OpenIV团队均未发布GTA6兼容版，现流传同名文件无可信出处。"
+   },
+   {
+    "name": "假修改器特征识别（收费解锁 / 关杀毒 / 索要账号密码 / 索要验证码）",
+    "reason": "出现任一即按诈骗/木马处理：①收费解锁、付费 Pro 版、扫码付款才给完整功能（官方与正规单机工具不会这样卖 GTA6 修改器）；②要求关闭杀毒/Defender、加白名单或粘贴 PowerShell 命令；③索要在网页/程序里输入 PSN、Xbox、Rockstar、Steam 账号密码；④索要短信/邮箱验证码或扫码登录授权；⑤带密码压缩包、刷星仓库、要求管理员权限反复弹窗。真实作弊码在游戏内手机输入、无需下载；Huntress 2026-12-10 剖析的假下载正是用上述手法投放窃密木马、后门与 REVSTEALER，窃取浏览器密码、会话与加密钱包。已运行可疑程序应断网并在干净设备改密码、开双重验证。"
+   },
+   {
+    "name": "国内210-412GB移植整合包（VikACG等网盘：本体+汉化+修改器+人物替换）",
+    "reason": "涉及泄露本体分发（整包含游戏文件、解压码、网盘分享），且搬运来源不明、无作者签名与哈希可核，木马/捆绑风险高；只记淘汰，不收录不链接。PS5中文语音加载器等需特定固件的实验项目亦未收录：未实测且依附主机破解环境。"
+   }
+  ],
+  "watchlist": [
+   {
+    "name": "Nexus Mods GTA6专区 / Vortex / Modathon",
+    "url": "https://www.nexusmods.com/news/15696",
+    "why": "2026-12-16官方开设GTA6 Hub，明确计划官方PC版后提供Vortex管理器支持并举办Modathon，同时警告勿用泄露文件做的非官方PC移植；PC版一出，这里大概率是首批正规单机mod的集中发布地，目前专区无mod文件。"
+   },
+   {
+    "name": "GTA5-Mods.com（GTA V最大mod库）",
+    "url": "https://m0use.net/gta/gta-mods/",
+    "why": "GTA V时代载具、脚本、地图、工具的主要发布站；截至2026-12-18核查尚无GTA6专区，PC版出了值得看它是否开GTA6分类及老作者迁移。注意现在站内标GTA6的条目实际是GTA V文件。"
+   },
+   {
+    "name": "Alexander Blade（Script Hook系列）与OpenIV团队",
+    "url": "https://gta6-mods.fr/en/openiv-script-hook-gta-vi-tools/",
+    "why": "GTA V单机mod生态的两块地基（脚本注入与RPF档案编辑）；目前两者均不支持GTA6、无GTA6版发布，PC版后是否有对应工具决定脚本/载具/画面mod何时能做。网上现称Script Hook VI者无官方发布页，勿信。"
+   },
+   {
+    "name": "Cfx.re / FiveM（Rockstar Creator Platform）",
+    "url": "https://gta6pat.com/make-real-money/gta-rp-servers-and-fivem/",
+    "why": "Cfx.re已并入Rockstar，2026-09-10 Mod Guidelines规定联机mod只能走官方Creator Platform；目前FiveM仍只支持GTA V、无GTA6支持公告，PC版后看官方是否扩展到GTA6。"
+   },
+   {
+    "name": "NotHGM（Save Garage作者）",
+    "url": "https://github.com/NotHGM/save-garage",
+    "why": "目前唯一持续更新的主机存档工具作者，2026-11-24至12-29高频发版；PC版出了其存档格式研究与工具迁移值得跟进。"
+   },
+   {
+    "name": "国内站：3DM、游侠、NGA、B站",
+    "url": "https://wap.gamersky.com/news/Content-2267711.html",
+    "why": "本次核查未在国内站找到能核实作者+官方发布页+更新记录的原创GTA6单机mod/修改器，搜到的多为非官方移植整合包与转载文章；PC版出了再看3DM/游侠补丁区与NGA/B站作者的汉化、存档与手柄映射分享，届时仍须逐个验作者与更新记录。"
+   }
+  ],
+  "rumors": [
+   {
+    "text": "PC 版计划 2027 年第一季度（2027-01 至 03）发售",
+    "source": "GamesBeat 2026-10-13 报道，援引四名匿名行业消息人士；Rockstar 未予置评",
+    "note": "传闻非官方：Rockstar 至今未公布 PC 版、日期、商店页或配置，Take-Two 发行表仍只列 PS5 与 Xbox Series X|S；Q1 2027 只是报道窗口，可能延期或不实。"
+   },
+   {
+    "text": "PC 版约在主机版后 6-7 个月、即 2027 年 5-6 月左右",
+    "source": "Wedbush 分析师 Michael Pachter 2026-10-28 前后估算",
+    "note": "传闻非官方：分析师个人估算，与 Q1 2027 报道互相矛盾，均无 Rockstar 确认。"
+   },
+   {
+    "text": "PC 版 2027 年 2 月发售 / 延期到 2028 年等具体月份说法",
+    "source": "个别爆料者与自媒体转述；2028 说法被核查为对 GamesBeat 报道的误传（原报道为 Q1 2027）",
+    "note": "传闻非官方：无可核查来源，不要据此预购、下载所谓抢先版或付费解锁。"
+   }
+  ]
+ }
 };
