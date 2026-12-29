@@ -1,0 +1,1 @@
+{"devDependencies": {"@tauri-apps/cli": "^2"}, "name": "gta6-guide-windows", "private": true, "scripts": {"tauri": "tauri"}, "version": "1.2.0"}

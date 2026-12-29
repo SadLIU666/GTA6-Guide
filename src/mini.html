@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTA6 攻略 · 陪玩小窗</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body{overflow:hidden}
+  #mini{height:100vh;display:flex;flex-direction:column;padding:14px;gap:11px;
+    background:linear-gradient(180deg,#ffb37c,#ffdcae 55%,#9fd8cf)}
+  .mini-card{border-radius:22px;padding:15px 17px;color:#fff7ec;
+    background:linear-gradient(145deg,rgba(88,52,30,.78),rgba(56,32,20,.7));
+    -webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);
+    border:1px solid rgba(255,214,175,.5);
+    box-shadow:0 16px 38px rgba(96,44,12,.32),inset 0 1px 0 rgba(255,240,220,.55)}
+  .mini-head{display:flex;align-items:center;gap:10px;cursor:grab;user-select:none}
+  .mini-head:active{cursor:grabbing}
+  .mini-title{font-weight:900;font-size:16px;flex:1}
+  .mini-sub{font-size:11.5px;opacity:.75}
+  .mini-x{width:30px;height:30px;border-radius:50%;background:rgba(255,236,214,.18);
+    border:1px solid rgba(255,224,190,.45);color:#fff7ec;font-size:14px}
+  .kicker{font-size:11.5px;letter-spacing:2px;opacity:.78;font-weight:800}
+  .mname{font-size:21px;font-weight:900;line-height:1.3;margin:5px 0 2px}
+  .mzh{font-size:13.5px;opacity:.88}
+  .mnote{font-size:13.5px;line-height:1.7;margin-top:8px;opacity:.95}
+  .mmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .mchip2{padding:4px 11px;border-radius:99px;font-size:12px;background:rgba(255,236,214,.18);
+    border:1px solid rgba(255,224,190,.4)}
+  .mchip2.pink{background:rgba(236,64,122,.5)}
+  .mchip2.warn{background:rgba(240,140,46,.45)}
+  .minimap2{position:relative;border-radius:16px;overflow:hidden;border:1px solid rgba(255,224,190,.45);flex:1;min-height:120px}
+  .minimap2 img{width:100%;height:100%;object-fit:cover;display:block}
+  .mini-actions{display:flex;gap:9px}
+  .mini-actions .btn{flex:1;justify-content:center;padding:11px 8px}
+  .mini-foot{display:flex;justify-content:space-between;font-size:12px;color:#6d4a2f;padding:0 4px}
+  .hidden-name{filter:blur(6px)}
+</style>
+</head>
+<body>
+<div id="mini">
+  <div class="mini-card mini-head" id="dragHead" data-tauri-drag-region>
+    <div style="flex:1" data-tauri-drag-region>
+      <div class="mini-title" data-tauri-drag-region>🪟 GTA6 陪玩小窗</div>
+      <div class="mini-sub" data-tauri-drag-region>Ctrl+Alt+G 显示/隐藏 · 拖动标题移动</div>
+    </div>
+    <button class="mini-x" id="closeBtn" aria-label="关闭小窗">✕</button>
+  </div>
+  <div class="mini-card" id="missionCard"></div>
+  <div class="minimap2" id="miniMap"></div>
+  <div class="mini-actions">
+    <button class="btn" id="doneBtn">✓ 标记完成</button>
+    <button class="btn ghost" id="mainBtn">打开主窗口</button>
+  </div>
+  <div class="mini-foot"><span id="progText"></span><span id="spoilerText"></span></div>
+</div>
+<script src="data.js"></script>
+<script>
+"use strict";
+const D=window.GTA_DATA, $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const invoke=window.__TAURI__?.core?.invoke;
+let S={done:{},spoiler:false};
+async function load(){
+  try{
+    if(invoke){ const v=await invoke("load_state"); if(v&&typeof v==="object") S={...S,...v}; }
+    else { const v=JSON.parse(localStorage.getItem("gta6-guide-state")||"{}"); S={...S,...v}; }
+  }catch(e){}
+  render();
+}
+async function save(){
+  try{
+    if(invoke) await invoke("save_state",{state:S});
+    else localStorage.setItem("gta6-guide-state",JSON.stringify(S));
+  }catch(e){}
+}
+function render(){
+  const doneN=D.missions.filter(m=>S.done[m.id]).length;
+  const nx=D.missions.find(m=>!S.done[m.id]);
+  $("#progText").textContent=`主线 ${doneN}/${D.missions.length}`;
+  $("#spoilerText").textContent=S.spoiler?"🔓 剧透显示中":"🔒 防剧透";
+  if(!nx){
+    $("#missionCard").innerHTML=`<div class="kicker">全部完成</div><div class="mname">🎉 主线已通关</div>
+      <div class="mnote">去主窗口 100% 清单收尾吧。</div>`;
+    $("#miniMap").innerHTML=`<img src="game-overview.webp" alt="雷奥奈达地图">`;
+    $("#doneBtn").disabled=true; $("#doneBtn").style.opacity=.5;
+    return;
+  }
+  const hide=!S.spoiler&&nx.ch>=4;
+  const warn=(nx.tags||[]).filter(t=>/不归点|限时|会错过/.test(t));
+  $("#missionCard").innerHTML=`
+    <div class="kicker">下一个任务 · 第${nx.ch}章 · 第 ${nx.idx} 个</div>
+    <div class="mname">${hide?`<span class="hidden-name">${esc(nx.en)}</span>`:esc(nx.en)}</div>
+    <div class="mzh">${hide?"防剧透已隐藏（主窗口开启显示剧透后可见）":esc(nx.zh)}</div>
+    ${hide?"":`<div class="mnote">${esc(nx.note||"")}</div>
+    <div class="mmeta">
+      <span class="mchip2 pink">📍 ${esc(nx.loc)}</span>
+      <span class="mchip2">${esc(nx.region)} · 网格 ${esc(nx.grid)}</span>
+      ${nx.role?`<span class="mchip2">${esc(nx.role)}</span>`:""}
+      ${nx.precision==="area"?`<span class="mchip2 warn">区域近似</span>`:""}
+      ${warn.map(t=>`<span class="mchip2 warn">⚠️ ${esc(t)}</span>`).join("")}
+    </div>`}`;
+  const gx=nx.gx!=null?nx.gx:-2300, gy=nx.gy!=null?nx.gy:-600;
+  $("#miniMap").innerHTML=`<img src="game-overview.webp" alt="雷奥奈达地图">
+    <span class="pin main hl" style="left:${((gx+9800)/13100*100).toFixed(1)}%;top:${((9600-gy)/18100*100).toFixed(1)}%;position:absolute">
+    <span class="pin-body"><span>${nx.idx}</span></span></span>`;
+  $("#doneBtn").disabled=false; $("#doneBtn").style.opacity=1;
+  $("#doneBtn").onclick=async()=>{ S.done[nx.id]=true; await save(); render(); };
+}
+$("#closeBtn").onclick=async()=>{
+  const win=window.__TAURI__?.window?.getCurrentWindow?.();
+  if(win) await win.hide(); else window.close();
+};
+$("#mainBtn").onclick=async()=>{
+  if(invoke){ try{ await invoke("show_main"); }catch(e){} }
+  else window.open("index.html","_blank");
+};
+window.addEventListener("focus",load);
+setInterval(load,8000);
+load();
+</script>
+</body>
+</html>

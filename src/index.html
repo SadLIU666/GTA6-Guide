@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTA6 攻略 · Leonida 指南</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="liquid-glass" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+</svg>
+<div class="sky" aria-hidden="true">
+  <div class="sun"></div><div class="sea"></div>
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+</div>
+
+<div id="app">
+  <aside id="sidebar" class="glass">
+    <div class="brand">
+      <div class="brand-pin">📍</div>
+      <div><div class="brand-title">GTA6 攻略</div><div class="brand-sub">Leonida 指南 · v1.2.0</div></div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <div class="side-progress" id="sideProgress"></div>
+      <div class="side-actions">
+        <button class="glass-btn" id="exportBtn">导出进度</button>
+        <button class="glass-btn" id="importBtn">导入进度</button>
+      </div>
+      <div class="side-note">非官方攻略 · 中文名为译名<br>进度保存在本机应用数据目录</div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <header id="topbar" class="glass">
+      <button id="searchPill" class="search-pill"><span>🔍</span><span class="search-hint">搜索任务 / 地点 / 人物（支持拼音）…</span><kbd>Ctrl K</kbd></button>
+      <button class="glass-btn" id="miniBtn" title="置顶小窗陪玩（全局快捷键 Ctrl+Alt+G）">🪟 小窗陪玩</button><div class="top-spacer"></div>
+      <label class="spoiler-toggle" title="开启后显示第四、五章与结局剧透">
+        <span>显示剧透</span>
+        <button id="spoilerSwitch" class="switch" role="switch" aria-checked="false"><span class="knob"></span></button>
+      </label>
+      <div class="ring-wrap" title="主线进度">
+        <svg class="ring" viewBox="0 0 44 44"><circle class="ring-bg" cx="22" cy="22" r="18"/><circle class="ring-fg" id="ringFg" cx="22" cy="22" r="18"/></svg>
+        <div class="ring-text" id="ringText">0%</div>
+      </div>
+    </header>
+    <section id="content" tabindex="-1"></section>
+  </main>
+
+  <aside id="inspector" class="glass hidden">
+    <button id="inspectorClose" class="icon-btn" aria-label="关闭详情">✕</button>
+    <div id="inspectorBody"></div>
+  </aside>
+</div>
+
+<div id="palette" class="hidden">
+  <div class="palette-card glass">
+    <input id="paletteInput" type="text" placeholder="搜索任务中英文、地点、人物、结局…" autocomplete="off">
+    <div id="paletteResults"></div>
+    <div class="palette-foot">↑↓ 选择 · Enter 打开 · Esc 关闭</div>
+  </div>
+</div>
+<div id="toast" class="hidden"></div>
+
+<script src="data.js"></script>
+<script src="pinyin.js"></script>
+<script src="tiles-manifest.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
