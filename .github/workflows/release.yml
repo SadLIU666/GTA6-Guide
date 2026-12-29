@@ -36,6 +36,7 @@ jobs:
           Copy-Item $src.FullName "src/tiles" -Recurse -Force
           Get-ChildItem "$env:RUNNER_TEMP/sourcepack" -Recurse -Filter "map-*.webp" | ForEach-Object { Copy-Item $_.FullName "src/" -Force }
           Get-ChildItem "$env:RUNNER_TEMP/sourcepack" -Recurse -Filter "game-overview.webp" | ForEach-Object { Copy-Item $_.FullName "src/" -Force }
+          Get-ChildItem "$env:RUNNER_TEMP/sourcepack" -Recurse -Directory -Filter icons | Select-Object -First 1 | ForEach-Object { New-Item -ItemType Directory -Force "src-tauri/icons" | Out-Null; Copy-Item "$($_.FullName)/*" "src-tauri/icons/" -Recurse -Force }
       - name: Install Tauri CLI
         run: npm install
       - name: Build NSIS installer
